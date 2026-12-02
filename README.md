@@ -5,12 +5,16 @@ Web làm trắc nghiệm ôn tập môn Giáo dục học. Đây là trang tĩnh
 - **Luyện tập:** chọn xong mỗi câu là thấy ngay đáp án và giải thích.
 - **Kiểm tra:** làm hết rồi nộp, sau đó chấm điểm và xem lại đáp án.
 - Thứ tự câu và phương án được trộn mỗi lần làm.
-- Lịch sử điểm và danh sách câu sai được lưu trên trình duyệt của từng người.
+- Lịch sử điểm, danh sách câu sai và bài đang làm dở được lưu trên trình duyệt của từng người.
+- Có phím tắt (1–4 / A–D, Enter, mũi tên), chế độ tối, đồng hồ ở chế độ Kiểm tra.
 
 ## Cấu trúc
 
 ```
-index.html                  # toàn bộ giao diện
+index.html                  # khung trang
+giao-dien.css               # giao diện "trang sách", sáng/tối
+app.js                      # logic: đề cương, luyện tập, kiểm tra, lịch sử
+scrollcraft.css/.js         # thư viện hiệu ứng cuộn của trang chủ (không sửa)
 data/de-cuong.json          # đề cương học phần: mã mục, tên, cấp, trọng tâm
 data/bo-de/index.json       # danh sách id các bộ đề (thứ tự hiển thị)
 data/bo-de/<id>.json        # một bộ đề
