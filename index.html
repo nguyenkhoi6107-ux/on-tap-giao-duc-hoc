@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn tập Giáo dục học</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #fff; --ink: #1f2328; --muted: #6b7280; --line: #e5e3dc;
+    --brand: #2f5d50; --brand-soft: #e6efeb; --red: #c0392b; --red-soft: #fbeae8;
+    --ok: #1e8e3e; --ok-soft: #e6f4ea; --bad: #c5221f; --bad-soft: #fce8e6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; }
+  header.top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+  header.top h1 { font-size: 22px; margin: 0; color: var(--brand); cursor: pointer; }
+  header.top span { color: var(--muted); font-size: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  details.phan > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-weight: 700; }
+  details.phan > summary::-webkit-details-marker { display: none; }
+  details.phan > summary::after { content: "▸"; color: var(--muted); transition: transform .2s; }
+  details.phan[open] > summary::after { transform: rotate(90deg); }
+  .muc { padding: 8px 0; border-top: 1px dashed var(--line); }
+  .muc:first-of-type { margin-top: 10px; }
+  .muc.cap1 { font-weight: 600; }
+  .muc.cap2 { padding-left: 18px; font-size: 15px; }
+  .muc.nhat .ten { color: var(--muted); }
+  .ma { color: var(--muted); margin-right: 6px; font-variant-numeric: tabular-nums; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; vertical-align: 2px; margin-left: 6px; }
+  .tag.tt { background: var(--red-soft); color: var(--red); }
+  .tag.so { background: var(--brand-soft); color: var(--brand); white-space: nowrap; }
+  .opt:disabled { opacity: 1; cursor: default; }
+  .bo-link { display: block; margin: 6px 0 0 0; padding: 8px 12px; background: var(--brand-soft); color: var(--brand);
+    border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 14px; }
+  .bo-link:hover { filter: brightness(.97); }
+  .empty { color: var(--muted); font-size: 13px; }
+  h2 { font-size: 20px; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  button { font: inherit; border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 10px 16px; border-radius: 10px; cursor: pointer; }
+  button.pri { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 600; }
+  button.warn { background: var(--red); border-color: var(--red); color: #fff; font-weight: 600; }
+  button:disabled { opacity: .45; cursor: default; }
+  label.scope { display: block; padding: 6px 0; cursor: pointer; }
+  table.ls { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 8px; }
+  table.ls td { padding: 6px 4px; border-top: 1px solid var(--line); }
+  .bar { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 6px 0 16px; }
+  .bar > i { display: block; height: 100%; background: var(--brand); transition: width .25s; }
+  .qhead { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; }
+  .qtext { font-size: 18px; font-weight: 600; margin: 8px 0 14px; }
+  .opt { display: flex; gap: 10px; width: 100%; text-align: left; margin-bottom: 10px; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--line); background: #fff; }
+  .opt b { min-width: 20px; color: var(--muted); }
+  .opt.chon { border-color: var(--brand); background: var(--brand-soft); }
+  .opt.dung { border-color: var(--ok); background: var(--ok-soft); }
+  .opt.sai { border-color: var(--bad); background: var(--bad-soft); }
+  .gt { padding: 12px 14px; border-radius: 12px; background: #f3f4f6; font-size: 15px; margin-top: 4px; }
+  .gt.ok { background: var(--ok-soft); } .gt.bad { background: var(--bad-soft); }
+  .nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px; margin-top: 16px; }
+  .nav button { padding: 6px 0; font-size: 13px; }
+  .nav button.da { background: var(--brand-soft); border-color: var(--brand); }
+  .nav button.dang { outline: 2px solid var(--brand); }
+  .diem { font-size: 44px; font-weight: 800; color: var(--brand); line-height: 1.1; }
+  .rv { padding: 12px 0; border-top: 1px solid var(--line); }
+  .rv .line { padding: 3px 0; font-size: 15px; }
+  .rv .line.dung { color: var(--ok); font-weight: 600; }
+  .rv .line.sai { color: var(--bad); text-decoration: line-through; }
+  .muted { color: var(--muted); }
+  a.back { color: var(--brand); text-decoration: none; font-size: 14px; display: inline-block; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1 id="home">Ôn tập Giáo dục học</h1>
+    <span id="tong"></span>
+  </header>
+  <div id="app"><p class="muted">Đang tải…</p></div>
+</main>
+<script>
+"use strict";
+const app = document.getElementById("app");
+const S = { deCuong: [], bo: {}, quiz: null };
+const KEY = id => "otgdh.lichsu." + id;
+const CHU = ["A", "B", "C", "D"];
+
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "on") for (const [ev, f] of Object.entries(v)) e.addEventListener(ev, f);
+    else if (k === "class") e.className = v;
+    else if (v !== false && v != null) e.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) if (c != null && c !== false) e.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return e;
+}
+const show = (...nodes) => { app.replaceChildren(...nodes); window.scrollTo(0, 0); };
+const tron = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const tenMuc = ma => (S.deCuong.find(m => m.ma === ma) || { ten: "" }).ten;
+const mucCuaBo = bo => [...new Set(bo.cau.map(c => c.muc))];
+const lichSu = id => { try { return JSON.parse(localStorage.getItem(KEY(id))) || []; } catch { return []; } };
+const luuLichSu = (id, r) => { try { const a = lichSu(id); a.push(r); localStorage.setItem(KEY(id), JSON.stringify(a.slice(-30))); } catch {} };
+
+async function taiDuLieu() {
+  const j = async u => { const r = await fetch(u, { cache: "no-cache" }); if (!r.ok) throw new Error(u); return r.json(); };
+  S.deCuong = await j("data/de-cuong.json");
+  const ids = await j("data/bo-de/index.json");
+  const ds = await Promise.all(ids.map(id => j("data/bo-de/" + id + ".json")));
+  ds.forEach(b => { S.bo[b.id] = b; });
+  const soCau = ds.reduce((s, b) => s + b.cau.length, 0);
+  document.getElementById("tong").textContent = ds.length + " bộ đề · " + soCau + " câu";
+}
+
+/* ---------- Trang chủ ---------- */
+function trangChu() {
+  const boTheoMuc = {};
+  for (const b of Object.values(S.bo)) for (const ma of mucCuaBo(b))
+    (boTheoMuc[ma] = boTheoMuc[ma] || []).push(b);
+  const phan = [];
+  let cur = null;
+  for (const m of S.deCuong) {
+    if (m.cap === 0) { cur = { m, con: [] }; phan.push(cur); } else cur.con.push(m);
+  }
+  const nodes = phan.map(({ m, con }) => {
+    const soBo = new Set(con.flatMap(c => (boTheoMuc[c.ma] || []).map(b => b.id))).size;
+    const d = el("details", { class: "card phan", open: soBo > 0 ? "" : false },
+      el("summary", {}, el("span", {}, m.ten, m.trongTam ? el("span", { class: "tag tt" }, "Trọng tâm") : null),
+        el("span", { class: "tag so" }, soBo + " bộ đề")),
+      con.map(c => {
+        const bos = boTheoMuc[c.ma] || [];
+        return el("div", { class: "muc cap" + c.cap + (c.trongTam ? "" : " nhat") },
+          el("span", { class: "ma" }, c.ma), el("span", { class: "ten" }, c.ten),
+          c.trongTam ? el("span", { class: "tag tt" }, "Trọng tâm") : null,
+          bos.map(b => {
+            const n = b.cau.filter(q => q.muc === c.ma).length;
+            return el("a", { class: "bo-link", href: "#bo=" + encodeURIComponent(b.id) + "&muc=" + encodeURIComponent(c.ma) },
+              b.ten + " — " + n + " câu");
+          }));
+      }));
+    return d;
+  });
+  show(el("p", { class: "sub" }, "Bấm vào một bộ đề để luyện tập hoặc làm bài kiểm tra. Kết quả được lưu trên máy của bạn."), ...nodes);
+}
+
+/* ---------- Trang bộ đề ---------- */
+function trangBo(id, muc) {
+  const bo = S.bo[id];
+  if (!bo) return trangChu();
+  const mucs = mucCuaBo(bo);
+  let pham = muc && mucs.length > 1 && mucs.includes(muc) ? muc : "";
+  const ls = lichSu(id);
+  const cuoi = ls[ls.length - 1];
+
+  const scope = mucs.length > 1 ? el("div", { style: "margin-top:12px" }, el("b", {}, "Phạm vi làm bài"),
+    el("label", { class: "scope" }, el("input", { type: "radio", name: "pv", value: "", checked: pham === "" ? "" : false, on: { change: () => pham = "" } }),
+      " Cả bộ (" + bo.cau.length + " câu)"),
+    mucs.map(ma => el("label", { class: "scope" },
+      el("input", { type: "radio", name: "pv", value: ma, checked: pham === ma ? "" : false, on: { change: () => pham = ma } }),
+      " Chỉ mục " + ma + " " + tenMuc(ma) + " (" + bo.cau.filter(q => q.muc === ma).length + " câu)"))) : null;
+
+  const chon = () => bo.cau.map((q, i) => ({ ...q, i })).filter(q => !pham || q.muc === pham);
+  const btns = el("div", { class: "btns" },
+    el("button", { class: "pri", on: { click: () => batDau(id, chon(), "luyen") } }, "Luyện tập"),
+    el("button", { class: "pri", on: { click: () => batDau(id, chon(), "kiemtra") } }, "Kiểm tra"),
+    cuoi && cuoi.sai.length ? el("button", { class: "warn", on: { click: () =>
+      batDau(id, cuoi.sai.filter(i => bo.cau[i]).map(i => ({ ...bo.cau[i], i })), "luyen") } }, "Làm lại " + cuoi.sai.length + " câu sai") : null);
+
+  const lsCard = el("div", { class: "card" }, el("b", {}, "Lịch sử làm bài trên máy này"),
+    ls.length ? el("table", { class: "ls" }, ls.slice(-8).reverse().map(r => el("tr", {},
+      el("td", {}, new Date(r.t).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" })),
+      el("td", {}, r.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập"),
+      el("td", {}, r.dung + "/" + r.tong),
+      el("td", {}, (r.dung / r.tong * 10).toFixed(1) + " điểm"))))
+      : el("p", { class: "empty" }, "Chưa có lần làm nào."));
+
+  show(el("a", { class: "back", href: "#" }, "← Trang chủ"),
+    el("div", { class: "card" }, el("h2", {}, bo.ten),
+      el("div", { class: "sub" }, bo.cau.length + " câu · tạo ngày " + bo.ngay),
+      el("div", { class: "sub" }, "Mục: " + mucs.map(ma => ma + " " + tenMuc(ma)).join("; ")),
+      el("p", { class: "sub" }, "Luyện tập: chọn xong là thấy đáp án và giải thích ngay. Kiểm tra: làm hết rồi nộp mới chấm điểm. Thứ tự câu và phương án được trộn mỗi lần làm."),
+      scope, btns),
+    lsCard);
+}
+
+/* ---------- Làm bài ---------- */
+function batDau(id, ds, cheDo) {
+  if (!ds.length) return;
+  S.quiz = { id, cheDo, k: 0, ds: tron(ds).map(q => ({
+    q, pa: tron(q.pa.map((t, j) => ({ t, dung: j === q.dung }))), chon: null })), xacNhan: false };
+  veCau();
+}
+
+function veCau() {
+  const Z = S.quiz, it = Z.ds[Z.k], n = Z.ds.length, luyen = Z.cheDo === "luyen";
+  const daChon = it.chon !== null;
+  const opts = it.pa.map((p, j) => {
+    let cls = "opt";
+    if (luyen && daChon) cls += p.dung ? " dung" : (it.chon === j ? " sai" : "");
+    else if (it.chon === j) cls += " chon";
+    return el("button", { class: cls, disabled: luyen && daChon ? "" : false, on: { click: () => {
+      if (luyen && daChon) return; it.chon = j; Z.xacNhan = false; veCau(); } } },
+      el("b", {}, CHU[j] + "."), el("span", {}, p.t));
+  });
+  const ok = daChon && it.pa[it.chon].dung;
+  const gt = luyen && daChon ? el("div", { class: "gt " + (ok ? "ok" : "bad") },
+    el("b", {}, ok ? "Chính xác! " : "Chưa đúng. Đáp án: " + CHU[it.pa.findIndex(p => p.dung)] + ". "), it.q.giaiThich) : null;
+
+  const soLam = Z.ds.filter(x => x.chon !== null).length;
+  const cuoi = Z.k === n - 1;
+  let dieuHuong;
+  if (luyen) {
+    dieuHuong = el("div", { class: "btns" },
+      el("button", { class: "pri", disabled: daChon ? false : "", on: { click: () => cuoi ? ketThuc() : (Z.k++, veCau()) } },
+        cuoi ? "Xem kết quả" : "Câu tiếp →"));
+  } else {
+    const conLai = n - soLam;
+    dieuHuong = el("div", {},
+      el("div", { class: "btns" },
+        el("button", { disabled: Z.k === 0 ? "" : false, on: { click: () => { Z.k--; veCau(); } } }, "← Câu trước"),
+        el("button", { disabled: cuoi ? "" : false, on: { click: () => { Z.k++; veCau(); } } }, "Câu sau →"),
+        el("button", { class: "warn", on: { click: () => {
+          if (conLai && !Z.xacNhan) { Z.xacNhan = true; veCau(); return; } ketThuc(); } } },
+          Z.xacNhan && conLai ? "Còn " + conLai + " câu chưa làm — bấm lần nữa để nộp" : "Nộp bài")),
+      el("div", { class: "nav" }, Z.ds.map((x, j) => el("button", {
+        class: (x.chon !== null ? "da" : "") + (j === Z.k ? " dang" : ""), on: { click: () => { Z.k = j; veCau(); } } }, j + 1))));
+  }
+  show(el("a", { class: "back", href: "#", on: { click: e => { e.preventDefault(); thoat(); } } }, "← Thoát bài"),
+    el("div", { class: "card" },
+      el("div", { class: "qhead" }, el("span", {}, (luyen ? "Luyện tập" : "Kiểm tra") + " · Câu " + (Z.k + 1) + "/" + n),
+        el("span", {}, "Mục " + it.q.muc)),
+      el("div", { class: "bar" }, el("i", { style: "width:" + ((luyen ? Z.k + (daChon ? 1 : 0) : soLam) / n * 100) + "%" })),
+      el("div", { class: "qtext" }, it.q.hoi), opts, gt, dieuHuong));
+}
+
+function thoat() { const id = S.quiz.id; S.quiz = null; location.hash = "#bo=" + encodeURIComponent(id); trangBo(id); }
+
+function ketThuc() {
+  const Z = S.quiz, n = Z.ds.length;
+  const sai = Z.ds.filter(x => x.chon === null || !x.pa[x.chon].dung);
+  const dung = n - sai.length;
+  luuLichSu(Z.id, { t: Date.now(), cheDo: Z.cheDo, dung, tong: n, sai: sai.map(x => x.q.i) });
+  let chiSai = false;
+  const ds = el("div", {});
+  const veDs = () => ds.replaceChildren(...(chiSai ? sai : Z.ds).map(x => {
+    const okq = x.chon !== null && x.pa[x.chon].dung;
+    return el("div", { class: "rv" },
+      el("div", {}, el("b", {}, (Z.ds.indexOf(x) + 1) + ". "), x.q.hoi, " ",
+        el("span", { class: "tag " + (okq ? "so" : "tt") }, okq ? "Đúng" : (x.chon === null ? "Bỏ trống" : "Sai"))),
+      x.pa.map((p, j) => el("div", { class: "line" + (p.dung ? " dung" : (x.chon === j ? " sai" : "")) },
+        CHU[j] + ". " + p.t + (x.chon === j ? "  ← bạn chọn" : ""))),
+      el("div", { class: "gt" }, x.q.giaiThich));
+  }));
+  veDs();
+  show(el("a", { class: "back", href: "#bo=" + encodeURIComponent(Z.id) }, "← Về bộ đề"),
+    el("div", { class: "card" },
+      el("div", { class: "sub" }, Z.cheDo === "kiemtra" ? "Kết quả kiểm tra" : "Kết quả luyện tập"),
+      el("div", { class: "diem" }, (dung / n * 10).toFixed(1)),
+      el("div", {}, "Đúng " + dung + "/" + n + " câu"),
+      el("div", { class: "btns" },
+        el("button", { class: "pri", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo) } }, "Làm lại"),
+        sai.length ? el("button", { class: "warn", on: { click: () => batDau(Z.id, sai.map(x => x.q), "luyen") } }, "Luyện " + sai.length + " câu sai") : null,
+        sai.length ? el("button", { on: { click: e => { chiSai = !chiSai; e.target.textContent = chiSai ? "Xem tất cả câu" : "Chỉ xem câu sai"; veDs(); } } }, "Chỉ xem câu sai") : null)),
+    el("div", { class: "card" }, el("b", {}, "Xem lại đáp án"), ds));
+}
+
+/* ---------- Điều hướng ---------- */
+function route() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  S.quiz = null;
+  if (p.get("bo")) trangBo(p.get("bo"), p.get("muc")); else trangChu();
+}
+document.getElementById("home").addEventListener("click", () => { location.hash = ""; route(); });
+window.addEventListener("hashchange", route);
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute("href") === (location.hash || "#")) { e.preventDefault(); route(); }
+});
+taiDuLieu().then(route).catch(e => show(el("div", { class: "card" }, "Không tải được dữ liệu: " + e.message)));
+</script>
+</body>
+</html>
