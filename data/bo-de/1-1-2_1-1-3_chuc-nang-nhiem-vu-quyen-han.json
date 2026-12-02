@@ -1,0 +1,527 @@
+{
+  "id": "1-1-2_1-1-3_chuc-nang-nhiem-vu-quyen-han",
+  "ten": "Chức năng, nhiệm vụ, quyền hạn của giáo viên",
+  "ngay": "2026-12-02",
+  "cau": [
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Chức năng chính của giáo viên là gì?",
+      "pa": [
+        "Chỉ truyền đạt tri thức của môn học",
+        "Rèn luyện kỹ năng làm bài thi",
+        "Phát triển toàn diện nhân cách",
+        "Duy trì kỷ luật, nề nếp lớp học"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu xác định chức năng chính của giáo viên là hình thành và phát triển toàn diện nhân cách. Truyền đạt tri thức, luyện thi hay giữ kỷ luật chỉ là các phần việc, chưa phải chức năng chính."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Chủ tịch Hồ Chí Minh coi nghề nào là nghề vẻ vang nhất?",
+      "pa": [
+        "Nghề đào tạo những thế hệ sau",
+        "Nghề sản xuất ra của cải vật chất",
+        "Nghề chăm lo sức khỏe nhân dân",
+        "Nghề bảo vệ an ninh Tổ quốc"
+      ],
+      "dung": 0,
+      "giaiThich": "Theo tài liệu, Chủ tịch Hồ Chí Minh coi nghề đào tạo những thế hệ sau là nghề vẻ vang nhất, tức nghề giáo."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Nhiệm vụ chung của giáo viên được quy định trong văn bản nào?",
+      "pa": [
+        "Luật Giáo dục 2005",
+        "Thông tư 20/2018/TT-BGDĐT",
+        "Nghị quyết Trung ương 2 khóa VIII",
+        "Luật Giáo dục 2019"
+      ],
+      "dung": 3,
+      "giaiThich": "Nhiệm vụ chung của giáo viên do Luật Giáo dục 2019 quy định. Thông tư 20/2018 là chuẩn nghề nghiệp, còn Nghị quyết khẳng định vai trò của giáo viên chứ không quy định nhiệm vụ chung."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Nội dung nào sau đây KHÔNG thuộc nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
+      "pa": [
+        "Gương mẫu chấp hành quy định của pháp luật",
+        "Tự đặt mục tiêu giáo dục riêng cho lớp mình",
+        "Tôn trọng nhân cách của người học",
+        "Không ngừng học tập, nâng cao trình độ"
+      ],
+      "dung": 1,
+      "giaiThich": "Giáo viên giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục đã có chứ không tự đặt mục tiêu riêng. Ba nội dung còn lại đều là nhiệm vụ chung nêu trong Luật Giáo dục 2019."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo điều lệ các cấp học, giáo viên còn có quyền nào sau đây?",
+      "pa": [
+        "Được tự ấn định số tiết dạy mỗi tuần",
+        "Được miễn tham gia đánh giá chuyên môn",
+        "Được tự chọn học sinh cho lớp mình",
+        "Được hưởng lương và phụ cấp"
+      ],
+      "dung": 3,
+      "giaiThich": "Điều lệ từng cấp bổ sung quyền được hưởng lương, phụ cấp. Ba quyền còn lại không có trong tài liệu."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Giáo viên được nghỉ vào những dịp nào theo quy định?",
+      "pa": [
+        "Nghỉ hè, nghỉ Tết, nghỉ học kì",
+        "Chỉ nghỉ hè và nghỉ Tết",
+        "Nghỉ hè và nghỉ phép tùy ý",
+        "Nghỉ Tết và nghỉ tùy theo lớp học"
+      ],
+      "dung": 0,
+      "giaiThich": "Nhà giáo được nghỉ hè, nghỉ Tết và nghỉ học kì theo quy định. Các phương án còn lại thiếu kì nghỉ hoặc thêm quyền nghỉ tùy ý không có trong tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, giáo viên là mắt xích giữa văn hóa xã hội và hoạt động nào?",
+      "pa": [
+        "Sản xuất của cải vật chất cho xã hội",
+        "Bảo tồn văn hóa trong mỗi gia đình",
+        "Tái sản xuất văn hóa ở thế hệ trẻ",
+        "Truyền bá văn hóa dân tộc ra thế giới"
+      ],
+      "dung": 2,
+      "giaiThich": "Giáo viên là mắt xích giữa văn hóa xã hội và việc tái sản xuất văn hóa ở thế hệ trẻ. Ba ý còn lại không nằm trong tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Báo cáo của Ủy ban quốc tế về giáo dục thế kỷ XXI nhấn mạnh giáo viên chuẩn bị thế hệ trẻ để làm gì?",
+      "pa": [
+        "Giữ gìn truyền thống từng quốc gia",
+        "Xây dựng tương lai nhân loại",
+        "Phát triển kinh tế toàn cầu",
+        "Hoàn thành chương trình phổ thông"
+      ],
+      "dung": 1,
+      "giaiThich": "Báo cáo nhấn mạnh vai trò quyết định của giáo viên trong việc chuẩn bị thế hệ trẻ xây dựng tương lai nhân loại."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Nghị quyết Trung ương 2 khóa VIII xác định giáo viên giữ vai trò gì đối với chất lượng giáo dục?",
+      "pa": [
+        "Quyết định",
+        "Thứ yếu",
+        "Chỉ mang tính hỗ trợ",
+        "Ngang bằng cơ sở vật chất"
+      ],
+      "dung": 0,
+      "giaiThich": "Nghị quyết khẳng định đội ngũ giáo viên giữ vai trò quyết định chất lượng giáo dục, không phải vai trò thứ yếu hay hỗ trợ."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên tiểu học phối hợp với tổ chức nào?",
+      "pa": [
+        "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+        "Hội Liên hiệp Thanh niên",
+        "Hội Khuyến học",
+        "Đội Thiếu niên Tiền phong"
+      ],
+      "dung": 3,
+      "giaiThich": "Điều lệ 2020 nêu giáo viên tiểu học phối hợp với Đội Thiếu niên Tiền phong; các tổ chức còn lại không được nêu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Vì sao tác động của giáo viên vừa đặt nền móng vừa định hướng cho học sinh?",
+      "pa": [
+        "Học sinh khi đến trường chưa chịu ảnh hưởng nào khác",
+        "Giai đoạn học ở trường nhân cách phát triển mạnh nhất",
+        "Giáo viên là người duy nhất tác động đến học sinh",
+        "Thời gian ở trường nhiều hơn thời gian ở gia đình"
+      ],
+      "dung": 1,
+      "giaiThich": "Giai đoạn học ở nhà trường là giai đoạn nhân cách phát triển mạnh nhất nên tác động của giáo viên vừa đặt nền móng vừa định hướng. Giáo viên không phải người duy nhất tác động, và thời lượng ở trường không phải lí do được nêu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Xu hướng lấy người học làm trung tâm ảnh hưởng thế nào đến vai trò chủ đạo của giáo viên?",
+      "pa": [
+        "Làm giảm dần vai trò chủ đạo",
+        "Thay thế vai trò chủ đạo bằng người học",
+        "Không làm giảm vai trò chủ đạo",
+        "Khiến giáo viên chỉ còn quan sát lớp học"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu nêu xu hướng lấy người học làm trung tâm không làm giảm vai trò chủ đạo của giáo viên; ngược lại giáo viên càng cần trình độ chuyên môn cao."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Ngoài tác động giáo dục trực tiếp, giáo viên giáo dục nhân cách học sinh bằng điều gì?",
+      "pa": [
+        "Chính nhân cách mẫu mực của mình",
+        "Hệ thống nội quy nghiêm khắc",
+        "Số lượng bài giảng thật nhiều",
+        "Thành tích thi cao của lớp"
+      ],
+      "dung": 0,
+      "giaiThich": "Giáo viên giáo dục nhân cách học sinh bằng chính nhân cách mẫu mực của mình. Nội quy, số lượng bài giảng hay thành tích thi chỉ là biểu hiện bề ngoài."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Giáo viên hướng dẫn thế hệ trẻ lĩnh hội những nội dung nào?",
+      "pa": [
+        "Chỉ tri thức khoa học trong sách giáo khoa",
+        "Chỉ kỹ năng nghề nghiệp và kỹ năng sống",
+        "Chỉ giá trị đạo đức của dân tộc mình",
+        "Tri thức, kỹ năng, giá trị, tinh hoa văn hóa"
+      ],
+      "dung": 3,
+      "giaiThich": "Giáo viên hướng dẫn thế hệ trẻ lĩnh hội tri thức khoa học, kỹ năng, hệ thống giá trị và tinh hoa văn hóa của dân tộc và nhân loại; các phương án còn lại chỉ nêu một phần."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Hình ảnh 'sợi dây chuyền giữa các thế hệ' của Comenxki nói lên điều gì về giáo viên?",
+      "pa": [
+        "Gắn kết các học sinh trong một lớp",
+        "Nối truyền nền văn minh qua các thế hệ",
+        "Giữ cho nhà trường gắn bó với gia đình",
+        "Thay thế hoàn toàn tri thức của thế hệ trước"
+      ],
+      "dung": 1,
+      "giaiThich": "Hình ảnh này nói giáo viên nối truyền nền văn minh từ thế hệ trước sang thế hệ sau, không phải gắn kết học sinh trong lớp hay thay thế tri thức cũ."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Hoạt động nào sau đây KHÔNG thuộc vai trò của giáo viên trong nhà trường?",
+      "pa": [
+        "Định hướng hoạt động học tập của học sinh",
+        "Tham vấn, giúp đỡ học sinh khi cần",
+        "Quyết định thay học sinh mọi lựa chọn",
+        "Đánh giá, điều chỉnh việc học của học sinh"
+      ],
+      "dung": 2,
+      "giaiThich": "Giáo viên định hướng, tổ chức, hướng dẫn, tham vấn, giúp đỡ, đánh giá và điều chỉnh hoạt động của học sinh; không quyết định thay học sinh mọi lựa chọn."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Thông hiểu",
+      "hoi": "Nhiệm vụ không ngừng học tập, rèn luyện nhằm mục đích chủ yếu nào?",
+      "pa": [
+        "Nâng cao đạo đức, chuyên môn, nghiệp vụ",
+        "Chỉ để đủ điều kiện xét thăng hạng",
+        "Chỉ để hoàn thành chỉ tiêu bồi dưỡng",
+        "Thay thế việc thực hiện chương trình giáo dục"
+      ],
+      "dung": 0,
+      "giaiThich": "Giáo viên không ngừng học tập, rèn luyện để nâng cao đạo đức, chuyên môn, nghiệp vụ và đổi mới phương pháp giảng dạy, không chỉ để thăng hạng hay đủ chỉ tiêu."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Thông hiểu",
+      "hoi": "Theo tài liệu, nhiệm vụ nào chỉ được nêu trong Điều lệ THCS, THPT 2020?",
+      "pa": [
+        "Tự chủ, tự chịu trách nhiệm về kế hoạch",
+        "Ứng dụng công nghệ thông tin trong dạy học",
+        "Xây dựng quan hệ thân thiện với cộng đồng",
+        "Tham gia phổ cập giáo dục THCS ở địa phương"
+      ],
+      "dung": 3,
+      "giaiThich": "Việc tham gia phổ cập giáo dục THCS ở địa phương chỉ được nêu trong nhiệm vụ của giáo viên THCS, THPT; ba nhiệm vụ còn lại thuộc giáo viên tiểu học."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Thông hiểu",
+      "hoi": "Quyền tự chủ thực hiện nhiệm vụ chuyên môn của giáo viên được thực hiện như thế nào?",
+      "pa": [
+        "Hoàn toàn độc lập, không chịu sự quản lý",
+        "Với sự hỗ trợ của tổ chuyên môn và nhà trường",
+        "Chỉ thực hiện theo chỉ đạo của hiệu trưởng",
+        "Tách khỏi kế hoạch chung của nhà trường"
+      ],
+      "dung": 1,
+      "giaiThich": "Giáo viên được tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường, không hoàn toàn độc lập hay tách khỏi kế hoạch chung."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Thông hiểu",
+      "hoi": "Mối quan hệ giữa điều lệ từng cấp học và nhiệm vụ chung của giáo viên là gì?",
+      "pa": [
+        "Thay thế hoàn toàn nhiệm vụ chung",
+        "Chỉ áp dụng cho giáo viên mới vào nghề",
+        "Cụ thể hóa nhiệm vụ cho từng cấp học",
+        "Bãi bỏ một số nhiệm vụ chung"
+      ],
+      "dung": 2,
+      "giaiThich": "Mỗi cấp học có điều lệ riêng với nội dung cụ thể hơn, tức cụ thể hóa nhiệm vụ chung; điều lệ không thay thế hay bãi bỏ nhiệm vụ chung."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Thầy Nam tốt nghiệp sư phạm Toán nhưng bị phân công dạy Ngữ văn dù trường còn giáo viên Ngữ văn. Quyền nào của thầy chưa được bảo đảm?",
+      "pa": [
+        "Được hợp đồng thỉnh giảng ở trường khác",
+        "Được nghỉ hè, nghỉ Tết theo quy định",
+        "Được khen thưởng khi có thành tích tốt",
+        "Được giảng dạy đúng chuyên ngành đào tạo"
+      ],
+      "dung": 3,
+      "giaiThich": "Được giảng dạy đúng chuyên ngành đào tạo là quyền của nhà giáo; thầy tốt nghiệp Toán bị phân công dạy Văn nên quyền này chưa được bảo đảm."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Cô Lan ký hợp đồng dạy ở trường khác vào cuối tuần và làm một đề tài nghiên cứu về dạy học. Cô đang thực hiện quyền nào?",
+      "pa": [
+        "Quyền tự chủ thực hiện chuyên môn",
+        "Thỉnh giảng và nghiên cứu khoa học",
+        "Quyền thay đổi hạng chức danh",
+        "Quyền được đào tạo nâng cao"
+      ],
+      "dung": 1,
+      "giaiThich": "Dạy theo hợp đồng ở trường khác và làm đề tài nghiên cứu là quyền hợp đồng thỉnh giảng và nghiên cứu khoa học."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Cô Hoa chấm bài cho điểm cao hơn với học sinh quen biết dù bài làm tương đương. Cô chưa thực hiện nhiệm vụ nào?",
+      "pa": [
+        "Đối xử công bằng với người học",
+        "Gương mẫu chấp hành pháp luật",
+        "Thực hiện đầy đủ chương trình giáo dục",
+        "Không ngừng học tập, rèn luyện"
+      ],
+      "dung": 0,
+      "giaiThich": "Cho điểm cao hơn vì quen biết là chưa đối xử công bằng với người học, một nhiệm vụ chung của giáo viên."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Một giáo viên bị người khác đăng bài xúc phạm danh dự lên mạng xã hội. Quyền nào của giáo viên cần được thực hiện?",
+      "pa": [
+        "Được bồi dưỡng chuyên môn, nghiệp vụ",
+        "Được tự chủ thực hiện chuyên môn",
+        "Được bảo vệ nhân phẩm, danh dự",
+        "Được nghỉ hè, nghỉ Tết theo quy định"
+      ],
+      "dung": 2,
+      "giaiThich": "Khi bị xúc phạm danh dự, quyền cần được thực hiện là được bảo vệ nhân phẩm, danh dự."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Cô Mai (tiểu học) soạn bài giảng điện tử và dùng phần mềm theo dõi tiến bộ của học sinh. Cô thực hiện nhiệm vụ nào theo Điều lệ 2020?",
+      "pa": [
+        "Phối hợp với Đội Thiếu niên Tiền phong",
+        "Ứng dụng công nghệ thông tin",
+        "Tham gia phổ cập giáo dục THCS",
+        "Quản lý học sinh trong hoạt động giáo dục"
+      ],
+      "dung": 1,
+      "giaiThich": "Soạn bài giảng điện tử và dùng phần mềm theo dõi học sinh là ứng dụng công nghệ thông tin, nhiệm vụ nêu trong Điều lệ trường tiểu học 2020."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Cô Thu đã đủ điều kiện và nộp hồ sơ xét lên hạng chức danh nghề nghiệp cao hơn. Cô đang thực hiện quyền nào?",
+      "pa": [
+        "Được thay đổi hạng chức danh nghề nghiệp",
+        "Được hưởng lương, phụ cấp theo quy định",
+        "Được hợp đồng thỉnh giảng ở trường khác",
+        "Được nghỉ hè, nghỉ Tết theo quy định"
+      ],
+      "dung": 0,
+      "giaiThich": "Xét lên hạng chức danh nghề nghiệp cao hơn là quyền được thay đổi hạng chức danh nghề nghiệp, do điều lệ từng cấp bổ sung."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Thầy Bình đạt thành tích dạy học xuất sắc và được nhà trường tặng giấy khen. Điều này thể hiện quyền nào của giáo viên?",
+      "pa": [
+        "Được hưởng lương, phụ cấp",
+        "Được tự chủ chuyên môn",
+        "Được nghỉ hè, nghỉ Tết",
+        "Được khen thưởng"
+      ],
+      "dung": 3,
+      "giaiThich": "Được nhà trường tặng giấy khen vì thành tích là quyền được khen thưởng."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Cuối kì, lớp thầy Dũng (THPT) có kết quả thấp; thầy rà soát nguyên nhân và điều chỉnh cách dạy. Thầy đang thực hiện nhiệm vụ nào?",
+      "pa": [
+        "Tham gia phổ cập giáo dục THCS ở địa phương",
+        "Phối hợp với Đội Thiếu niên Tiền phong",
+        "Chịu trách nhiệm về chất lượng giáo dục",
+        "Xây dựng quan hệ thân thiện với cha mẹ"
+      ],
+      "dung": 2,
+      "giaiThich": "Rà soát nguyên nhân kết quả thấp và điều chỉnh cách dạy thể hiện nhiệm vụ chịu trách nhiệm về chất lượng, hiệu quả giáo dục của giáo viên THCS, THPT."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Thầy Hùng yêu cầu học sinh đi học đúng giờ nhưng bản thân thường đến muộn, trái điều lệ nhà trường. Thầy chưa thực hiện nhiệm vụ nào?",
+      "pa": [
+        "Gương mẫu thực hiện điều lệ nhà trường",
+        "Đối xử công bằng với người học",
+        "Thực hiện đầy đủ chương trình giáo dục",
+        "Không ngừng học tập, rèn luyện"
+      ],
+      "dung": 0,
+      "giaiThich": "Yêu cầu học sinh đúng giờ mà bản thân đến muộn trái điều lệ là chưa gương mẫu thực hiện điều lệ nhà trường."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng",
+      "hoi": "Cô Lệ (tiểu học) thường trao đổi cởi mở, thân thiện với phụ huynh và người dân địa phương. Cô thực hiện nhiệm vụ nào?",
+      "pa": [
+        "Tự đánh giá kết quả công tác",
+        "Xây dựng quan hệ thân thiện, dân chủ",
+        "Ứng dụng công nghệ thông tin trong dạy học",
+        "Tham gia phổ cập giáo dục THCS"
+      ],
+      "dung": 1,
+      "giaiThich": "Trao đổi cởi mở, thân thiện với phụ huynh và người dân là xây dựng mối quan hệ thân thiện, dân chủ với cha mẹ học sinh và cộng đồng."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Trường X đề xuất giảm yêu cầu chuyên môn với giáo viên vì đang dạy theo hướng lấy người học làm trung tâm. Nhận định nào đúng?",
+      "pa": [
+        "Đúng, vì giáo viên chuyển sang vai trò thứ yếu",
+        "Đúng, vì học sinh tự học là chủ yếu",
+        "Sai, vì giáo viên cần chuyên môn cao hơn",
+        "Sai, vì giáo viên phải giảng toàn bộ nội dung"
+      ],
+      "dung": 2,
+      "giaiThich": "Lấy người học làm trung tâm không làm giảm vai trò chủ đạo mà đòi hỏi giáo viên chuyên môn cao hơn, nên đề xuất giảm yêu cầu chuyên môn là sai."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Thầy Phong dạy giỏi, học sinh đạt điểm cao nhưng nhiều em thiếu trách nhiệm, ứng xử thiếu đúng mực. Đánh giá nào phù hợp nhất?",
+      "pa": [
+        "Chưa đạt chức năng chính về phát triển nhân cách",
+        "Đã đạt chức năng chính vì điểm số cao",
+        "Đã đạt chức năng chính vì dạy đủ chương trình",
+        "Chức năng này chỉ thuộc về gia đình"
+      ],
+      "dung": 0,
+      "giaiThich": "Chức năng chính của giáo viên là hình thành và phát triển toàn diện nhân cách; điểm cao hay dạy đủ chương trình chưa đủ, nên thầy chưa đạt chức năng chính."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Một phụ huynh nói: 'Giáo dục nhân cách là việc của gia đình, giáo viên chỉ cần dạy chữ.' Phản hồi nào đúng theo tài liệu?",
+      "pa": [
+        "Đúng, vì trách nhiệm này thuộc riêng gia đình",
+        "Đúng, vì giáo viên chỉ chịu trách nhiệm về tri thức",
+        "Sai, vì trách nhiệm này thuộc riêng nhà trường",
+        "Sai, vì đây là trách nhiệm chung của nhiều lực lượng"
+      ],
+      "dung": 3,
+      "giaiThich": "Trách nhiệm hình thành nhân cách thuộc toàn xã hội, gia đình và nhà trường, trong đó giáo viên có trách nhiệm lớn nhất; vì vậy phát biểu của phụ huynh sai."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Cô Ngân xin đi học nâng cao trình độ. Cách hiểu nào đúng về việc này?",
+      "pa": [
+        "Chỉ là nhiệm vụ nên phải tự đi học ngoài giờ",
+        "Vừa là quyền, vừa là cách thực hiện nhiệm vụ",
+        "Chỉ là quyền, không liên quan đến nhiệm vụ nào",
+        "Chỉ là ưu đãi riêng của giáo viên trẻ"
+      ],
+      "dung": 1,
+      "giaiThich": "Được đào tạo nâng cao là quyền, đồng thời giúp thực hiện nhiệm vụ không ngừng học tập, nâng cao trình độ của giáo viên."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Thầy Quân tự ý bỏ nhiều nội dung chương trình, cho rằng đó là quyền tự chủ chuyên môn. Nhận định nào đúng?",
+      "pa": [
+        "Đúng, vì quyền tự chủ cho phép lược bỏ nội dung",
+        "Đúng, vì giáo viên tự chịu trách nhiệm về kết quả",
+        "Sai, vì phải thực hiện đầy đủ chương trình",
+        "Sai, vì giáo viên không có quyền tự chủ nào"
+      ],
+      "dung": 2,
+      "giaiThich": "Quyền tự chủ chuyên môn không miễn nhiệm vụ thực hiện đầy đủ và có chất lượng chương trình giáo dục."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Một học sinh bị bạn trêu chọc kéo dài, cô chủ nhiệm cho rằng đó là chuyện trẻ con nên bỏ qua. Cô chưa thực hiện nhiệm vụ nào?",
+      "pa": [
+        "Bảo vệ lợi ích chính đáng của người học",
+        "Thực hiện đầy đủ chương trình giáo dục",
+        "Gương mẫu thực hiện quy định pháp luật",
+        "Không ngừng học tập, nâng cao trình độ"
+      ],
+      "dung": 0,
+      "giaiThich": "Giáo viên có nhiệm vụ bảo vệ quyền, lợi ích chính đáng của người học; bỏ qua việc học sinh bị trêu chọc kéo dài là chưa thực hiện nhiệm vụ này."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Cô Vy (THCS) được phân công dạy môn trái chuyên ngành và giao thêm việc tham gia phổ cập giáo dục THCS ở địa phương. Cô cho rằng cả hai đều là quyền nên có thể từ chối. Nhận định nào đúng?",
+      "pa": [
+        "Cả hai đều là nhiệm vụ nên phải nhận",
+        "Chuyên ngành là quyền, phổ cập là nhiệm vụ",
+        "Cả hai đều là quyền nên từ chối được",
+        "Chuyên ngành là nhiệm vụ, phổ cập là quyền"
+      ],
+      "dung": 1,
+      "giaiThich": "Được giảng dạy đúng chuyên ngành là quyền, còn tham gia phổ cập giáo dục THCS là nhiệm vụ của giáo viên THCS, THPT nên không thể từ chối như một quyền."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Thầy Khánh (THPT) lập kế hoạch buổi ngoại khóa, theo dõi học sinh suốt buổi và nhận xét kết quả sau đó. Thầy thực hiện nhiệm vụ nào?",
+      "pa": [
+        "Tham gia phổ cập giáo dục THCS ở địa phương",
+        "Tự đánh giá và ứng dụng công nghệ thông tin",
+        "Phối hợp với Đội Thiếu niên Tiền phong",
+        "Tổ chức hoạt động và quản lý học sinh"
+      ],
+      "dung": 3,
+      "giaiThich": "Lập kế hoạch tổ chức hoạt động và theo dõi học sinh suốt buổi là tổ chức hoạt động giáo dục theo kế hoạch và quản lý học sinh, nhiệm vụ của giáo viên THCS, THPT."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Vì nghề giáo giữ vai trò quyết định chất lượng giáo dục, nhận định nào đúng về việc rèn luyện của giáo viên?",
+      "pa": [
+        "Chỉ cần tăng số tiết dạy để nâng chất lượng",
+        "Chỉ cần hoàn thành chương trình là đạt yêu cầu",
+        "Rèn luyện nhân cách và năng lực là điều kiện cốt lõi",
+        "Rèn luyện chỉ cần thiết với giáo viên mới vào nghề"
+      ],
+      "dung": 2,
+      "giaiThich": "Nghề giáo giữ vai trò quyết định chất lượng giáo dục nên rèn luyện nhân cách và năng lực nghề nghiệp là điều kiện cốt lõi."
+    },
+    {
+      "muc": "1.1.3",
+      "mucDo": "Vận dụng cao",
+      "hoi": "Hiệu trưởng phân công thầy Đức (THPT) phụ trách một hoạt động giáo dục ngoài giờ; thầy cho rằng việc này ngoài trách nhiệm của mình. Nhận định nào đúng?",
+      "pa": [
+        "Đây là quyền nên thầy được tùy ý từ chối",
+        "Chỉ giáo viên tiểu học mới phải nhận việc này",
+        "Việc này chỉ thuộc trách nhiệm của Đội",
+        "Đây là nhiệm vụ do hiệu trưởng phân công"
+      ],
+      "dung": 3,
+      "giaiThich": "Thực hiện nhiệm vụ do hiệu trưởng phân công thuộc nhiệm vụ của giáo viên THCS, THPT nên đây là nhiệm vụ, không phải quyền để từ chối."
+    }
+  ]
+}
