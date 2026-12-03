@@ -1,0 +1,267 @@
+{
+  "id": "1-1-1_1-1-2_vi-tri-vai-tro-giao-vien",
+  "ten": "Nghề giáo và vị trí, vai trò của giáo viên",
+  "ngay": "2026-12-03",
+  "cau": [
+    {
+      "muc": "1.1.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, nghề giáo thuộc ngành nào?",
+      "pa": [
+        "Ngành giáo dục học",
+        "Ngành sư phạm",
+        "Ngành văn hóa, nghệ thuật",
+        "Ngành khoa học xã hội"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu ghi nghề giáo thuộc ngành sư phạm. Giáo dục học là tên môn khoa học; hai phương án còn lại không có trong tài liệu."
+    },
+    {
+      "muc": "1.1.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo nghĩa Hán Việt, hai chữ trong \"sư phạm\" có nghĩa là gì?",
+      "pa": [
+        "\"Sư\" là thầy, \"phạm\" là phương pháp, cách thức",
+        "\"Sư\" là học, \"phạm\" là khuôn thước, mẫu mực",
+        "\"Sư\" là thầy, \"phạm\" là phạm vi, giới hạn",
+        "\"Sư\" là thầy, \"phạm\" là khuôn thước, mẫu mực"
+      ],
+      "dung": 3,
+      "giaiThich": "Theo nghĩa Hán Việt, \"sư\" là thầy, \"phạm\" là khuôn thước, mẫu mực. Các phương án còn lại đổi nghĩa của một trong hai chữ."
+    },
+    {
+      "muc": "1.1.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Tài liệu giới thiệu nghề giáo trong xã hội như thế nào?",
+      "pa": [
+        "Nghề phổ biến được xã hội cần đến",
+        "Nghề đặc thù được xã hội ưu đãi",
+        "Nghề cao quý được xã hội coi trọng",
+        "Nghề cao quý được nhà nước bảo trợ"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu mô tả nghề giáo là nghề cao quý được xã hội coi trọng. Các phương án còn lại đổi một vế thành \"nhà nước bảo trợ\", \"phổ biến\", \"ưu đãi\", không có trong tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, giáo viên là lực lượng như thế nào đối với thế hệ trẻ?",
+      "pa": [
+        "Chủ yếu truyền thụ tri thức",
+        "Trực tiếp quản lý và đánh giá",
+        "Gián tiếp định hướng và hỗ trợ",
+        "Trực tiếp giáo dục và đào tạo"
+      ],
+      "dung": 3,
+      "giaiThich": "Giáo viên là lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ, tức thế hệ tương lai của đất nước. Các phương án còn lại đổi \"trực tiếp\" thành \"gián tiếp\", hoặc thu hẹp vai trò thành quản lý, đánh giá hay truyền thụ tri thức."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Ý \"giáo viên hướng dẫn thế hệ trẻ lĩnh hội tri thức, kỹ năng, giá trị và tinh hoa văn hóa\" được tài liệu gọi là gì?",
+      "pa": [
+        "Truyền đạt và tổ chức",
+        "Dấu nối văn hóa",
+        "Đặt nền móng và định hướng",
+        "Định hướng và tổ chức"
+      ],
+      "dung": 0,
+      "giaiThich": "Ý này mang tên \"Truyền đạt và tổ chức\". \"Dấu nối văn hóa\" nói về mắt xích tái sản xuất văn hóa; \"Đặt nền móng và định hướng\" gắn với giai đoạn nhân cách phát triển mạnh nhất; \"người định hướng và tổ chức\" là cách phần ý chính cần nhớ mô tả vai trò cốt lõi."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Theo tài liệu, tác động của giáo viên trong giai đoạn học sinh học ở nhà trường có ý nghĩa gì?",
+      "pa": [
+        "Vừa kích thích vừa tham vấn học tập",
+        "Vừa truyền đạt vừa tổ chức hoạt động",
+        "Vừa đặt nền móng vừa định hướng",
+        "Vừa đánh giá vừa điều chỉnh rèn luyện"
+      ],
+      "dung": 2,
+      "giaiThich": "Vì giai đoạn học ở nhà trường là giai đoạn nhân cách phát triển mạnh nhất, tác động của giáo viên vừa đặt nền móng vừa định hướng. \"Truyền đạt và tổ chức\" là một ý vai trò khác; kích thích, tham vấn, đánh giá, điều chỉnh là các việc giáo viên làm với hoạt động học tập của học sinh."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Hình ảnh giáo viên là \"người chuyển giao ngọn đuốc của nền văn minh\" gắn với ai?",
+      "pa": [
+        "Chủ tịch Hồ Chí Minh",
+        "Phạm Văn Đồng",
+        "Comenxki",
+        "Ủy ban quốc tế về giáo dục thế kỷ XXI"
+      ],
+      "dung": 2,
+      "giaiThich": "Comenxki gọi giáo viên là người chuyển giao ngọn đuốc của nền văn minh. Chủ tịch Hồ Chí Minh coi nghề đào tạo những thế hệ sau là nghề vẻ vang nhất; Phạm Văn Đồng coi nghề dạy học là nghề sáng tạo bậc nhất; Ủy ban quốc tế nhấn mạnh vai trò quyết định của giáo viên trong chuẩn bị thế hệ trẻ."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Bên cạnh hình ảnh ngọn đuốc, giáo viên còn được ví là \"sợi dây chuyền\" giữa những gì?",
+      "pa": [
+        "Giữa các thế hệ",
+        "Giữa gia đình và nhà trường",
+        "Giữa các nền văn hóa",
+        "Giữa nhà trường và xã hội"
+      ],
+      "dung": 0,
+      "giaiThich": "Comenxki ví giáo viên là sợi dây chuyền giữa các thế hệ. Các phương án còn lại đổi đối tượng được nối, không có trong tài liệu; ý gần nhất là \"dấu nối văn hóa\" nhưng đó là mắt xích giữa văn hóa xã hội và việc tái sản xuất văn hóa ở thế hệ trẻ."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Theo Báo cáo của Ủy ban quốc tế về giáo dục thế kỷ XXI, giáo viên giữ vai trò quyết định trong việc gì?",
+      "pa": [
+        "Đào tạo nguồn nhân lực chất lượng cho toàn xã hội",
+        "Bảo đảm chất lượng giáo dục cho mỗi quốc gia, dân tộc",
+        "Chuyển giao ngọn đuốc văn minh giữa các thế hệ",
+        "Chuẩn bị thế hệ trẻ xây dựng tương lai nhân loại"
+      ],
+      "dung": 3,
+      "giaiThich": "Báo cáo nhấn mạnh vai trò quyết định của giáo viên trong việc chuẩn bị thế hệ trẻ xây dựng tương lai nhân loại. Vai trò quyết định chất lượng giáo dục là nội dung Nghị quyết Trung ương 2 khóa VIII; \"ngọn đuốc văn minh\" là của Comenxki; \"nguồn nhân lực cho xã hội\" là mục đích giáo dục của hoạt động sư phạm."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Văn bản nào của Đảng được tài liệu dẫn khi khẳng định vai trò của đội ngũ giáo viên?",
+      "pa": [
+        "Nghị quyết Hội nghị Trung ương 3 khóa VIII",
+        "Nghị quyết Hội nghị Trung ương 2 khóa VII",
+        "Nghị quyết Hội nghị Trung ương 2 khóa VIII",
+        "Nghị quyết Hội nghị Trung ương 2 khóa IX"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu dẫn Nghị quyết Hội nghị lần thứ hai Ban Chấp hành Trung ương Đảng khóa VIII. Các phương án còn lại sai số hội nghị (lần thứ ba) hoặc số khóa (VII, IX)."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo Nghị quyết Trung ương 2 khóa VIII, đội ngũ giáo viên giữ vai trò quyết định điều gì?",
+      "pa": [
+        "Chất lượng giáo dục",
+        "Tương lai nhân loại",
+        "Sự phát triển xã hội",
+        "Nhân cách người học"
+      ],
+      "dung": 0,
+      "giaiThich": "Nghị quyết khẳng định đội ngũ giáo viên giữ vai trò quyết định chất lượng giáo dục; phần ý chính cần nhớ cũng nhắc lại ý nghề giáo quyết định chất lượng giáo dục. \"Tương lai nhân loại\" gắn với Báo cáo của Ủy ban quốc tế; hai phương án còn lại không phải nội dung Nghị quyết theo tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo Nghị quyết Trung ương 2 khóa VIII, đội ngũ giáo viên được xã hội đối xử như thế nào?",
+      "pa": [
+        "Được xã hội coi trọng",
+        "Được xã hội tôn vinh",
+        "Được xã hội ưu đãi",
+        "Được xã hội bảo vệ"
+      ],
+      "dung": 1,
+      "giaiThich": "Nghị quyết khẳng định đội ngũ giáo viên được xã hội tôn vinh. \"Được xã hội coi trọng\" là cách tài liệu giới thiệu nghề giáo ở phần mở đầu; \"ưu đãi\", \"bảo vệ\" không có trong Nghị quyết theo tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, Chủ tịch Hồ Chí Minh nhận định gì về nghề đào tạo những thế hệ sau?",
+      "pa": [
+        "Là nghề cao quý nhất",
+        "Là nghề khó khăn nhất",
+        "Là nghề vẻ vang nhất",
+        "Là nghề sáng tạo bậc nhất"
+      ],
+      "dung": 2,
+      "giaiThich": "Chủ tịch Hồ Chí Minh coi nghề đào tạo những thế hệ sau là nghề vẻ vang nhất. \"Sáng tạo bậc nhất\" là nhận định của Phạm Văn Đồng về nghề dạy học; \"cao quý\" là cách tài liệu giới thiệu nghề giáo, không phải nhận định của Chủ tịch Hồ Chí Minh; \"khó khăn nhất\" không có trong tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Ngoài định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giáo viên còn làm gì với hoạt động học tập, rèn luyện của học sinh?",
+      "pa": [
+        "Giúp đỡ, giám sát và uốn nắn",
+        "Giúp đỡ, đánh giá và điều chỉnh",
+        "Quản lý, đánh giá và điều chỉnh",
+        "Giúp đỡ, kiểm tra và xếp loại"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu liệt kê đủ: định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá và điều chỉnh. Các phương án còn lại thay một hoặc hai từ bằng \"kiểm tra, xếp loại\", \"quản lý\", \"giám sát, uốn nắn\"."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Phủ định",
+      "hoi": "Việc nào KHÔNG được tài liệu nêu trong vai trò của giáo viên đối với hoạt động học tập, rèn luyện của học sinh?",
+      "pa": [
+        "Kích thích",
+        "Định hướng",
+        "Tham vấn",
+        "Kiểm soát"
+      ],
+      "dung": 3,
+      "giaiThich": "Kiểm soát không có trong danh sách. Kích thích, tham vấn, định hướng đều thuộc các việc giáo viên làm với hoạt động học tập, rèn luyện của học sinh."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Trong xu hướng \"lấy người học làm trung tâm\", giáo viên vẫn giữ vai trò gì?",
+      "pa": [
+        "Vai trò chủ đạo",
+        "Vai trò trung tâm",
+        "Vai trò thứ yếu",
+        "Vai trò phụ trợ"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu khẳng định xu hướng này không làm giảm vai trò chủ đạo của giáo viên. \"Trung tâm\" là vị trí của người học trong xu hướng này; \"phụ trợ\", \"thứ yếu\" trái với tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Tài liệu cho rằng xu hướng \"lấy người học làm trung tâm\" đòi hỏi gì ở giáo viên?",
+      "pa": [
+        "Nhường quyền tổ chức cho học sinh",
+        "Càng cần trình độ chuyên môn cao",
+        "Chú trọng hơn kỹ năng quản lý lớp",
+        "Giảm bớt việc truyền thụ tri thức"
+      ],
+      "dung": 1,
+      "giaiThich": "Theo tài liệu, giáo viên càng cần trình độ chuyên môn cao để đảm nhiệm vai trò chủ đạo. Ba phương án còn lại không có trong tài liệu; \"nhường quyền tổ chức\" còn trái với vai trò tổ chức của giáo viên."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, giáo viên còn giáo dục nhân cách học sinh bằng gì?",
+      "pa": [
+        "Hệ thống nội quy của nhà trường",
+        "Chính tri thức chuyên môn của mình",
+        "Phương tiện dạy học hiện đại",
+        "Chính nhân cách mẫu mực của mình"
+      ],
+      "dung": 3,
+      "giaiThich": "Giáo viên giáo dục nhân cách học sinh bằng chính nhân cách mẫu mực của mình, phù hợp với ý nhân cách giáo viên là công cụ quan trọng nhất của hoạt động sư phạm. Tri thức và phương tiện dạy học là công cụ nhưng không phải điều tài liệu nêu ở ý này; nội quy không có trong tài liệu."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Phần ý chính cần nhớ xác định vai trò cốt lõi của giáo viên trong nhà trường là gì?",
+      "pa": [
+        "Lực lượng trực tiếp, người truyền đạt và đánh giá",
+        "Lực lượng chủ đạo, người định hướng và tổ chức",
+        "Lực lượng chủ đạo, người quản lý và kiểm tra",
+        "Lực lượng hỗ trợ, người định hướng và tổ chức"
+      ],
+      "dung": 1,
+      "giaiThich": "Vai trò cốt lõi: giáo viên là lực lượng chủ đạo trong hoạt động giáo dục ở nhà trường, đồng thời là người định hướng và tổ chức. Các phương án còn lại thay \"chủ đạo\" bằng \"trực tiếp\", \"hỗ trợ\", hoặc thay \"định hướng và tổ chức\" bằng \"truyền đạt, đánh giá\", \"quản lý, kiểm tra\"."
+    },
+    {
+      "muc": "1.1.2",
+      "mucDo": "Thông hiểu",
+      "hoi": "Theo phần ý chính cần nhớ, điều gì là điều kiện cốt lõi vì nghề giáo giữ vai trò quyết định chất lượng giáo dục?",
+      "pa": [
+        "Rèn luyện nhân cách và năng lực nghề nghiệp",
+        "Bồi dưỡng chuyên môn và nghiệp vụ sư phạm",
+        "Rèn luyện phẩm chất và lối sống nhà giáo",
+        "Rèn luyện tri thức và kỹ năng giảng dạy"
+      ],
+      "dung": 0,
+      "giaiThich": "Phần ý chính ghi: rèn luyện nhân cách và năng lực nghề nghiệp là điều kiện cốt lõi. \"Bồi dưỡng chuyên môn, nghiệp vụ\" là quyền của nhà giáo theo Luật Giáo dục 2019; hai phương án còn lại đổi \"nhân cách và năng lực nghề nghiệp\" thành nội dung hẹp hơn."
+    }
+  ]
+}
