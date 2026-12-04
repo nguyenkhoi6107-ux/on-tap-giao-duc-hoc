@@ -1,0 +1,436 @@
+{
+  "id": "1-2-1_1-2-3_nhan-cach-giao-vien",
+  "ten": "Nhân cách của giáo viên phổ thông",
+  "ngay": "2026-12-04",
+  "cau": [
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Yêu cầu nhà giáo phải có phẩm chất, tư tưởng, đạo đức tốt, đáp ứng chuẩn nghề nghiệp được quy định tại đâu?",
+      "pa": [
+        "Điều lệ trường trung học 2020",
+        "Điều 57 Luật Giáo dục 2019",
+        "Thông tư 20/2018/TT-BGDĐT",
+        "Điều 67 Luật Giáo dục 2019"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu ghi rõ: Điều 67 Luật Giáo dục 2019 quy định nhà giáo phải có phẩm chất, tư tưởng, đạo đức tốt, đáp ứng chuẩn nghề nghiệp, có kỹ năng cập nhật và bảo đảm sức khỏe. \"Thông tư 20/2018/TT-BGDĐT\" là văn bản ban hành chuẩn nghề nghiệp (mục 1.2.2); \"Điều lệ trường trung học 2020\" quy định nhiệm vụ cụ thể của giáo viên THCS, THPT (mục nhiệm vụ, quyền hạn); \"Điều 57\" sai số điều."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo Điều 67 Luật Giáo dục 2019, ngoài phẩm chất, tư tưởng, đạo đức tốt và đáp ứng chuẩn nghề nghiệp, nhà giáo còn phải",
+      "pa": [
+        "sử dụng ngoại ngữ và ứng dụng công nghệ thông tin",
+        "không ngừng học tập, đổi mới phương pháp giảng dạy",
+        "có kỹ năng cập nhật và bảo đảm sức khỏe",
+        "có bằng cử nhân và chứng chỉ nghiệp vụ sư phạm"
+      ],
+      "dung": 2,
+      "giaiThich": "Điều 67 Luật Giáo dục 2019 liệt kê: phẩm chất, tư tưởng, đạo đức tốt; đáp ứng chuẩn nghề nghiệp; có kỹ năng cập nhật; bảo đảm sức khỏe. \"Bằng cử nhân và chứng chỉ nghiệp vụ sư phạm\" là yêu cầu về trình độ đào tạo (mục 1.2.2); \"không ngừng học tập, đổi mới phương pháp giảng dạy\" là nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019; \"ngoại ngữ, công nghệ thông tin\" thuộc Tiêu chuẩn 5 của chuẩn nghề nghiệp."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Phẩm chất nghề nghiệp của giáo viên được hiểu là gì?",
+      "pa": [
+        "Đạo đức nhà giáo và phong cách nhà giáo theo chuẩn nghề nghiệp",
+        "Sự gương mẫu, trách nhiệm, tận tâm của giáo viên với học sinh",
+        "Tư tưởng, đạo đức, lối sống của giáo viên trong công việc",
+        "Khả năng thực hiện công việc dạy học, giáo dục của giáo viên"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu định nghĩa phẩm chất nghề nghiệp là tư tưởng, đạo đức, lối sống của giáo viên trong công việc. \"Khả năng thực hiện công việc dạy học, giáo dục\" là định nghĩa năng lực nghề nghiệp; \"đạo đức nhà giáo và phong cách nhà giáo\" là nội dung Tiêu chuẩn 1 của chuẩn nghề nghiệp; \"gương mẫu, trách nhiệm, tận tâm\" chỉ là một phần trong nhóm \"các phẩm chất khác\"."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Năng lực nghề nghiệp của giáo viên được hiểu là gì?",
+      "pa": [
+        "Sự hiểu biết quy luật tâm lí, nhận thức của học sinh",
+        "Khả năng thực hiện công việc dạy học, giáo dục",
+        "Khả năng truyền đạt tri thức khoa học cho học sinh",
+        "Trình độ chuyên môn ghi trong văn bằng đào tạo"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu định nghĩa năng lực nghề nghiệp là khả năng thực hiện công việc dạy học, giáo dục. \"Truyền đạt tri thức\" chỉ là một phần bề ngoài của vai trò giáo viên; \"trình độ chuyên môn ghi trong văn bằng\" thuộc yêu cầu trình độ đào tạo (mục 1.2.2); \"hiểu quy luật tâm lí, nhận thức\" là đòi hỏi nêu ở mục đặc điểm hoạt động sư phạm."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Năng lực nghề nghiệp của giáo viên phổ thông gồm bao nhiêu nhóm?",
+      "pa": [
+        "Ba nhóm",
+        "Sáu nhóm",
+        "Năm nhóm",
+        "Bốn nhóm"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu nêu năng lực nghề nghiệp gồm năm nhóm: tìm hiểu, nắm vững đặc điểm học sinh; tổ chức dạy học và giáo dục; nghiên cứu khoa học sư phạm ứng dụng; hoạt động xã hội; tự học, tự bồi dưỡng, phát triển bản thân. Các con số còn lại đều sai."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo yêu cầu về phẩm chất nghề nghiệp, giáo viên cần thống nhất lý tưởng cách mạng với",
+      "pa": [
+        "chuẩn mực đạo đức của xã hội",
+        "lợi ích chính đáng của người học",
+        "lý tưởng nghề nghiệp",
+        "đường lối giáo dục của Nhà nước"
+      ],
+      "dung": 2,
+      "giaiThich": "Ý trong tài liệu là \"thống nhất lý tưởng cách mạng với lý tưởng nghề nghiệp\". \"Lợi ích chính đáng của người học\" xuất hiện ở nhiệm vụ chung của giáo viên (bảo vệ quyền, lợi ích chính đáng của người học); \"đường lối giáo dục\" là ý giáo viên cần hiểu đúng, không phải ý cần thống nhất; \"chuẩn mực đạo đức của xã hội\" không có trong ý này."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Tình cảm trong sáng và cao thượng của giáo viên gồm những nội dung nào?",
+      "pa": [
+        "Yêu con người, yêu nghề nghiệp, yêu thương học sinh",
+        "Yêu Tổ quốc, yêu nghề nghiệp, yêu thương học sinh",
+        "Yêu con người, yêu quê hương, yêu thương học sinh",
+        "Yêu nghề nghiệp, yêu khoa học, yêu thương học sinh"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu nêu tình cảm trong sáng và cao thượng gồm: yêu con người, yêu nghề nghiệp và yêu thương học sinh. Các phương án còn lại thay một vế bằng \"yêu quê hương\", \"yêu khoa học\" hoặc \"yêu Tổ quốc\" — không có trong tài liệu."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo yêu cầu về phẩm chất nghề nghiệp, giáo viên cần hiểu đúng nội dung nào?",
+      "pa": [
+        "Đường lối, quan điểm giáo dục của Đảng và Nhà nước",
+        "Điều lệ nhà trường của từng cấp học",
+        "Quy luật tâm lí, nhận thức của người học",
+        "Mục tiêu, nguyên lí giáo dục và chương trình giáo dục"
+      ],
+      "dung": 0,
+      "giaiThich": "Trong phẩm chất nghề nghiệp, tài liệu ghi: hiểu đúng đường lối, quan điểm giáo dục của Đảng và Nhà nước. \"Quy luật tâm lí, nhận thức\" là điều nhà giáo dục phải nắm vững, nêu ở mục đặc điểm hoạt động sư phạm; \"mục tiêu, nguyên lí giáo dục\" gắn với nhiệm vụ giảng dạy theo Luật Giáo dục 2019; \"điều lệ nhà trường\" gắn với nhiệm vụ gương mẫu thực hiện pháp luật."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Phủ định",
+      "hoi": "Cặp phẩm chất nào KHÔNG thuộc nhóm \"các phẩm chất khác\" trong phẩm chất nghề nghiệp?",
+      "pa": [
+        "Sáng tạo, dân chủ",
+        "Tận tâm, kỷ luật",
+        "Gương mẫu, trách nhiệm",
+        "Kỷ luật, khoa học"
+      ],
+      "dung": 0,
+      "giaiThich": "Nhóm \"các phẩm chất khác\" gồm: gương mẫu, trách nhiệm, tận tâm, kỷ luật, khoa học. Các cặp \"gương mẫu, trách nhiệm\", \"tận tâm, kỷ luật\", \"kỷ luật, khoa học\" đều có trong danh sách. \"Sáng tạo, dân chủ\" không thuộc nhóm này (\"dân chủ\" xuất hiện ở Tiêu chuẩn 3 về môi trường giáo dục)."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "\"Xác định nội dung, cách thức tìm hiểu học sinh và tập thể học sinh\" thuộc nhóm năng lực nào?",
+      "pa": [
+        "Tổ chức dạy học và giáo dục",
+        "Tìm hiểu, nắm vững đặc điểm học sinh",
+        "Nghiên cứu khoa học sư phạm ứng dụng",
+        "Hoạt động xã hội"
+      ],
+      "dung": 1,
+      "giaiThich": "Nhóm \"Tìm hiểu, nắm vững đặc điểm học sinh\" gồm: xác định nội dung, cách thức tìm hiểu học sinh và tập thể học sinh; thu thập, xử lí thông tin; vận dụng phương pháp tác động phù hợp. \"Tổ chức dạy học và giáo dục\" là thiết kế kế hoạch, tổ chức, đánh giá; \"Hoạt động xã hội\" là phối hợp, giao tiếp, xử lí tình huống; \"Nghiên cứu khoa học sư phạm ứng dụng\" là phát hiện vấn đề, lập đề cương, nghiên cứu."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "\"Thiết kế kế hoạch dạy học, giáo dục; tổ chức hoạt động theo kế hoạch\" thuộc nhóm năng lực nào?",
+      "pa": [
+        "Tổ chức dạy học và giáo dục",
+        "Tự học, tự bồi dưỡng, phát triển bản thân",
+        "Tìm hiểu, nắm vững đặc điểm học sinh",
+        "Nghiên cứu khoa học sư phạm ứng dụng"
+      ],
+      "dung": 0,
+      "giaiThich": "Nhóm \"Tổ chức dạy học và giáo dục\" gồm: thiết kế kế hoạch dạy học, giáo dục; tổ chức hoạt động theo kế hoạch; đánh giá kết quả. \"Nghiên cứu khoa học sư phạm ứng dụng\" cũng có lập kế hoạch nhưng là kế hoạch nghiên cứu; \"Tìm hiểu đặc điểm học sinh\" là thu thập, xử lí thông tin về học sinh; \"Tự học, tự bồi dưỡng\" là thích ứng, tự học, ứng dụng CNTT."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "\"Phát hiện vấn đề nghiên cứu; lập đề cương, kế hoạch\" thuộc nhóm năng lực nào?",
+      "pa": [
+        "Tìm hiểu, nắm vững đặc điểm học sinh",
+        "Tổ chức dạy học và giáo dục",
+        "Tự học, tự bồi dưỡng, phát triển bản thân",
+        "Nghiên cứu khoa học sư phạm ứng dụng"
+      ],
+      "dung": 3,
+      "giaiThich": "Nhóm \"Nghiên cứu khoa học sư phạm ứng dụng\" gồm: phát hiện vấn đề nghiên cứu; lập đề cương, kế hoạch; tổ chức nghiên cứu; trình bày, đánh giá kết quả. \"Tổ chức dạy học và giáo dục\" là thiết kế kế hoạch dạy học, giáo dục; \"Tự học, tự bồi dưỡng\" và \"Tìm hiểu đặc điểm học sinh\" không có nội dung lập đề cương nghiên cứu."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "\"Xử lí tình huống giáo dục\" thuộc nhóm năng lực nghề nghiệp nào?",
+      "pa": [
+        "Hoạt động xã hội",
+        "Tìm hiểu, nắm vững đặc điểm học sinh",
+        "Tự học, tự bồi dưỡng, phát triển bản thân",
+        "Tổ chức dạy học và giáo dục"
+      ],
+      "dung": 0,
+      "giaiThich": "Nhóm \"Hoạt động xã hội\" gồm: phối hợp các lực lượng giáo dục; giao tiếp, tư vấn, hỗ trợ trong các mối quan hệ xã hội; xử lí tình huống giáo dục. Dễ nhầm sang \"Tổ chức dạy học và giáo dục\" hay \"Tìm hiểu đặc điểm học sinh\" (vận dụng phương pháp tác động phù hợp), nhưng tài liệu xếp ý này vào Hoạt động xã hội."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Nhận biết",
+      "hoi": "\"Phát triển năng lực thích ứng, thích nghi với sự thay đổi\" thuộc nhóm năng lực nào?",
+      "pa": [
+        "Hoạt động xã hội",
+        "Tổ chức dạy học và giáo dục",
+        "Tự học, tự bồi dưỡng, phát triển bản thân",
+        "Nghiên cứu khoa học sư phạm ứng dụng"
+      ],
+      "dung": 2,
+      "giaiThich": "Nhóm \"Tự học, tự bồi dưỡng, phát triển bản thân\" gồm: phát triển năng lực thích ứng, thích nghi với sự thay đổi; tự học, tự bồi dưỡng chuyên môn, nghiệp vụ; ứng dụng CNTT, sử dụng ngoại ngữ. Ba nhóm còn lại không chứa ý thích ứng với sự thay đổi."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Thông hiểu",
+      "hoi": "Trong năm nhóm năng lực nghề nghiệp, \"ứng dụng công nghệ thông tin, sử dụng ngoại ngữ\" được xếp vào nhóm nào?",
+      "pa": [
+        "Tự học, tự bồi dưỡng, phát triển bản thân",
+        "Hoạt động xã hội",
+        "Tổ chức dạy học và giáo dục",
+        "Nghiên cứu khoa học sư phạm ứng dụng"
+      ],
+      "dung": 0,
+      "giaiThich": "Theo bảng năm nhóm năng lực, ứng dụng CNTT và sử dụng ngoại ngữ nằm trong nhóm \"Tự học, tự bồi dưỡng, phát triển bản thân\". Dễ nhầm vì trong chuẩn nghề nghiệp, ngoại ngữ và CNTT lại là một tiêu chuẩn riêng (Tiêu chuẩn 5); các nhóm \"Tổ chức dạy học\", \"Hoạt động xã hội\", \"Nghiên cứu khoa học\" không chứa ý này."
+    },
+    {
+      "muc": "1.2.1",
+      "mucDo": "Phủ định",
+      "hoi": "Nhóm năng lực nào KHÔNG nằm trong năm nhóm năng lực nghề nghiệp của giáo viên phổ thông?",
+      "pa": [
+        "Nghiên cứu khoa học sư phạm ứng dụng",
+        "Tìm hiểu, nắm vững đặc điểm học sinh",
+        "Hoạt động xã hội",
+        "Quản lí, điều hành nhà trường"
+      ],
+      "dung": 3,
+      "giaiThich": "Năm nhóm năng lực gồm: tìm hiểu, nắm vững đặc điểm học sinh; tổ chức dạy học và giáo dục; nghiên cứu khoa học sư phạm ứng dụng; hoạt động xã hội; tự học, tự bồi dưỡng, phát triển bản thân. \"Quản lí, điều hành nhà trường\" không có trong danh sách."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Giáo viên tiểu học có bằng cử nhân chuyên ngành phù hợp (không phải ngành đào tạo giáo viên tiểu học) cần có thêm",
+      "pa": [
+        "bằng thạc sĩ ngành giáo dục tiểu học",
+        "chứng chỉ bồi dưỡng nghiệp vụ sư phạm",
+        "chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học",
+        "chứng chỉ chức danh nghề nghiệp giáo viên"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu nêu giáo viên tiểu học cần bằng cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm. \"Chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học\" là yêu cầu với giáo viên THCS, THPT; \"chức danh nghề nghiệp\" gắn với quyền được thay đổi hạng chức danh; \"bằng thạc sĩ\" không có trong tài liệu."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Yêu cầu \"chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học\" áp dụng cho giáo viên cấp học nào?",
+      "pa": [
+        "Tiểu học, THCS và THPT",
+        "Tiểu học và THCS",
+        "THCS và THPT",
+        "Chỉ riêng trung học phổ thông"
+      ],
+      "dung": 2,
+      "giaiThich": "Tài liệu ghi: giáo viên THCS, THPT cần bằng cử nhân tương ứng và chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học. Giáo viên tiểu học cần chứng chỉ bồi dưỡng nghiệp vụ sư phạm (không có chữ \"trung học\"); \"chỉ riêng THPT\" bỏ sót THCS."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông được ban hành theo văn bản nào?",
+      "pa": [
+        "Thông tư 18/2020/TT-BGDĐT",
+        "Thông tư 20/2018/TT-BGDĐT",
+        "Thông tư 20/2019/TT-BGDĐT",
+        "Thông tư 02/2018/TT-BGDĐT"
+      ],
+      "dung": 1,
+      "giaiThich": "Tài liệu ghi chuẩn nghề nghiệp theo Thông tư 20/2018/TT-BGDĐT. Các phương án còn lại sai số hiệu hoặc năm (2019 là năm của Luật Giáo dục, 2020 là năm của các Điều lệ trường)."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Tiêu chuẩn \"Phẩm chất nhà giáo\" trong chuẩn nghề nghiệp gồm những nội dung nào?",
+      "pa": [
+        "Đạo đức nhà giáo và phong cách nhà giáo",
+        "Đạo đức nhà giáo và tư vấn, hỗ trợ học sinh",
+        "Phong cách nhà giáo và văn hóa nhà trường",
+        "Đạo đức nhà giáo và chuyên môn bản thân"
+      ],
+      "dung": 0,
+      "giaiThich": "Tiêu chuẩn 1 - Phẩm chất nhà giáo gồm đạo đức nhà giáo và phong cách nhà giáo. \"Chuyên môn bản thân\" và \"tư vấn, hỗ trợ học sinh\" thuộc Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ); \"văn hóa nhà trường\" thuộc Tiêu chuẩn 3 (Xây dựng môi trường giáo dục)."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Trong chuẩn nghề nghiệp, nội dung \"tư vấn và hỗ trợ học sinh\" thuộc tiêu chuẩn nào?",
+      "pa": [
+        "Phát triển chuyên môn, nghiệp vụ",
+        "Xây dựng môi trường giáo dục",
+        "Phẩm chất nhà giáo",
+        "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
+      ],
+      "dung": 0,
+      "giaiThich": "Tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" gồm: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. Dễ nhầm với \"Xây dựng môi trường giáo dục\" (an toàn, lành mạnh, dân chủ, văn hóa nhà trường) hoặc với nhóm năng lực Hoạt động xã hội (có ý tư vấn, hỗ trợ)."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Trong chuẩn nghề nghiệp, nội dung \"phòng chống bạo lực học đường\" thuộc tiêu chuẩn nào?",
+      "pa": [
+        "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
+        "Phát triển chuyên môn, nghiệp vụ",
+        "Phẩm chất nhà giáo",
+        "Xây dựng môi trường giáo dục"
+      ],
+      "dung": 3,
+      "giaiThich": "Tiêu chuẩn \"Xây dựng môi trường giáo dục\" gồm: môi trường an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường; xây dựng văn hóa nhà trường. \"Phẩm chất nhà giáo\" là đạo đức, phong cách nhà giáo; \"Phát triển chuyên môn, nghiệp vụ\" là chuyên môn, kế hoạch, phương pháp, kiểm tra đánh giá, tư vấn; tiêu chuẩn về quan hệ nhà trường - gia đình - xã hội không chứa ý này."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Phủ định",
+      "hoi": "Nội dung nào KHÔNG thuộc tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" trong chuẩn nghề nghiệp?",
+      "pa": [
+        "Sử dụng phương pháp dạy học",
+        "Kiểm tra, đánh giá",
+        "Xây dựng kế hoạch dạy học và giáo dục",
+        "Xây dựng văn hóa nhà trường"
+      ],
+      "dung": 3,
+      "giaiThich": "Tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" gồm: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. \"Xây dựng văn hóa nhà trường\" thuộc tiêu chuẩn \"Xây dựng môi trường giáo dục\"."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Tiêu chuẩn 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có tên là gì?",
+      "pa": [
+        "Xây dựng quan hệ thân thiện, dân chủ với cha mẹ học sinh",
+        "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
+        "Phối hợp các lực lượng giáo dục trong và ngoài nhà trường",
+        "Phát triển quan hệ giữa giáo viên, học sinh và cộng đồng"
+      ],
+      "dung": 1,
+      "giaiThich": "Tiêu chuẩn 4 là \"Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội\". \"Phối hợp các lực lượng giáo dục\" là một ý của nhóm năng lực Hoạt động xã hội; \"quan hệ thân thiện, dân chủ với cha mẹ học sinh\" là nhiệm vụ giáo viên tiểu học theo Điều lệ 2020; phương án còn lại đổi các vế của tên tiêu chuẩn."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Tiêu chuẩn 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+      "pa": [
+        "Sử dụng ngoại ngữ và tin học, khai thác học liệu số trong dạy học",
+        "Tự học, tự bồi dưỡng, sử dụng ngoại ngữ và công nghệ thông tin",
+        "Ứng dụng công nghệ thông tin, đổi mới phương pháp dạy học",
+        "Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin"
+      ],
+      "dung": 3,
+      "giaiThich": "Tiêu chuẩn 5 là sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin trong dạy học, giáo dục. \"Học liệu số\" thuộc hình thức phát triển nghề nghiệp bằng CNTT (mục 1.2.3); \"đổi mới phương pháp giảng dạy\" là nhiệm vụ chung theo Luật Giáo dục 2019; \"tự học, tự bồi dưỡng\" là tên nhóm năng lực nghề nghiệp."
+    },
+    {
+      "muc": "1.2.2",
+      "mucDo": "Nhận biết",
+      "hoi": "Tiêu chuẩn \"Xây dựng môi trường giáo dục\" là tiêu chuẩn thứ mấy trong chuẩn nghề nghiệp?",
+      "pa": [
+        "Tiêu chuẩn 4",
+        "Tiêu chuẩn 3",
+        "Tiêu chuẩn 5",
+        "Tiêu chuẩn 2"
+      ],
+      "dung": 1,
+      "giaiThich": "Thứ tự trong chuẩn nghề nghiệp: 1 - Phẩm chất nhà giáo; 2 - Phát triển chuyên môn, nghiệp vụ; 3 - Xây dựng môi trường giáo dục; 4 - Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội; 5 - Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng CNTT."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Theo tài liệu, phát triển nghề nghiệp của giáo viên diễn ra khi nào?",
+      "pa": [
+        "Trong những năm đầu giáo viên mới vào nghề",
+        "Chủ yếu trong giai đoạn đào tạo ở trường sư phạm",
+        "Suốt quá trình nghề nghiệp của giáo viên",
+        "Khi giáo viên chưa đạt chuẩn nghề nghiệp"
+      ],
+      "dung": 2,
+      "giaiThich": "Phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp qua học tập, nghiên cứu và tích lũy kinh nghiệm, diễn ra suốt quá trình nghề nghiệp chứ không chỉ trong đào tạo. Các phương án còn lại thu hẹp thời gian, trái với ý \"không chỉ trong đào tạo\"."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Hoạt động phát triển nghề nghiệp giáo viên có thể diễn ra theo hình thức nào?",
+      "pa": [
+        "Chính thức, qua tổ chuyên môn và nhà trường",
+        "Chỉ chính thức, theo quy định của ngành",
+        "Chủ yếu không chính thức, do giáo viên tự chọn",
+        "Cả chính thức và không chính thức"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu nêu hoạt động phát triển có thể diễn ra theo nhiều hình thức, cả chính thức và không chính thức. Các phương án còn lại chỉ giữ một loại hình thức hoặc thêm từ tuyệt đối \"chỉ\", \"chủ yếu\"."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Hình thức nào được tài liệu xác định là nơi trực tiếp thực hiện bồi dưỡng giáo viên?",
+      "pa": [
+        "Tự định hướng, tự bồi dưỡng",
+        "Sinh hoạt tổ, nhóm chuyên môn",
+        "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+        "Chương trình bồi dưỡng, tập huấn thường xuyên"
+      ],
+      "dung": 1,
+      "giaiThich": "Sinh hoạt tổ, nhóm chuyên môn là nơi trực tiếp thực hiện bồi dưỡng: phát hiện điểm mạnh, điểm yếu; nghiên cứu bài học, sinh hoạt chuyên đề, dự giờ. \"Bồi dưỡng, tập huấn thường xuyên\" là hội thảo, hội nghị, tư vấn chuyên gia; \"Tự định hướng\" là tự đánh giá, lập kế hoạch cá nhân; \"Kết nối đồng nghiệp\" là cộng đồng học tập, nhóm cố vấn."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Hình thức phát triển nghề nghiệp nào hiệu quả cao hơn khi có nhiều nhóm giáo viên cùng trường, cùng bộ phận tham gia?",
+      "pa": [
+        "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+        "Chương trình bồi dưỡng, tập huấn thường xuyên",
+        "Sinh hoạt tổ, nhóm chuyên môn",
+        "Ứng dụng công nghệ thông tin"
+      ],
+      "dung": 0,
+      "giaiThich": "Tài liệu ghi hình thức kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp (cộng đồng học tập chuyên môn, nhóm cố vấn, quan sát lẫn nhau) có hiệu quả cao hơn khi có sự tham gia của nhiều nhóm giáo viên cùng trường, cùng bộ phận. Ba hình thức còn lại không gắn với nhận định này."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Nhận biết",
+      "hoi": "\"Tự đánh giá phẩm chất, năng lực; đặt mục tiêu, xây dựng kế hoạch cá nhân\" là nội dung của hình thức nào?",
+      "pa": [
+        "Sinh hoạt tổ, nhóm chuyên môn",
+        "Tự định hướng, tự bồi dưỡng",
+        "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+        "Chương trình bồi dưỡng, tập huấn thường xuyên"
+      ],
+      "dung": 1,
+      "giaiThich": "Hình thức tự định hướng, tự bồi dưỡng gồm: tự đánh giá phẩm chất, năng lực; đặt mục tiêu, xây dựng kế hoạch cá nhân; tự học những nội dung còn hạn chế. \"Sinh hoạt tổ\" là phát hiện điểm mạnh, điểm yếu qua dự giờ, chuyên đề; hai hình thức còn lại dựa vào đồng nghiệp hoặc chương trình của ngành."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Nhận biết",
+      "hoi": "Hội thảo, hội nghị và tư vấn của chuyên gia thuộc hình thức phát triển nghề nghiệp nào?",
+      "pa": [
+        "Tự định hướng, tự bồi dưỡng",
+        "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+        "Chương trình bồi dưỡng, tập huấn thường xuyên",
+        "Sinh hoạt tổ, nhóm chuyên môn"
+      ],
+      "dung": 2,
+      "giaiThich": "Chương trình bồi dưỡng, tập huấn thường xuyên được thực hiện theo quy định của ngành, gồm hội thảo, hội nghị, tư vấn của chuyên gia. \"Sinh hoạt tổ\" là nghiên cứu bài học, dự giờ; \"Kết nối đồng nghiệp\" là nhóm cố vấn, huấn luyện, quan sát lẫn nhau; \"Tự định hướng\" là tự đánh giá, tự học."
+    },
+    {
+      "muc": "1.2.3",
+      "mucDo": "Tình huống",
+      "hoi": "Cô Lan học bằng giáo trình điện tử, bài giảng điện tử và tham gia khóa bồi dưỡng qua Internet. Cô đang phát triển nghề nghiệp theo hình thức nào?",
+      "pa": [
+        "Tự định hướng, tự bồi dưỡng",
+        "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+        "Chương trình bồi dưỡng, tập huấn thường xuyên",
+        "Ứng dụng công nghệ thông tin"
+      ],
+      "dung": 3,
+      "giaiThich": "Tài liệu xếp việc sử dụng học liệu số (giáo trình điện tử, bài giảng điện tử) và bồi dưỡng qua mạng Internet vào hình thức ứng dụng công nghệ thông tin. \"Tự định hướng\" là tự đánh giá, lập kế hoạch cá nhân; \"tập huấn thường xuyên\" là hội thảo, hội nghị, chuyên gia; \"kết nối đồng nghiệp\" là cộng đồng học tập, nhóm cố vấn."
+    }
+  ]
+}
