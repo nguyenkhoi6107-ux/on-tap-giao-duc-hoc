@@ -340,6 +340,214 @@
    ],
    "dung": 0,
    "giaiThich": "Tài liệu: khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục, trên cơ sở kiến thức và kĩ năng sư phạm. Các phương án khác đổi “thực hiện” thành “hoàn thành”, “sư phạm” thành “đời sống”, hoặc bỏ “dạy học”."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 67 Luật Giáo dục 2019, nhà giáo phải bảo đảm điều gì theo yêu cầu nghề nghiệp?",
+   "pa": [
+    "Trình độ ngoại ngữ",
+    "Sức khoẻ",
+    "Kĩ năng sống",
+    "Năng lực nghiên cứu"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều 67 Luật Giáo dục 2019 nêu tiêu chuẩn: phẩm chất, tư tưởng, đạo đức tốt; đáp ứng chuẩn nghề nghiệp theo vị trí việc làm; có kĩ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ; bảo đảm sức khoẻ theo yêu cầu nghề nghiệp."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 67 Luật Giáo dục 2019, chuẩn nghề nghiệp mà nhà giáo phải đáp ứng được xác định theo căn cứ nào?",
+   "pa": [
+    "Vị trí việc làm",
+    "Cấp học giảng dạy",
+    "Hạng chức danh nghề nghiệp",
+    "Trình độ đào tạo"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều 67 Luật Giáo dục 2019: đáp ứng chuẩn nghề nghiệp theo vị trí việc làm."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 67 Luật Giáo dục 2019, nhà giáo phải có kĩ năng gì?",
+   "pa": [
+    "Cập nhật, nâng cao phẩm chất đạo đức, chính trị",
+    "Nghiên cứu, nâng cao năng lực chuyên môn, nghiệp vụ",
+    "Cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ",
+    "Cập nhật, đổi mới phương pháp giảng dạy, giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 67 nêu \"có kĩ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ\"."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, các yêu cầu đối với nhân cách người giáo viên phổ thông được xây dựng từ đâu?",
+   "pa": [
+    "Những quyền chung của nhà giáo",
+    "Những đặc điểm hoạt động sư phạm",
+    "Những tiêu chuẩn của chuẩn nghề nghiệp",
+    "Những nhiệm vụ chung của nhà giáo"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu viết: \"Từ những nhiệm vụ chung của nhà giáo, các yêu cầu đối với nhân cách người giáo viên phổ thông như sau\"."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Yêu cầu về nhân cách người giáo viên phổ thông gồm những nhóm nào?",
+   "pa": [
+    "Phẩm chất nghề nghiệp và kĩ năng nghề nghiệp",
+    "Phẩm chất nghề nghiệp và năng lực nghề nghiệp",
+    "Phẩm chất chính trị và năng lực chuyên môn",
+    "Phẩm chất đạo đức và năng lực sư phạm"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu chia thành 1) Phẩm chất nghề nghiệp và 2) Năng lực nghề nghiệp."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Phẩm chất nghề nghiệp của giáo viên phổ thông gồm mấy nhóm nội dung?",
+   "pa": [
+    "Hai nhóm",
+    "Bốn nhóm",
+    "Ba nhóm",
+    "Năm nhóm"
+   ],
+   "dung": 2,
+   "giaiThich": "Gồm ba nhóm: thế giới quan khoa học, lập trường tư tưởng chính trị...; tình cảm trong sáng và cao thượng; các phẩm chất nhân cách đặc thù khác. \"Năm nhóm\" là số nhóm năng lực nghề nghiệp."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên cần thống nhất giữa lí tưởng cách mạng và lí tưởng nào?",
+   "pa": [
+    "Lí tưởng sống",
+    "Lí tưởng chính trị",
+    "Lí tưởng đạo đức",
+    "Lí tưởng nghề nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Phẩm chất nghề nghiệp yêu cầu thống nhất giữa lí tưởng cách mạng và lí tưởng nghề nghiệp."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong tình cảm trong sáng và cao thượng của giáo viên, tình cảm nào được nêu \"nói riêng\"?",
+   "pa": [
+    "Tình yêu thương học sinh",
+    "Tình yêu nghề nghiệp",
+    "Tình yêu con người",
+    "Tình yêu quê hương"
+   ],
+   "dung": 0,
+   "giaiThich": "Tình cảm gồm tình yêu con người nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh nói riêng."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Phẩm chất nào được liệt kê trong các phẩm chất nhân cách đặc thù khác của giáo viên?",
+   "pa": [
+    "Gương mẫu, trách nhiệm, tận tuỵ, kỉ luật, sáng tạo",
+    "Gương mẫu, công bằng, tận tâm, kỉ luật, khoa học",
+    "Gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học",
+    "Mẫu mực, trách nhiệm, tận tâm, đoàn kết, khoa học"
+   ],
+   "dung": 2,
+   "giaiThich": "Các phẩm chất khác gồm gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học..."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Năng lực nghề nghiệp của giáo viên được hình thành và phát triển trên cơ sở nào?",
+   "pa": [
+    "Vận dụng hệ thống phẩm chất và kinh nghiệm nghề nghiệp",
+    "Vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết",
+    "Tích luỹ hệ thống kiến thức chuyên môn và kĩ năng sống",
+    "Học tập hệ thống chuẩn nghề nghiệp và kĩ năng sư phạm"
+   ],
+   "dung": 1,
+   "giaiThich": "Năng lực nghề nghiệp được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kĩ năng sư phạm cần thiết của người giáo viên."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Lập kế hoạch cụ thể để tìm hiểu học sinh\" thuộc nhóm năng lực nào?",
+   "pa": [
+    "Tìm hiểu và nắm vững đặc điểm học sinh",
+    "Tổ chức dạy học và giáo dục",
+    "Hoạt động xã hội",
+    "Nghiên cứu khoa học sư phạm ứng dụng"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhóm năng lực tìm hiểu và nắm vững đặc điểm học sinh gồm: xác định nội dung tìm hiểu; xác định cách thức; lập kế hoạch cụ thể; thu thập và xử lí thông tin; vận dụng các phương pháp tác động phù hợp."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Đánh giá kết quả dạy học và giáo dục học sinh\" thuộc nhóm năng lực nào?",
+   "pa": [
+    "Tìm hiểu và nắm vững đặc điểm học sinh",
+    "Hoạt động xã hội",
+    "Tự học, tự bồi dưỡng, phát triển bản thân",
+    "Tổ chức dạy học và giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhóm năng lực tổ chức dạy học và giáo dục gồm thiết kế kế hoạch; tổ chức hoạt động theo kế hoạch; đánh giá kết quả dạy học và giáo dục học sinh."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Trình bày, công bố, đánh giá kết quả nghiên cứu\" thuộc nhóm năng lực nào?",
+   "pa": [
+    "Nghiên cứu khoa học sư phạm ứng dụng",
+    "Tổ chức dạy học và giáo dục",
+    "Hoạt động xã hội",
+    "Tự học, tự bồi dưỡng, phát triển bản thân"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhóm nghiên cứu khoa học sư phạm ứng dụng gồm phát hiện vấn đề; lập đề cương, kế hoạch; tổ chức nghiên cứu; trình bày, công bố, đánh giá kết quả nghiên cứu."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội\" thuộc nhóm năng lực nào?",
+   "pa": [
+    "Tìm hiểu và nắm vững đặc điểm học sinh",
+    "Tổ chức dạy học và giáo dục",
+    "Tự học, tự bồi dưỡng, phát triển bản thân",
+    "Hoạt động xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhóm năng lực hoạt động xã hội gồm phối hợp các lực lượng giáo dục; giao tiếp, tham vấn, tư vấn, hỗ trợ trong các mối quan hệ xã hội; xử lí tình huống giáo dục."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Phát triển kĩ năng sống\" thuộc nhóm năng lực nào?",
+   "pa": [
+    "Hoạt động xã hội",
+    "Tự học, tự bồi dưỡng, phát triển bản thân",
+    "Tổ chức dạy học và giáo dục",
+    "Tìm hiểu và nắm vững đặc điểm học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhóm tự học, tự bồi dưỡng, phát triển bản thân gồm: phát triển năng lực thích ứng; tự học, tự bồi dưỡng chuyên môn, nghiệp vụ; phát triển kĩ năng sống; ứng dụng công nghệ thông tin, sử dụng ngoại ngữ."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Phủ định",
+   "hoi": "Nội dung nào KHÔNG thuộc nhóm năng lực nghiên cứu khoa học sư phạm ứng dụng?",
+   "pa": [
+    "Phát hiện vấn đề nghiên cứu",
+    "Lập đề cương, kế hoạch nghiên cứu",
+    "Thiết kế kế hoạch dạy học và giáo dục học sinh",
+    "Tổ chức nghiên cứu"
+   ],
+   "dung": 2,
+   "giaiThich": "Thiết kế kế hoạch dạy học và giáo dục học sinh thuộc nhóm năng lực tổ chức dạy học và giáo dục; ba ý còn lại thuộc nhóm nghiên cứu khoa học sư phạm ứng dụng."
   }
  ]
 }

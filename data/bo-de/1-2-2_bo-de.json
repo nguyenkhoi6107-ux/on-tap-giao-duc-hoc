@@ -171,6 +171,253 @@
    ],
    "dung": 0,
    "giaiThich": "Tên chính xác của Tiêu chuẩn 2 là \"Phát triển chuyên môn, nghiệp vụ\". \"Bồi dưỡng chuyên môn, nghiệp vụ\" gắn với quyền và nhiệm vụ tự học, tự bồi dưỡng; \"năng lực dạy học, giáo dục\" là cách tài liệu định nghĩa năng lực nghề nghiệp ở mục 1.2.1."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường tiểu học (2020), trình độ chuẩn được đào tạo của giáo viên tiểu học là gì?",
+   "pa": [
+    "Cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
+    "Cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
+    "Cao đẳng ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
+    "Cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân bất kì ngành nào và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều lệ trường tiểu học (2020) quy định trình độ chuẩn là cử nhân ngành đào tạo giáo viên tiểu học hoặc cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học. Nhiễu bị đổi cấp học, bậc trình độ hoặc bỏ điều kiện \"chuyên ngành phù hợp\"."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường THCS, THPT (2020), trình độ chuẩn được đào tạo của giáo viên trung học là gì?",
+   "pa": [
+    "Cử nhân ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
+    "Thạc sĩ ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
+    "Cử nhân ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
+    "Cử nhân ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục phổ thông"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều lệ trường THCS, THPT (2020): cử nhân ngành đào tạo giáo viên trung học hoặc cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 1 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm những tiêu chí nào?",
+   "pa": [
+    "Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Phong cách nhà giáo",
+    "Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Phát triển chuyên môn bản thân",
+    "Tiêu chí 1. Phong cách nhà giáo; Tiêu chí 2. Xây dựng văn hóa nhà trường",
+    "Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Tư vấn và hỗ trợ học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chuẩn 1 (Phẩm chất nhà giáo) gồm Tiêu chí 1. Đạo đức nhà giáo và Tiêu chí 2. Phong cách nhà giáo."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 2 \"Phát triển chuyên môn, nghiệp vụ\" gồm bao nhiêu tiêu chí và từ tiêu chí số mấy đến số mấy?",
+   "pa": [
+    "Năm tiêu chí, từ Tiêu chí 2 đến Tiêu chí 6",
+    "Bốn tiêu chí, từ Tiêu chí 3 đến Tiêu chí 6",
+    "Ba tiêu chí, từ Tiêu chí 8 đến Tiêu chí 10",
+    "Năm tiêu chí, từ Tiêu chí 3 đến Tiêu chí 7"
+   ],
+   "dung": 3,
+   "giaiThich": "Tiêu chuẩn 2 gồm Tiêu chí 3 (Phát triển chuyên môn bản thân), 4 (Xây dựng kế hoạch dạy học và giáo dục), 5 (Sử dụng phương pháp dạy học và giáo dục), 6 (Kiểm tra, đánh giá), 7 (Tư vấn và hỗ trợ học sinh)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Phát triển chuyên môn bản thân theo hướng phát triển phẩm chất, năng lực học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chí 4: Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 5 là sử dụng phương pháp; Tiêu chí 6 là kiểm tra, đánh giá."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Tư vấn và hỗ trợ học sinh theo hướng phát triển phẩm chất, năng lực học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Tiêu chí 5 là sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 6 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Thực hiện quyền dân chủ trong nhà trường theo hướng phát triển phẩm chất, năng lực học sinh",
+    "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Tiêu chí 6: Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 7 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Xây dựng văn hóa nhà trường",
+    "Tư vấn và hỗ trợ học sinh",
+    "Thực hiện quyền dân chủ trong nhà trường",
+    "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chí 7 là tư vấn và hỗ trợ học sinh, thuộc Tiêu chuẩn 2."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 3 \"Xây dựng môi trường giáo dục\" gồm các tiêu chí nào?",
+   "pa": [
+    "Tiêu chí 7, 8, 9",
+    "Tiêu chí 8, 9, 10, 11",
+    "Tiêu chí 9, 10, 11",
+    "Tiêu chí 8, 9, 10"
+   ],
+   "dung": 3,
+   "giaiThich": "Tiêu chuẩn 3 gồm Tiêu chí 8 (Xây dựng văn hóa nhà trường), 9 (Thực hiện quyền dân chủ trong nhà trường), 10 (Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 9 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Xây dựng văn hóa nhà trường",
+    "Thực hiện quyền dân chủ trong nhà trường",
+    "Thực hiện và xây dựng trường học an toàn",
+    "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chí 9: Thực hiện quyền dân chủ trong nhà trường; Tiêu chí 8 là xây dựng văn hóa nhà trường; Tiêu chí 10 là trường học an toàn, phòng chống bạo lực học đường."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm các tiêu chí nào?",
+   "pa": [
+    "Tiêu chí 11, 12, 13",
+    "Tiêu chí 10, 11, 12",
+    "Tiêu chí 11, 12, 13, 14",
+    "Tiêu chí 12, 13, 14"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chuẩn 4 gồm Tiêu chí 11 (Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ và các bên liên quan), 12 (Phối hợp ... thực hiện hoạt động dạy học), 13 (Phối hợp ... thực hiện giáo dục đạo đức, lối sống)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 11 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh",
+    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh",
+    "Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan",
+    "Tạo dựng mối quan hệ hợp tác với nhà trường và cộng đồng nơi học sinh sinh sống"
+   ],
+   "dung": 2,
+   "giaiThich": "Tiêu chí 11: tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan; Tiêu chí 12 và 13 là hai tiêu chí phối hợp."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 13 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh",
+    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh",
+    "Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh",
+    "Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chí 12 phối hợp để thực hiện hoạt động dạy học; Tiêu chí 13 phối hợp để thực hiện giáo dục đạo đức, lối sống."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm các tiêu chí nào?",
+   "pa": [
+    "Tiêu chí 14, 15",
+    "Tiêu chí 13, 14",
+    "Tiêu chí 14, 15, 16",
+    "Tiêu chí 12, 13, 14"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chuẩn 5 gồm Tiêu chí 14 (Sử dụng ngoại ngữ hoặc tiếng dân tộc) và Tiêu chí 15 (Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chí 14 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ",
+    "Phát triển chuyên môn bản thân",
+    "Sử dụng ngoại ngữ hoặc tiếng dân tộc",
+    "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Tiêu chí 14 là sử dụng ngoại ngữ hoặc tiếng dân tộc; Tiêu chí 15 là ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm bao nhiêu tiêu chuẩn và bao nhiêu tiêu chí?",
+   "pa": [
+    "Năm tiêu chuẩn, mười ba tiêu chí",
+    "Bốn tiêu chuẩn, mười lăm tiêu chí",
+    "Sáu tiêu chuẩn, mười lăm tiêu chí",
+    "Năm tiêu chuẩn, mười lăm tiêu chí"
+   ],
+   "dung": 3,
+   "giaiThich": "Thông tư 20/2018/TT-BGDĐT: 5 tiêu chuẩn (Tiêu chuẩn 1–5) và 15 tiêu chí (Tiêu chí 1–15)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu nào thuộc Tiêu chuẩn 1 \"Phẩm chất nhà giáo\" của chuẩn nghề nghiệp?",
+   "pa": [
+    "Nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ",
+    "Thực hiện xây dựng môi trường giáo dục an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường",
+    "Tham gia tổ chức, thực hiện hoạt động phát triển mối quan hệ giữa nhà trường, gia đình, xã hội",
+    "Tuân thủ và rèn luyện đạo đức nhà giáo; chia sẻ kinh nghiệm, hỗ trợ đồng nghiệp trong rèn luyện đạo đức, tạo dựng phong cách nhà giáo"
+   ],
+   "dung": 3,
+   "giaiThich": "Tiêu chuẩn 1 yêu cầu tuân thủ các quy định và rèn luyện đạo đức nhà giáo; chia sẻ kinh nghiệm, hỗ trợ đồng nghiệp trong rèn luyện đạo đức và tạo dựng phong cách nhà giáo. Các phương án còn lại lần lượt là yêu cầu của Tiêu chuẩn 2, 3, 4."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu \"nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực\" thuộc tiêu chuẩn nào?",
+   "pa": [
+    "Tiêu chuẩn 1. Phẩm chất nhà giáo",
+    "Tiêu chuẩn 3. Xây dựng môi trường giáo dục",
+    "Tiêu chuẩn 2. Phát triển chuyên môn, nghiệp vụ",
+    "Tiêu chuẩn 5. Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin"
+   ],
+   "dung": 2,
+   "giaiThich": "Đó là yêu cầu của Tiêu chuẩn 2, nhằm đáp ứng yêu cầu đổi mới giáo dục."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tiêu chuẩn 4 yêu cầu giáo viên tham gia tổ chức, thực hiện hoạt động phát triển mối quan hệ nhà trường, gia đình, xã hội trong lĩnh vực nào?",
+   "pa": [
+    "Dạy học, kiểm tra đánh giá, tư vấn hỗ trợ học sinh",
+    "Dạy học, giáo dục đạo đức, lối sống cho học sinh",
+    "Xây dựng văn hoá nhà trường, phòng chống bạo lực học đường",
+    "Giáo dục đạo đức, lối sống và phát triển cộng đồng địa phương"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chuẩn 4: tham gia tổ chức và thực hiện các hoạt động phát triển mối quan hệ giữa nhà trường, gia đình, xã hội trong dạy học, giáo dục đạo đức, lối sống cho học sinh."
   }
  ]
 }
