@@ -1,0 +1,20 @@
+{
+ "id": "5-3-2_bo-de",
+ "ten": "Loại hình tổ chức hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.3.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức hoạt động giáo dục theo chủ đề trong tổ chức hoạt động trải nghiệm được tổ chức thành 2 dạng nào?",
+   "pa": [
+    "Tuần – tháng",
+    "Thường xuyên – định kỳ",
+    "Quý – năm học",
+    "Học kỳ - năm học"
+   ],
+   "dung": 1,
+   "giaiThich": "Theo đề ôn, giáo dục theo chủ đề gồm hai dạng: thường xuyên và định kỳ."
+  }
+ ]
+}

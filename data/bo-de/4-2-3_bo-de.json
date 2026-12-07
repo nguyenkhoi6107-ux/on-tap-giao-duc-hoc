@@ -1,0 +1,98 @@
+{
+ "id": "4-2-3_bo-de",
+ "ten": "Xây dựng và giáo dục tập thể học sinh lớp chủ nhiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong một tập thể học sinh, thỉnh thoảng có học sinh không tuân theo kỷ luật của lớp. Ta gọi đây là nhóm học sinh nào?",
+   "pa": [
+    "Thụ động",
+    "Tích cực",
+    "Cá biệt",
+    "Mâu thuẫn"
+   ],
+   "dung": 2,
+   "giaiThich": "Học sinh không tuân theo kỷ luật lớp được xếp vào nhóm cá biệt; nhóm tích cực là chỗ dựa của giáo viên, nhóm thụ động ít tham gia hoạt động."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Cách phân công đội ngũ cán bộ lớp nào dân chủ hơn các cách còn lại?",
+   "pa": [
+    "Dựa trên ý kiến từ phía phụ huynh học sinh",
+    "Dựa trên quyết định chủ quan của giáo viên chủ nhiệm",
+    "Dựa trên kết quả học tập của ứng cử viên",
+    "Dựa trên kết quả bầu chọn của tất cả học sinh trong lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Đội ngũ cán bộ lớp là cán bộ tự quản do tập thể bầu chọn nên bầu chọn của toàn lớp là dân chủ nhất."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Phủ định",
+   "hoi": "Lớp 10/5 có học sinh chưa hòa nhập đầu năm học. Mục tiêu nào KHÔNG góp phần khắc phục thách thức trên?",
+   "pa": [
+    "Đảm bảo 100% học sinh tích cực giao tiếp, trao đổi trong tiết sinh hoạt lớp",
+    "Đảm bảo 100% học sinh có tinh thần làm việc nhóm trong các hoạt động giáo dục do giáo viên tổ chức",
+    "Đảm bảo 100% học sinh phát biểu ít nhất 1 lần trong tiết học",
+    "Đảm bảo 100% học sinh tham gia hoạt động sinh hoạt tập thể tại lớp trong tháng 12"
+   ],
+   "dung": 2,
+   "giaiThich": "Ba mục tiêu còn lại hướng tới tham gia, hợp tác, giao tiếp trong tập thể lớp để hòa nhập; phát biểu trong tiết học là mục tiêu học tập, không trực tiếp giúp hòa nhập."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Ý nào là mục tiêu ngắn hạn để tập thể học sinh phát triển?",
+   "pa": [
+    "Tổ chức thực địa môn học",
+    "Tổ chức cắm trại cho lớp học vào cuối năm",
+    "Thi tốt nghiệp THPT quốc gia",
+    "Hoàn thành bài tập về nhà môn Vật Lý"
+   ],
+   "dung": 3,
+   "giaiThich": "Mục tiêu ngắn hạn đơn giản, thực hiện trong thời gian ngắn (1 tuần, 1 tháng). Thực địa, cắm trại cuối năm, thi tốt nghiệp đòi hỏi nhiều thời gian chuẩn bị nên là mục tiêu dài hạn."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tập thể là gì?",
+   "pa": [
+    "Một cộng đồng mang tính chất cục bộ",
+    "Một cộng đồng xã hội mang tính độc lập, riêng lẻ",
+    "Một cộng đồng xã hội đặc biệt",
+    "Một cộng đồng ngắn hạn"
+   ],
+   "dung": 2,
+   "giaiThich": "Tập thể là một cộng đồng xã hội đặc biệt, có cùng mục đích, hoạt động chung, tổ chức chặt chẽ và quan hệ phụ thuộc giữa các thành viên."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là đặc trưng của một tập thể học sinh?",
+   "pa": [
+    "Có hệ thống các quan hệ phức hợp",
+    "Có hoạt động chung",
+    "Có mục đích chung",
+    "Có tiêu chí chung"
+   ],
+   "dung": 3,
+   "giaiThich": "Đặc trưng của tập thể học sinh: có mục đích chung, hoạt động chung, hệ thống quan hệ phức tạp, đội ngũ cán bộ tự quản do tập thể bầu chọn. “Tiêu chí chung” không thuộc các đặc trưng này."
+  },
+  {
+   "muc": "4.2.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Lực lượng nào hỗ trợ giáo viên chủ nhiệm đắc lực nhất trong việc quản lí lớp học?",
+   "pa": [
+    "Bộ phận thiết bị",
+    "Ban cán sự lớp",
+    "Hiệu trưởng nhà trường",
+    "Bộ phận giáo vụ"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên chủ nhiệm xây dựng đội ngũ cán bộ lớp có năng lực để phát triển sức mạnh tự quản của tập thể; ban cán sự lớp là lực lượng hỗ trợ trực tiếp."
+  }
+ ]
+}

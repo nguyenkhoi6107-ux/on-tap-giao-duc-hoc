@@ -1,0 +1,33 @@
+{
+ "id": "3-1-2_bo-de",
+ "ten": "Đặc điểm của hoạt động giáo dục",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "3.1.2",
+   "mucDo": "Tình huống",
+   "hoi": "Học sinh thời công nghệ 4.0 vừa nghe lời dạy của cha mẹ, thầy cô, vừa tiếp xúc tư tưởng tích cực lẫn sai trái trên mạng xã hội. Điều này phản ánh rõ nhất đặc điểm nào của hoạt động giáo dục?",
+   "pa": [
+    "Tính phức hợp",
+    "Tính lâu dài",
+    "Tính mục đích",
+    "Tính thống nhất biện chứng"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhiều nguồn tác động cùng lúc là biểu hiện tính phức hợp. Tính lâu dài nói về thời gian; tính mục đích là hướng tới mục tiêu xác định."
+  },
+  {
+   "muc": "3.1.2",
+   "mucDo": "Tình huống",
+   "hoi": "Khi thiết kế bài dạy về “Bạo lực học đường”, cô A ghi rõ phẩm chất và năng lực học sinh cần đáp ứng. Điều này phản ánh rõ nhất đặc điểm nào của hoạt động giáo dục?",
+   "pa": [
+    "Tính cá biệt",
+    "Tính thống nhất biện chứng",
+    "Tính mục đích",
+    "Tính lâu dài"
+   ],
+   "dung": 2,
+   "giaiThich": "Xác định trước phẩm chất, năng lực cần đạt là thể hiện tính mục đích của hoạt động giáo dục."
+  }
+ ]
+}

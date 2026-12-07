@@ -1,0 +1,72 @@
+{
+ "id": "5-2-2_bo-de",
+ "ten": "Nội dung của hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Cấp học nào có tỷ trọng mạch nội dung “Hoạt động hướng nghiệp” trong chương trình hoạt động trải nghiệm, hướng nghiệp (2018) cao nhất?",
+   "pa": [
+    "Trung học phổ thông",
+    "Tiểu học",
+    "Mầm non",
+    "Trung học cơ sở"
+   ],
+   "dung": 0,
+   "giaiThich": "Theo đề ôn, cấp trung học phổ thông có tỷ trọng mạch hướng nghiệp cao nhất; giai đoạn này là giai đoạn giáo dục định hướng nghề nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là thành tố trong mạch nội dung “Hoạt động hướng nghiệp” (CT 2018)?",
+   "pa": [
+    "Hoạt động khám phá bản thân",
+    "Hoạt động rèn luyện phẩm chất, năng lực phù hợp với định hướng nghề nghiệp",
+    "Hoạt động tìm hiểu về nghề nghiệp",
+    "Hoạt động lựa chọn hướng nghề nghiệp và lập kế hoạch học tập theo định hướng nghề nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Mạch hướng nghiệp gồm tìm hiểu nghề, rèn luyện phẩm chất, năng lực phù hợp, lựa chọn hướng nghề và lập kế hoạch học tập. Khám phá bản thân thuộc mạch hoạt động hướng vào bản thân."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung hoạt động trải nghiệm được tiến hành theo cách nào?",
+   "pa": [
+    "Chủ điểm từng tháng",
+    "Mạch nội dung",
+    "Định hướng của tổ chuyên môn",
+    "Quyết định của ban giám hiệu"
+   ],
+   "dung": 1,
+   "giaiThich": "Nội dung hoạt động trải nghiệm được tổ chức theo 4 mạch nội dung: hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên, hướng nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Yêu cầu cần đạt nào trong chương trình hoạt động trải nghiệm, hướng nghiệp (2018) thuộc mạch “Hoạt động hướng đến xã hội”?",
+   "pa": [
+    "Tham vấn ý kiến người thân, thầy cô về con đường tiếp theo sau trung học cơ sở",
+    "Biết cách thu hút các bạn vào các hoạt động chung",
+    "Hình thành được tư duy phản biện khi đánh giá sự vật, hiện tượng",
+    "Đề xuất và tham gia thực hiện các giải pháp bảo vệ môi trường tự nhiên"
+   ],
+   "dung": 1,
+   "giaiThich": "Thu hút bạn bè vào hoạt động chung thuộc mạch hướng đến xã hội. Tư duy phản biện thuộc mạch hướng vào bản thân; bảo vệ môi trường thuộc mạch hướng đến tự nhiên; tham vấn con đường sau THCS thuộc mạch hướng nghiệp."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý nào là một trong những mạch nội dung của chương trình Hoạt động trải nghiệm, hướng nghiệp (2018)?",
+   "pa": [
+    "Hướng đến giáo dục",
+    "Hướng đến kinh tế",
+    "Hướng đến giao tiếp",
+    "Hướng đến xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Bốn mạch nội dung: hướng vào bản thân, hướng đến xã hội, hướng đến tự nhiên, hướng nghiệp."
+  }
+ ]
+}

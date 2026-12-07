@@ -1,0 +1,46 @@
+{
+ "id": "4-1-1_bo-de",
+ "ten": "Chức năng của giáo viên chủ nhiệm lớp",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Chức năng đầu tiên của giáo viên chủ nhiệm lớp là gì?",
+   "pa": [
+    "Người thay thế Hiệu trưởng quản lí toàn diện học sinh của một lớp",
+    "Cầu nối giữa Hiệu trưởng, các tổ chức trong trường, giáo viên bộ môn với tập thể học sinh",
+    "Người chịu trách nhiệm phối hợp các lực lượng giáo dục",
+    "Cố vấn cho hoạt động tự quản của tập thể học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Chức năng thứ nhất: quản lí - giáo dục toàn diện học sinh một lớp. Cố vấn, cầu nối, phối hợp lực lượng là các chức năng còn lại."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Khi nhà trường thông báo về học phí học kỳ sắp tới, cô B (giáo viên chủ nhiệm lớp 11A5) thông báo ngay cho học sinh. Điều này thể hiện cô đã làm gì?",
+   "pa": [
+    "Truyền đạt chủ trương của nhà trường cho học sinh",
+    "Bác bỏ chủ trương của nhà trường",
+    "Đề xuất nguyện vọng của học sinh về học phí đến Ban giám hiệu",
+    "Lắng nghe học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm là cầu nối, đại diện cho nhà trường. Thông báo chủ trương của trường cho học sinh là truyền đạt; đề xuất nguyện vọng lên Ban giám hiệu là chiều ngược lại."
+  },
+  {
+   "muc": "4.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý nào đúng khi nói về giáo viên chủ nhiệm?",
+   "pa": [
+    "Giáo viên chủ nhiệm giáo dục học sinh của một lớp",
+    "Giáo viên chủ nhiệm là đường dây đứt đoạn trong mối quan hệ giữa học sinh và nhà trường",
+    "Giáo viên chủ nhiệm chỉ thực hiện quản lí lớp học",
+    "Giáo viên chủ nhiệm chỉ có vị trí thứ yếu trong nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Giáo viên chủ nhiệm quản lí và giáo dục học sinh một lớp, giữ vị trí đặc biệt quan trọng, là cầu nối giữa tập thể học sinh với nhà trường."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "1-2-2_bo-de",
+ "ten": "Chuẩn nghề nghiệp của giáo viên cơ sở giáo dục phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo viên tiểu học có bằng cử nhân chuyên ngành phù hợp (không phải ngành đào tạo giáo viên tiểu học) cần có thêm",
+   "pa": [
+    "chứng chỉ bồi dưỡng nghiệp vụ sư phạm",
+    "chứng chỉ chức danh nghề nghiệp giáo viên",
+    "chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học",
+    "bằng thạc sĩ ngành giáo dục tiểu học"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu giáo viên tiểu học cần bằng cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm. \"Chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học\" là yêu cầu với giáo viên THCS, THPT; \"chức danh nghề nghiệp\" gắn với quyền được thay đổi hạng chức danh; \"bằng thạc sĩ\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Yêu cầu \"chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học\" áp dụng cho giáo viên cấp học nào?",
+   "pa": [
+    "THCS và THPT",
+    "Tiểu học và THCS",
+    "Chỉ riêng trung học phổ thông",
+    "Tiểu học, THCS và THPT"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu ghi: giáo viên THCS, THPT cần bằng cử nhân tương ứng và chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học. Giáo viên tiểu học cần chứng chỉ bồi dưỡng nghiệp vụ sư phạm (không có chữ \"trung học\"); \"chỉ riêng THPT\" bỏ sót THCS."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông được ban hành theo văn bản nào?",
+   "pa": [
+    "Thông tư 02/2018/TT-BGDĐT",
+    "Thông tư 18/2020/TT-BGDĐT",
+    "Thông tư 20/2019/TT-BGDĐT",
+    "Thông tư 20/2018/TT-BGDĐT"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu ghi chuẩn nghề nghiệp theo Thông tư 20/2018/TT-BGDĐT. Các phương án còn lại sai số hiệu hoặc năm (2019 là năm của Luật Giáo dục, 2020 là năm của các Điều lệ trường)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn \"Phẩm chất nhà giáo\" trong chuẩn nghề nghiệp gồm những nội dung nào?",
+   "pa": [
+    "Đạo đức nhà giáo và chuyên môn bản thân",
+    "Đạo đức nhà giáo và phong cách nhà giáo",
+    "Đạo đức nhà giáo và tư vấn, hỗ trợ học sinh",
+    "Phong cách nhà giáo và văn hóa nhà trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chuẩn 1 - Phẩm chất nhà giáo gồm đạo đức nhà giáo và phong cách nhà giáo. \"Chuyên môn bản thân\" và \"tư vấn, hỗ trợ học sinh\" thuộc Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ); \"văn hóa nhà trường\" thuộc Tiêu chuẩn 3 (Xây dựng môi trường giáo dục)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong chuẩn nghề nghiệp, nội dung \"tư vấn và hỗ trợ học sinh\" thuộc tiêu chuẩn nào?",
+   "pa": [
+    "Phát triển chuyên môn, nghiệp vụ",
+    "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
+    "Phẩm chất nhà giáo",
+    "Xây dựng môi trường giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" gồm: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. Dễ nhầm với \"Xây dựng môi trường giáo dục\" (an toàn, lành mạnh, dân chủ, văn hóa nhà trường) hoặc với nhóm năng lực Hoạt động xã hội (có ý tư vấn, hỗ trợ)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong chuẩn nghề nghiệp, nội dung \"phòng chống bạo lực học đường\" thuộc tiêu chuẩn nào?",
+   "pa": [
+    "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
+    "Xây dựng môi trường giáo dục",
+    "Phát triển chuyên môn, nghiệp vụ",
+    "Phẩm chất nhà giáo"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chuẩn \"Xây dựng môi trường giáo dục\" gồm: môi trường an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường; xây dựng văn hóa nhà trường. \"Phẩm chất nhà giáo\" là đạo đức, phong cách nhà giáo; \"Phát triển chuyên môn, nghiệp vụ\" là chuyên môn, kế hoạch, phương pháp, kiểm tra đánh giá, tư vấn; tiêu chuẩn về quan hệ nhà trường - gia đình - xã hội không chứa ý này."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Phủ định",
+   "hoi": "Nội dung nào KHÔNG thuộc tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" trong chuẩn nghề nghiệp?",
+   "pa": [
+    "Xây dựng văn hóa nhà trường",
+    "Sử dụng phương pháp dạy học",
+    "Xây dựng kế hoạch dạy học và giáo dục",
+    "Kiểm tra, đánh giá"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" gồm: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. \"Xây dựng văn hóa nhà trường\" thuộc tiêu chuẩn \"Xây dựng môi trường giáo dục\"."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có tên là gì?",
+   "pa": [
+    "Phát triển quan hệ giữa giáo viên, học sinh và cộng đồng",
+    "Xây dựng quan hệ thân thiện, dân chủ với cha mẹ học sinh",
+    "Phối hợp các lực lượng giáo dục trong và ngoài nhà trường",
+    "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Tiêu chuẩn 4 là \"Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội\". \"Phối hợp các lực lượng giáo dục\" là một ý của nhóm năng lực Hoạt động xã hội; \"quan hệ thân thiện, dân chủ với cha mẹ học sinh\" là nhiệm vụ giáo viên tiểu học theo Điều lệ 2020; phương án còn lại đổi các vế của tên tiêu chuẩn."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "pa": [
+    "Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin",
+    "Tự học, tự bồi dưỡng, sử dụng ngoại ngữ và công nghệ thông tin",
+    "Ứng dụng công nghệ thông tin, đổi mới phương pháp dạy học",
+    "Sử dụng ngoại ngữ và tin học, khai thác học liệu số trong dạy học"
+   ],
+   "dung": 0,
+   "giaiThich": "Tiêu chuẩn 5 là sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin trong dạy học, giáo dục. \"Học liệu số\" thuộc hình thức phát triển nghề nghiệp bằng CNTT (mục 1.2.3); \"đổi mới phương pháp giảng dạy\" là nhiệm vụ chung theo Luật Giáo dục 2019; \"tự học, tự bồi dưỡng\" là tên nhóm năng lực nghề nghiệp."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn \"Xây dựng môi trường giáo dục\" là tiêu chuẩn thứ mấy trong chuẩn nghề nghiệp?",
+   "pa": [
+    "Tiêu chuẩn 3",
+    "Tiêu chuẩn 5",
+    "Tiêu chuẩn 4",
+    "Tiêu chuẩn 2"
+   ],
+   "dung": 0,
+   "giaiThich": "Thứ tự trong chuẩn nghề nghiệp: 1 - Phẩm chất nhà giáo; 2 - Phát triển chuyên môn, nghiệp vụ; 3 - Xây dựng môi trường giáo dục; 4 - Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội; 5 - Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng CNTT."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Tiêu chuẩn 3 của chuẩn nghề nghiệp, giáo viên xây dựng môi trường giáo dục",
+   "pa": [
+    "an toàn, thân thiện, sáng tạo",
+    "lành mạnh, kỷ luật, khoa học",
+    "an toàn, lành mạnh, dân chủ",
+    "thân thiện, dân chủ, công bằng"
+   ],
+   "dung": 2,
+   "giaiThich": "Tiêu chuẩn 3 nêu môi trường an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường. \"Thân thiện, dân chủ\" là mối quan hệ giáo viên tiểu học xây dựng theo Điều lệ 2020; \"kỷ luật, khoa học\" là các phẩm chất khác trong phẩm chất nghề nghiệp; \"sáng tạo\" không có trong ý này."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Nội dung được nêu đầu tiên trong Tiêu chuẩn 2 của chuẩn nghề nghiệp là gì?",
+   "pa": [
+    "Đạo đức nhà giáo",
+    "Chuyên môn bản thân",
+    "Xây dựng kế hoạch dạy học và giáo dục",
+    "Sử dụng phương pháp dạy học"
+   ],
+   "dung": 1,
+   "giaiThich": "Tiêu chuẩn 2 - Phát triển chuyên môn, nghiệp vụ liệt kê theo thứ tự: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. \"Đạo đức nhà giáo\" thuộc Tiêu chuẩn 1."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tiêu chuẩn 2 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có tên là gì?",
+   "pa": [
+    "Phát triển chuyên môn, nghiệp vụ",
+    "Năng lực chuyên môn, nghiệp vụ",
+    "Bồi dưỡng chuyên môn, nghiệp vụ",
+    "Phát triển năng lực dạy học, giáo dục"
+   ],
+   "dung": 0,
+   "giaiThich": "Tên chính xác của Tiêu chuẩn 2 là \"Phát triển chuyên môn, nghiệp vụ\". \"Bồi dưỡng chuyên môn, nghiệp vụ\" gắn với quyền và nhiệm vụ tự học, tự bồi dưỡng; \"năng lực dạy học, giáo dục\" là cách tài liệu định nghĩa năng lực nghề nghiệp ở mục 1.2.1."
+  }
+ ]
+}

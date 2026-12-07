@@ -1,0 +1,124 @@
+{
+ "id": "1-2-3_bo-de",
+ "ten": "Phát triển nghề nghiệp giáo viên phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, phát triển nghề nghiệp của giáo viên diễn ra khi nào?",
+   "pa": [
+    "Chủ yếu trong giai đoạn đào tạo ở trường sư phạm",
+    "Trong những năm đầu giáo viên mới vào nghề",
+    "Suốt quá trình nghề nghiệp của giáo viên",
+    "Khi giáo viên chưa đạt chuẩn nghề nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp qua học tập, nghiên cứu và tích lũy kinh nghiệm, diễn ra suốt quá trình nghề nghiệp chứ không chỉ trong đào tạo. Các phương án còn lại thu hẹp thời gian, trái với ý \"không chỉ trong đào tạo\"."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động phát triển nghề nghiệp giáo viên có thể diễn ra theo hình thức nào?",
+   "pa": [
+    "Chỉ chính thức, theo quy định của ngành",
+    "Chủ yếu không chính thức, do giáo viên tự chọn",
+    "Cả chính thức và không chính thức",
+    "Chính thức, qua tổ chuyên môn và nhà trường"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu hoạt động phát triển có thể diễn ra theo nhiều hình thức, cả chính thức và không chính thức. Các phương án còn lại chỉ giữ một loại hình thức hoặc thêm từ tuyệt đối \"chỉ\", \"chủ yếu\"."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức nào được tài liệu xác định là nơi trực tiếp thực hiện bồi dưỡng giáo viên?",
+   "pa": [
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Tự định hướng, tự bồi dưỡng",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Sinh hoạt tổ, nhóm chuyên môn là nơi trực tiếp thực hiện bồi dưỡng: phát hiện điểm mạnh, điểm yếu; nghiên cứu bài học, sinh hoạt chuyên đề, dự giờ. \"Bồi dưỡng, tập huấn thường xuyên\" là hội thảo, hội nghị, tư vấn chuyên gia; \"Tự định hướng\" là tự đánh giá, lập kế hoạch cá nhân; \"Kết nối đồng nghiệp\" là cộng đồng học tập, nhóm cố vấn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hình thức phát triển nghề nghiệp nào hiệu quả cao hơn khi có nhiều nhóm giáo viên cùng trường, cùng bộ phận tham gia?",
+   "pa": [
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Ứng dụng công nghệ thông tin",
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu ghi hình thức kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp (cộng đồng học tập chuyên môn, nhóm cố vấn, quan sát lẫn nhau) có hiệu quả cao hơn khi có sự tham gia của nhiều nhóm giáo viên cùng trường, cùng bộ phận. Ba hình thức còn lại không gắn với nhận định này."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "\"Tự đánh giá phẩm chất, năng lực; đặt mục tiêu, xây dựng kế hoạch cá nhân\" là nội dung của hình thức nào?",
+   "pa": [
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Tự định hướng, tự bồi dưỡng"
+   ],
+   "dung": 3,
+   "giaiThich": "Hình thức tự định hướng, tự bồi dưỡng gồm: tự đánh giá phẩm chất, năng lực; đặt mục tiêu, xây dựng kế hoạch cá nhân; tự học những nội dung còn hạn chế. \"Sinh hoạt tổ\" là phát hiện điểm mạnh, điểm yếu qua dự giờ, chuyên đề; hai hình thức còn lại dựa vào đồng nghiệp hoặc chương trình của ngành."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Hội thảo, hội nghị và tư vấn của chuyên gia thuộc hình thức phát triển nghề nghiệp nào?",
+   "pa": [
+    "Sinh hoạt tổ, nhóm chuyên môn",
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp",
+    "Tự định hướng, tự bồi dưỡng"
+   ],
+   "dung": 1,
+   "giaiThich": "Chương trình bồi dưỡng, tập huấn thường xuyên được thực hiện theo quy định của ngành, gồm hội thảo, hội nghị, tư vấn của chuyên gia. \"Sinh hoạt tổ\" là nghiên cứu bài học, dự giờ; \"Kết nối đồng nghiệp\" là nhóm cố vấn, huấn luyện, quan sát lẫn nhau; \"Tự định hướng\" là tự đánh giá, tự học."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Tình huống",
+   "hoi": "Cô Lan học bằng giáo trình điện tử, bài giảng điện tử và tham gia khóa bồi dưỡng qua Internet. Cô đang phát triển nghề nghiệp theo hình thức nào?",
+   "pa": [
+    "Chương trình bồi dưỡng, tập huấn thường xuyên",
+    "Tự định hướng, tự bồi dưỡng",
+    "Ứng dụng công nghệ thông tin",
+    "Kết nối, hợp tác, chia sẻ, hỗ trợ đồng nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu xếp việc sử dụng học liệu số (giáo trình điện tử, bài giảng điện tử) và bồi dưỡng qua mạng Internet vào hình thức ứng dụng công nghệ thông tin. \"Tự định hướng\" là tự đánh giá, lập kế hoạch cá nhân; \"tập huấn thường xuyên\" là hội thảo, hội nghị, chuyên gia; \"kết nối đồng nghiệp\" là cộng đồng học tập, nhóm cố vấn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp thông qua",
+   "pa": [
+    "tự học, dự giờ và sinh hoạt chuyên đề",
+    "học tập, giảng dạy và tự đánh giá",
+    "học tập, nghiên cứu và tích lũy kinh nghiệm",
+    "đào tạo, bồi dưỡng và tập huấn thường xuyên"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu định nghĩa phát triển nghề nghiệp là quá trình nâng cao phẩm chất và năng lực nghề nghiệp qua học tập, nghiên cứu và tích lũy kinh nghiệm. \"Tập huấn thường xuyên\", \"dự giờ, sinh hoạt chuyên đề\", \"tự đánh giá\" là nội dung của từng hình thức phát triển, không phải định nghĩa."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong phát triển nghề nghiệp, giáo viên cần đảm bảo phát triển đầy đủ những gì?",
+   "pa": [
+    "Nhiệm vụ và quyền hạn nhà giáo theo Luật Giáo dục 2019",
+    "Các nhiệm vụ của giáo viên theo Điều lệ trường năm 2020",
+    "Kỹ năng cập nhật và sức khỏe theo Điều 67 Luật Giáo dục",
+    "Phẩm chất, năng lực, các tiêu chí trong Chuẩn nghề nghiệp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu ghi: giáo viên cần đảm bảo phát triển đầy đủ phẩm chất, năng lực và các tiêu chí trong Chuẩn nghề nghiệp. \"Nhiệm vụ, quyền hạn\" là nội dung của Luật Giáo dục 2019 và Điều lệ trường; \"kỹ năng cập nhật, sức khỏe\" là yêu cầu của Điều 67 Luật Giáo dục 2019 (mục 1.2.1)."
+  }
+ ]
+}

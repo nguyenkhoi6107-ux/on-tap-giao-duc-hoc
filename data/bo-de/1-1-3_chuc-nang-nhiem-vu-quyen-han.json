@@ -1,644 +1,657 @@
 {
-  "id": "1-1-3_chuc-nang-nhiem-vu-quyen-han",
-  "ten": "Chức năng, nhiệm vụ, quyền hạn của giáo viên",
-  "ngay": "2026-12-03",
-  "cau": [
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo tài liệu, chức năng chính của giáo viên là gì?",
-      "pa": [
-        "Truyền đạt tri thức khoa học, kỹ năng, giá trị",
-        "Làm mắt xích tái sản xuất văn hóa ở thế hệ trẻ",
-        "Hình thành và phát triển toàn diện nhân cách",
-        "Đặt nền móng và định hướng nhân cách học sinh"
-      ],
-      "dung": 2,
-      "giaiThich": "Tài liệu ghi rõ chức năng chính là hình thành và phát triển toàn diện nhân cách. \"Truyền đạt tri thức khoa học, kỹ năng, giá trị\" thuộc ý truyền đạt và tổ chức; \"mắt xích tái sản xuất văn hóa\" là ý dấu nối văn hóa; \"đặt nền móng và định hướng\" là một ý riêng, không phải chức năng chính."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Trách nhiệm hình thành và phát triển toàn diện nhân cách được tài liệu phân định thế nào?",
-      "pa": [
-        "Thuộc riêng nhà trường; đội ngũ giáo viên lớn nhất",
-        "Thuộc toàn xã hội, gia đình, nhà trường; ngang nhau",
-        "Thuộc toàn xã hội, gia đình, nhà trường; gia đình lớn nhất",
-        "Thuộc toàn xã hội, gia đình, nhà trường; giáo viên lớn nhất"
-      ],
-      "dung": 3,
-      "giaiThich": "Trách nhiệm này thuộc về toàn xã hội, gia đình và nhà trường, trong đó đội ngũ giáo viên có trách nhiệm lớn nhất. Gán trách nhiệm lớn nhất cho gia đình, coi các bên ngang nhau, hay cho rằng chỉ riêng nhà trường chịu trách nhiệm đều sai lệch so với tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Ý \"giáo viên là mắt xích giữa văn hóa xã hội và việc tái sản xuất văn hóa ở thế hệ trẻ\" có tên gọi nào?",
-      "pa": [
-        "Chuyển giao ngọn đuốc văn minh",
-        "Đặt nền móng và định hướng",
-        "Truyền đạt và tổ chức",
-        "Dấu nối văn hóa"
-      ],
-      "dung": 3,
-      "giaiThich": "Đây là ý \"Dấu nối văn hóa\". \"Truyền đạt và tổ chức\" nói về hướng dẫn lĩnh hội tri thức, giá trị; \"Đặt nền móng và định hướng\" gắn với giai đoạn nhân cách phát triển mạnh nhất; \"ngọn đuốc văn minh\" là nhận định của Comenxki về vai trò giáo viên."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Vì sao tác động của giáo viên vừa đặt nền móng vừa định hướng cho học sinh?",
-      "pa": [
-        "Học ở trường là giai đoạn nhân cách bắt đầu hình thành",
-        "Học ở trường là giai đoạn nhân cách đã ổn định nhất",
-        "Học ở trường là giai đoạn nhân cách phát triển mạnh nhất",
-        "Học ở trường là giai đoạn dễ tiếp thu tri thức nhất"
-      ],
-      "dung": 2,
-      "giaiThich": "Tài liệu giải thích: giai đoạn học ở nhà trường là giai đoạn phát triển mạnh nhất của nhân cách. \"Bắt đầu hình thành nhân cách\" là cách tài liệu mô tả đối tượng của hoạt động sư phạm, không phải lí do ở ý này; \"đã ổn định nhất\" và \"dễ tiếp thu tri thức nhất\" không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Ở ý truyền đạt và tổ chức, giáo viên hướng dẫn thế hệ trẻ lĩnh hội những gì?",
-      "pa": [
-        "Tri thức, kỹ năng, kỹ xảo, các dạng hoạt động và giao lưu",
-        "Tri thức khoa học, kỹ năng, hệ thống giá trị, tinh hoa văn hóa",
-        "Tri thức khoa học, kỹ năng, hệ thống giá trị, chuẩn mực pháp luật",
-        "Tri thức khoa học, phương pháp, kỹ năng nghề, tinh hoa văn hóa"
-      ],
-      "dung": 1,
-      "giaiThich": "Giáo viên hướng dẫn thế hệ trẻ lĩnh hội tri thức khoa học, kỹ năng, hệ thống giá trị và tinh hoa văn hóa. \"Tri thức, kỹ năng, kỹ xảo, các dạng hoạt động và giao lưu\" là công cụ của hoạt động sư phạm; hai phương án còn lại thay mất một thành phần bằng \"chuẩn mực pháp luật\" hoặc \"phương pháp, kỹ năng nghề\"."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Tinh hoa văn hóa mà giáo viên hướng dẫn thế hệ trẻ lĩnh hội là của ai?",
-      "pa": [
-        "Của dân tộc và nhân loại",
-        "Của nhân loại thời hiện đại",
-        "Của riêng dân tộc Việt Nam",
-        "Của địa phương và dân tộc"
-      ],
-      "dung": 0,
-      "giaiThich": "Tài liệu nêu tinh hoa văn hóa của dân tộc và nhân loại. Các phương án còn lại thu hẹp phạm vi (chỉ dân tộc, chỉ nhân loại hiện đại) hoặc thay \"nhân loại\" bằng \"địa phương\"."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo tài liệu, giáo viên là lực lượng trực tiếp giáo dục và đào tạo đối tượng nào?",
-      "pa": [
-        "Người lao động trong mọi ngành nghề xã hội",
-        "Học sinh cùng cha mẹ học sinh và cộng đồng",
-        "Nguồn nhân lực cho toàn xã hội trong tương lai",
-        "Thế hệ trẻ, thế hệ tương lai của đất nước"
-      ],
-      "dung": 3,
-      "giaiThich": "Giáo viên là lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ, tức thế hệ tương lai của đất nước. \"Nguồn nhân lực cho xã hội\" là mục đích giáo dục của hoạt động sư phạm; hai phương án còn lại không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Trong nhà trường, giáo viên thực hiện nhóm việc nào đối với hoạt động học tập, rèn luyện của học sinh?",
-      "pa": [
-        "Định hướng, tổ chức, quyết định, kiểm soát, tham vấn",
-        "Định hướng, tổ chức, hướng dẫn, thay thế, tham vấn",
-        "Định hướng, áp đặt, hướng dẫn, kích thích, tham vấn",
-        "Định hướng, tổ chức, hướng dẫn, kích thích, tham vấn"
-      ],
-      "dung": 3,
-      "giaiThich": "Tài liệu liệt kê: định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá và điều chỉnh. Các phương án còn lại chèn những từ không có trong tài liệu: \"quyết định, kiểm soát\", \"áp đặt\", \"thay thế\"."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Xu hướng \"lấy người học làm trung tâm\" tác động thế nào đến vai trò của giáo viên?",
-      "pa": [
-        "Không giảm vai trò chủ đạo, giảm yêu cầu chuyên môn",
-        "Chuyển vai trò chủ đạo sang người học hoàn toàn",
-        "Không giảm vai trò chủ đạo, cần chuyên môn cao hơn",
-        "Giảm bớt vai trò chủ đạo, cần chuyên môn cao hơn"
-      ],
-      "dung": 2,
-      "giaiThich": "Theo tài liệu, xu hướng này không làm giảm vai trò chủ đạo của giáo viên; giáo viên càng cần trình độ chuyên môn cao. Các phương án còn lại đảo một vế: cho rằng vai trò chủ đạo giảm, yêu cầu chuyên môn giảm, hoặc vai trò chủ đạo chuyển hẳn sang người học."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Nhiệm vụ chung của giáo viên được quy định trong văn bản nào?",
-      "pa": [
-        "Điều lệ trường THCS, THPT 2020",
-        "Điều lệ trường tiểu học 2020",
-        "Luật Giáo dục 2019",
-        "Thông tư 20/2018/TT-BGDĐT"
-      ],
-      "dung": 2,
-      "giaiThich": "Nhiệm vụ chung do Luật Giáo dục 2019 quy định. Hai điều lệ năm 2020 quy định nhiệm vụ cụ thể hơn cho từng cấp học; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, danh sách nhiệm vụ chung của giáo viên gồm bao nhiêu nhiệm vụ?",
-      "pa": [
-        "Ba nhiệm vụ",
-        "Năm nhiệm vụ",
-        "Sáu nhiệm vụ",
-        "Bốn nhiệm vụ"
-      ],
-      "dung": 1,
-      "giaiThich": "Luật Giáo dục 2019 liệt kê năm nhiệm vụ, nhiệm vụ thứ năm là \"các nhiệm vụ khác theo quy định của pháp luật\". Con số bốn dễ nhầm với bốn nghĩa vụ cốt lõi trong phần ý chính cần nhớ."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, giáo viên giáo dục, giảng dạy theo những căn cứ nào?",
-      "pa": [
-        "Chương trình, kế hoạch giáo dục",
-        "Mục tiêu, nguyên lí giáo dục",
-        "Mục tiêu, nội dung giáo dục",
-        "Nguyên lí, phương pháp giáo dục"
-      ],
-      "dung": 1,
-      "giaiThich": "Nhiệm vụ thứ nhất: giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục. Các phương án còn lại thay một hoặc cả hai từ khóa bằng \"nội dung\", \"phương pháp\", \"chương trình, kế hoạch\"."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, giáo viên phải thực hiện chương trình giáo dục như thế nào?",
-      "pa": [
-        "Sáng tạo và có chất lượng",
-        "Đầy đủ và có chất lượng",
-        "Linh hoạt và có hiệu quả",
-        "Đầy đủ và đúng tiến độ"
-      ],
-      "dung": 1,
-      "giaiThich": "Luật ghi: thực hiện đầy đủ và có chất lượng chương trình giáo dục. \"Đúng tiến độ\", \"linh hoạt, có hiệu quả\", \"sáng tạo\" đều là từ khóa bị thay, không có trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, giáo viên phải gương mẫu thực hiện những gì?",
-      "pa": [
-        "Nghĩa vụ nhà giáo, pháp luật, điều lệ nhà trường",
-        "Nghĩa vụ công dân, pháp luật, điều lệ nhà trường",
-        "Nghĩa vụ công dân, pháp luật, nội quy lớp học",
-        "Nghĩa vụ công dân, pháp luật, chuẩn nghề nghiệp"
-      ],
-      "dung": 1,
-      "giaiThich": "Nhiệm vụ thứ hai: gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường. \"Chuẩn nghề nghiệp\" thuộc Thông tư 20/2018; \"nội quy lớp học\" và \"nghĩa vụ nhà giáo\" là từ khóa bị thay."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, giáo viên phải giữ gìn những gì của nhà giáo?",
-      "pa": [
-        "Đạo đức, phong cách, danh dự",
-        "Phẩm chất, lối sống, uy tín",
-        "Phẩm chất, uy tín, nhân phẩm",
-        "Phẩm chất, uy tín, danh dự"
-      ],
-      "dung": 3,
-      "giaiThich": "Nhiệm vụ thứ ba: giữ gìn phẩm chất, uy tín, danh dự của nhà giáo. \"Đạo đức, phong cách\" là nội dung Tiêu chuẩn 1 của Chuẩn nghề nghiệp; \"nhân phẩm\" thuộc quyền được bảo vệ nhân phẩm, danh dự; \"lối sống\" không có trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Nhiệm vụ nào đối với người học được quy định trong Luật Giáo dục 2019?",
-      "pa": [
-        "Xây dựng quan hệ thân thiện, dân chủ",
-        "Quản lý học sinh trong hoạt động giáo dục",
-        "Tư vấn và hỗ trợ học sinh",
-        "Tôn trọng nhân cách, đối xử công bằng"
-      ],
-      "dung": 3,
-      "giaiThich": "Luật Giáo dục 2019 yêu cầu tôn trọng nhân cách người học, đối xử công bằng. \"Quản lý học sinh trong hoạt động giáo dục\" thuộc Điều lệ THCS, THPT 2020; \"quan hệ thân thiện, dân chủ\" thuộc Điều lệ tiểu học 2020; \"tư vấn và hỗ trợ học sinh\" thuộc Tiêu chuẩn 2 của Chuẩn nghề nghiệp."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, giáo viên có nhiệm vụ bảo vệ gì của người học?",
-      "pa": [
-        "Quyền, lợi ích chính đáng",
-        "Quyền, nghĩa vụ học tập",
-        "An toàn, sức khỏe",
-        "Nhân phẩm, danh dự"
-      ],
-      "dung": 0,
-      "giaiThich": "Nhiệm vụ thứ ba có ý bảo vệ quyền, lợi ích chính đáng của người học. \"Nhân phẩm, danh dự\" là thứ nhà giáo được bảo vệ (quyền của giáo viên); hai phương án còn lại không có trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, giáo viên không ngừng học tập, rèn luyện để nâng cao những gì?",
-      "pa": [
-        "Phẩm chất đạo đức, trình độ chuyên môn, nghiệp vụ",
-        "Năng lực thích ứng, trình độ chuyên môn, nghiệp vụ",
-        "Phẩm chất chính trị, trình độ chuyên môn, lý luận",
-        "Phẩm chất đạo đức, trình độ ngoại ngữ, tin học"
-      ],
-      "dung": 0,
-      "giaiThich": "Nhiệm vụ thứ tư: nâng cao phẩm chất đạo đức, trình độ chuyên môn, nghiệp vụ. \"Ngoại ngữ, tin học\" gần với Tiêu chuẩn 5 của Chuẩn nghề nghiệp; \"năng lực thích ứng\" thuộc nhóm năng lực tự học, tự bồi dưỡng; \"phẩm chất chính trị, lý luận\" không có trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Bên cạnh nâng cao phẩm chất và trình độ, nhiệm vụ học tập, rèn luyện còn hướng tới điều gì?",
-      "pa": [
-        "Đổi mới mục tiêu giáo dục",
-        "Đổi mới hình thức kiểm tra",
-        "Đổi mới phương pháp giảng dạy",
-        "Đổi mới chương trình giáo dục"
-      ],
-      "dung": 2,
-      "giaiThich": "Nhiệm vụ thứ tư kết thúc bằng ý đổi mới phương pháp giảng dạy. Chương trình, hình thức kiểm tra, mục tiêu giáo dục là từ khóa bị thay, không có trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Nhiệm vụ cuối cùng trong danh sách nhiệm vụ chung theo Luật Giáo dục 2019 là gì?",
-      "pa": [
-        "Các nhiệm vụ khác theo điều lệ nhà trường",
-        "Các nhiệm vụ khác theo quy định của pháp luật",
-        "Các nhiệm vụ khác do hiệu trưởng phân công",
-        "Các nhiệm vụ khác theo kế hoạch năm học"
-      ],
-      "dung": 1,
-      "giaiThich": "Nhiệm vụ thứ năm là các nhiệm vụ khác theo quy định của pháp luật. \"Do hiệu trưởng phân công\" là nhiệm vụ trong Điều lệ THCS, THPT 2020; \"điều lệ nhà trường\" xuất hiện ở nhiệm vụ thứ hai (gương mẫu thực hiện); \"kế hoạch năm học\" không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Phủ định",
-      "hoi": "Nội dung nào KHÔNG thuộc nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
-      "pa": [
-        "Học tập, rèn luyện để đổi mới phương pháp giảng dạy",
-        "Đối xử công bằng, tôn trọng nhân cách người học",
-        "Ứng dụng công nghệ thông tin trong dạy học",
-        "Gương mẫu thực hiện nghĩa vụ công dân, pháp luật"
-      ],
-      "dung": 2,
-      "giaiThich": "Ứng dụng công nghệ thông tin là nhiệm vụ trong Điều lệ trường tiểu học 2020, không nằm trong danh sách của Luật Giáo dục 2019. Đối xử công bằng (nhiệm vụ 3), gương mẫu thực hiện nghĩa vụ công dân (nhiệm vụ 2) và đổi mới phương pháp giảng dạy (nhiệm vụ 4) đều thuộc Luật."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Theo tài liệu, điều lệ của mỗi cấp học quy định nhiệm vụ giáo viên theo cách nào so với Luật?",
-      "pa": [
-        "Quy định riêng, nội dung cụ thể hơn",
-        "Thay thế Luật, áp dụng riêng từng cấp",
-        "Nhắc lại nguyên văn nội dung của Luật",
-        "Quy định chung, nội dung khái quát hơn"
-      ],
-      "dung": 0,
-      "giaiThich": "Tài liệu ghi: mỗi cấp học còn có điều lệ riêng, nội dung cụ thể hơn. Điều lệ không khái quát hơn, không thay thế Luật và cũng không nhắc lại nguyên văn Luật."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Điều lệ trường tiểu học và Điều lệ trường THCS, THPT nêu trong tài liệu được ban hành năm nào?",
-      "pa": [
-        "Cùng năm 2018",
-        "Cùng năm 2020",
-        "Lần lượt năm 2019 và 2020",
-        "Cùng năm 2019"
-      ],
-      "dung": 1,
-      "giaiThich": "Cả hai điều lệ đều ghi năm 2020. Năm 2019 là năm của Luật Giáo dục; năm 2018 là năm của Thông tư 20/2018/TT-BGDĐT về Chuẩn nghề nghiệp."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên tự chủ, tự chịu trách nhiệm về những gì?",
-      "pa": [
-        "Kế hoạch và chuyên môn",
-        "Chương trình và sách giáo khoa",
-        "Chất lượng và hiệu quả giáo dục",
-        "Kế hoạch và kết quả học tập"
-      ],
-      "dung": 0,
-      "giaiThich": "Điều lệ tiểu học 2020 ghi: tự chủ, tự chịu trách nhiệm về kế hoạch và chuyên môn. \"Chất lượng, hiệu quả giáo dục\" là trách nhiệm của giáo viên THCS, THPT; hai phương án còn lại không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên xây dựng mối quan hệ thân thiện, dân chủ với ai?",
-      "pa": [
-        "Học sinh, cha mẹ học sinh và cộng đồng",
-        "Học sinh, tổ chuyên môn và nhà trường",
-        "Học sinh, đồng nghiệp và cộng đồng",
-        "Học sinh, cha mẹ học sinh và đồng nghiệp"
-      ],
-      "dung": 0,
-      "giaiThich": "Đối tượng của mối quan hệ này là học sinh, cha mẹ học sinh và cộng đồng. Các phương án còn lại thay một hoặc hai đối tượng bằng đồng nghiệp, tổ chuyên môn, nhà trường."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường tiểu học 2020, mối quan hệ giáo viên xây dựng với học sinh, cha mẹ và cộng đồng có tính chất gì?",
-      "pa": [
-        "Thân thiện, dân chủ",
-        "An toàn, lành mạnh",
-        "Gắn bó, hợp tác",
-        "Bình đẳng, tôn trọng"
-      ],
-      "dung": 0,
-      "giaiThich": "Điều lệ tiểu học 2020 nêu mối quan hệ thân thiện, dân chủ. \"An toàn, lành mạnh\" là tính chất của môi trường giáo dục trong Tiêu chuẩn 3 của Chuẩn nghề nghiệp; hai phương án còn lại không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên phối hợp với tổ chức nào?",
-      "pa": [
-        "Đội Thiếu niên Tiền phong",
-        "Đoàn Thanh niên Cộng sản",
-        "Hội Cha mẹ học sinh",
-        "Công đoàn nhà trường"
-      ],
-      "dung": 0,
-      "giaiThich": "Điều lệ tiểu học 2020 nêu nhiệm vụ phối hợp với Đội Thiếu niên Tiền phong. Ba tổ chức còn lại không được nêu trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Theo tài liệu, nhiệm vụ nào chỉ được nêu trong Điều lệ trường tiểu học 2020?",
-      "pa": [
-        "Quản lý học sinh trong hoạt động giáo dục",
-        "Chịu trách nhiệm về chất lượng, hiệu quả",
-        "Tự đánh giá",
-        "Tổ chức hoạt động dạy học theo kế hoạch"
-      ],
-      "dung": 2,
-      "giaiThich": "Tự đánh giá là nhiệm vụ trong Điều lệ tiểu học 2020. Quản lý học sinh trong hoạt động giáo dục, chịu trách nhiệm về chất lượng, hiệu quả và tổ chức dạy học theo kế hoạch đều thuộc Điều lệ THCS, THPT 2020."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Trong tài liệu, ý \"tự chủ, tự chịu trách nhiệm về kế hoạch và chuyên môn\" được xếp vào nhóm nào?",
-      "pa": [
-        "Quyền bổ sung trong điều lệ các cấp",
-        "Nhiệm vụ của giáo viên THCS, THPT",
-        "Nhiệm vụ của giáo viên tiểu học",
-        "Nhiệm vụ chung theo Luật Giáo dục"
-      ],
-      "dung": 2,
-      "giaiThich": "Ý này thuộc nhiệm vụ của giáo viên tiểu học theo Điều lệ 2020. Dễ nhầm với quyền \"được tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường\" do điều lệ từng cấp bổ sung; Luật Giáo dục 2019 và Điều lệ THCS, THPT không nêu ý này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Phủ định",
-      "hoi": "Nhiệm vụ nào KHÔNG được nêu trong Điều lệ trường tiểu học 2020?",
-      "pa": [
-        "Tự chủ, tự chịu trách nhiệm về chuyên môn",
-        "Phối hợp với Đội Thiếu niên Tiền phong",
-        "Ứng dụng công nghệ thông tin",
-        "Tham gia phổ cập giáo dục THCS ở địa phương"
-      ],
-      "dung": 3,
-      "giaiThich": "Tham gia phổ cập giáo dục THCS ở địa phương là nhiệm vụ trong Điều lệ THCS, THPT 2020. Ứng dụng công nghệ thông tin, phối hợp với Đội Thiếu niên Tiền phong và tự chủ, tự chịu trách nhiệm về chuyên môn đều thuộc Điều lệ tiểu học 2020."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Tình huống",
-      "hoi": "Cô Mai dạy tiểu học, tự soạn bài giảng điện tử và dạy bằng phần mềm trình chiếu. Cô thực hiện nhiệm vụ nào trong Điều lệ 2020?",
-      "pa": [
-        "Ứng dụng công nghệ thông tin",
-        "Xây dựng quan hệ thân thiện, dân chủ",
-        "Tự đánh giá",
-        "Phối hợp với Đội Thiếu niên Tiền phong"
-      ],
-      "dung": 0,
-      "giaiThich": "Soạn bài giảng điện tử và dạy bằng phần mềm là ứng dụng công nghệ thông tin, nhiệm vụ trong Điều lệ tiểu học 2020. Tự đánh giá, phối hợp với Đội và xây dựng quan hệ thân thiện, dân chủ cũng là nhiệm vụ của giáo viên tiểu học nhưng không khớp với việc cô Mai làm."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên quản lý học sinh trong phạm vi nào?",
-      "pa": [
-        "Trong và ngoài nhà trường",
-        "Trong giờ học trên lớp",
-        "Trong hoạt động giáo dục",
-        "Trong lớp được chủ nhiệm"
-      ],
-      "dung": 2,
-      "giaiThich": "Điều lệ THCS, THPT 2020 ghi: quản lý học sinh trong hoạt động giáo dục. Các phương án còn lại thu hẹp hoặc mở rộng phạm vi so với tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên chịu trách nhiệm về điều gì?",
-      "pa": [
-        "Chương trình giáo dục nhà trường",
-        "Kết quả thi cử của học sinh",
-        "Kế hoạch và chuyên môn",
-        "Chất lượng, hiệu quả giáo dục"
-      ],
-      "dung": 3,
-      "giaiThich": "Giáo viên THCS, THPT chịu trách nhiệm về chất lượng, hiệu quả giáo dục. \"Kế hoạch và chuyên môn\" là nội dung giáo viên tiểu học tự chủ, tự chịu trách nhiệm; hai phương án còn lại không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên tham gia phổ cập giáo dục cấp nào ở địa phương?",
-      "pa": [
-        "Trung học cơ sở",
-        "Trung học phổ thông",
-        "Mầm non",
-        "Tiểu học"
-      ],
-      "dung": 0,
-      "giaiThich": "Tài liệu ghi: tham gia phổ cập giáo dục THCS ở địa phương. Các cấp còn lại không được nêu trong nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên thực hiện nhiệm vụ do ai phân công?",
-      "pa": [
-        "Hội đồng trường",
-        "Hiệu trưởng",
-        "Phòng Giáo dục và Đào tạo",
-        "Tổ trưởng chuyên môn"
-      ],
-      "dung": 1,
-      "giaiThich": "Điều lệ THCS, THPT 2020 ghi: thực hiện nhiệm vụ do hiệu trưởng phân công. Tổ trưởng chuyên môn, Phòng Giáo dục và Đào tạo, Hội đồng trường không được nêu ở nhiệm vụ này."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên tổ chức các hoạt động dạy học, giáo dục theo căn cứ nào?",
-      "pa": [
-        "Theo kế hoạch",
-        "Theo nhu cầu học sinh",
-        "Theo chuẩn nghề nghiệp",
-        "Theo mục tiêu, nguyên lí"
-      ],
-      "dung": 0,
-      "giaiThich": "Điều lệ THCS, THPT 2020 ghi: tổ chức các hoạt động dạy học, giáo dục theo kế hoạch. \"Mục tiêu, nguyên lí\" là căn cứ giáo dục, giảng dạy trong Luật Giáo dục 2019; \"chuẩn nghề nghiệp\" thuộc Thông tư 20/2018; \"nhu cầu học sinh\" không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Phủ định",
-      "hoi": "Nhiệm vụ nào KHÔNG được nêu trong Điều lệ trường THCS, THPT 2020?",
-      "pa": [
-        "Tham gia phổ cập giáo dục THCS",
-        "Quản lý học sinh trong hoạt động giáo dục",
-        "Thực hiện nhiệm vụ do hiệu trưởng phân công",
-        "Phối hợp với Đội Thiếu niên Tiền phong"
-      ],
-      "dung": 3,
-      "giaiThich": "Phối hợp với Đội Thiếu niên Tiền phong là nhiệm vụ trong Điều lệ tiểu học 2020. Quản lý học sinh trong hoạt động giáo dục, tham gia phổ cập giáo dục THCS và thực hiện nhiệm vụ do hiệu trưởng phân công đều thuộc Điều lệ THCS, THPT 2020."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Các quyền chính của nhà giáo, như được giảng dạy đúng chuyên ngành, do văn bản nào quy định?",
-      "pa": [
-        "Điều lệ trường THCS, THPT 2020",
-        "Luật Giáo dục 2019",
-        "Thông tư 20/2018/TT-BGDĐT",
-        "Điều lệ trường tiểu học 2020"
-      ],
-      "dung": 1,
-      "giaiThich": "Các quyền chính do Luật Giáo dục 2019 quy định. Điều lệ từng cấp chỉ bổ sung thêm một số quyền; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp, không quy định quyền."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, nhà giáo được giảng dạy như thế nào?",
-      "pa": [
-        "Đúng hạng chức danh nghề nghiệp",
-        "Đúng nguyện vọng cá nhân",
-        "Đúng chuyên ngành đào tạo",
-        "Đúng cấp học đã đăng kí"
-      ],
-      "dung": 2,
-      "giaiThich": "Quyền trong Luật là được giảng dạy đúng chuyên ngành đào tạo. \"Hạng chức danh nghề nghiệp\" gắn với quyền được thay đổi hạng do điều lệ bổ sung; hai phương án còn lại không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, cùng với đào tạo nâng cao trình độ, nhà giáo còn được gì?",
-      "pa": [
-        "Bồi dưỡng chuyên môn, nghiệp vụ",
-        "Bồi dưỡng lý luận chính trị",
-        "Cấp chứng chỉ nghiệp vụ sư phạm",
-        "Thay đổi hạng chức danh"
-      ],
-      "dung": 0,
-      "giaiThich": "Luật ghi: được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ. \"Thay đổi hạng chức danh\" là quyền do điều lệ bổ sung; \"chứng chỉ nghiệp vụ sư phạm\" thuộc yêu cầu trình độ đào tạo trong Chuẩn nghề nghiệp; \"lý luận chính trị\" không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, quyền nào được nêu cùng một ý với quyền hợp đồng thỉnh giảng?",
-      "pa": [
-        "Bồi dưỡng chuyên môn, nghiệp vụ",
-        "Thay đổi hạng chức danh",
-        "Tự chủ thực hiện chuyên môn",
-        "Nghiên cứu khoa học"
-      ],
-      "dung": 3,
-      "giaiThich": "Luật ghi: được hợp đồng thỉnh giảng và nghiên cứu khoa học. \"Bồi dưỡng chuyên môn, nghiệp vụ\" cũng thuộc Luật nhưng đi cùng ý đào tạo nâng cao trình độ; \"tự chủ thực hiện chuyên môn\" và \"thay đổi hạng chức danh\" là quyền do điều lệ bổ sung."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, nhà giáo được bảo vệ những gì?",
-      "pa": [
-        "Quyền, lợi ích chính đáng",
-        "Uy tín, danh dự",
-        "Nhân phẩm, danh dự",
-        "Phẩm chất, uy tín"
-      ],
-      "dung": 2,
-      "giaiThich": "Nhà giáo có quyền được bảo vệ nhân phẩm, danh dự. \"Uy tín, danh dự\" và \"phẩm chất, uy tín\" là những thứ giáo viên có nhiệm vụ giữ gìn; \"quyền, lợi ích chính đáng\" là của người học mà giáo viên có nhiệm vụ bảo vệ."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo Luật Giáo dục 2019, nhà giáo được nghỉ những dịp nào?",
-      "pa": [
-        "Nghỉ hè, nghỉ học kì, nghỉ phép",
-        "Nghỉ hè, nghỉ Tết, nghỉ học kì",
-        "Nghỉ Tết, nghỉ lễ, nghỉ học kì",
-        "Nghỉ hè, nghỉ Tết, nghỉ lễ"
-      ],
-      "dung": 1,
-      "giaiThich": "Luật ghi: được nghỉ hè, nghỉ Tết và nghỉ học kì theo quy định. Các phương án còn lại thay một dịp bằng \"nghỉ lễ\" hoặc \"nghỉ phép\", không có trong tài liệu."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Phủ định",
-      "hoi": "Quyền nào KHÔNG thuộc các quyền chính do Luật Giáo dục 2019 quy định?",
-      "pa": [
-        "Được bảo vệ nhân phẩm, danh dự",
-        "Được thay đổi hạng chức danh nghề nghiệp",
-        "Được hợp đồng thỉnh giảng và nghiên cứu",
-        "Được giảng dạy đúng chuyên ngành đào tạo"
-      ],
-      "dung": 1,
-      "giaiThich": "Được thay đổi hạng chức danh nghề nghiệp là quyền do điều lệ từng cấp bổ sung. Giảng dạy đúng chuyên ngành, được bảo vệ nhân phẩm, danh dự và hợp đồng thỉnh giảng, nghiên cứu khoa học đều là quyền chính trong Luật Giáo dục 2019."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Theo tài liệu, quyền được hưởng lương, phụ cấp của giáo viên do văn bản nào bổ sung?",
-      "pa": [
-        "Nghị quyết Trung ương 2 khóa VIII",
-        "Điều lệ từng cấp học",
-        "Luật Giáo dục 2019",
-        "Thông tư 20/2018/TT-BGDĐT"
-      ],
-      "dung": 1,
-      "giaiThich": "Quyền hưởng lương, phụ cấp do điều lệ từng cấp bổ sung. Luật Giáo dục 2019 quy định các quyền chính khác; Thông tư 20/2018 là Chuẩn nghề nghiệp; Nghị quyết Trung ương 2 khóa VIII khẳng định vai trò của giáo viên."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Theo điều lệ từng cấp, giáo viên được tự chủ thực hiện nhiệm vụ chuyên môn trong điều kiện nào?",
-      "pa": [
-        "Có sự giám sát của tổ chuyên môn và nhà trường",
-        "Có sự đồng ý của hiệu trưởng và tổ chuyên môn",
-        "Có sự hỗ trợ của cha mẹ học sinh và cộng đồng",
-        "Có sự hỗ trợ của tổ chuyên môn và nhà trường"
-      ],
-      "dung": 3,
-      "giaiThich": "Điều lệ bổ sung quyền tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường. Các phương án còn lại thay \"hỗ trợ\" bằng \"đồng ý\", \"giám sát\" hoặc đổi chủ thể hỗ trợ thành cha mẹ, cộng đồng."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Nhận biết",
-      "hoi": "Trong tài liệu, quyền được khen thưởng của giáo viên thuộc nhóm nào?",
-      "pa": [
-        "Quyền chính theo Luật Giáo dục 2019",
-        "Nhiệm vụ theo Điều lệ THCS, THPT",
-        "Tiêu chuẩn trong Chuẩn nghề nghiệp",
-        "Quyền do điều lệ từng cấp bổ sung"
-      ],
-      "dung": 3,
-      "giaiThich": "Được khen thưởng nằm trong nhóm quyền điều lệ từng cấp bổ sung, cùng với hưởng lương, phụ cấp, thay đổi hạng chức danh và tự chủ chuyên môn. Đây không phải quyền chính trong Luật, không phải nhiệm vụ, cũng không phải tiêu chuẩn của Thông tư 20/2018."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Tình huống",
-      "hoi": "Thầy Nam tốt nghiệp sư phạm Toán nhưng bị xếp dạy Ngữ văn. Quyền nào theo Luật Giáo dục 2019 chưa được bảo đảm?",
-      "pa": [
-        "Được hợp đồng thỉnh giảng",
-        "Được bồi dưỡng chuyên môn, nghiệp vụ",
-        "Được giảng dạy đúng chuyên ngành đào tạo",
-        "Được thay đổi hạng chức danh nghề nghiệp"
-      ],
-      "dung": 2,
-      "giaiThich": "Bị xếp dạy môn khác chuyên ngành là chưa bảo đảm quyền được giảng dạy đúng chuyên ngành đào tạo. Bồi dưỡng chuyên môn và hợp đồng thỉnh giảng là quyền khác trong Luật, không liên quan tình huống; thay đổi hạng chức danh là quyền do điều lệ bổ sung."
-    },
-    {
-      "muc": "1.1.3",
-      "mucDo": "Thông hiểu",
-      "hoi": "Phần ý chính cần nhớ nêu nghĩa vụ cốt lõi của giáo viên gồm những gì?",
-      "pa": [
-        "Giảng dạy có chất lượng; gương mẫu; giữ gìn phẩm chất; không ngừng học tập",
-        "Giảng dạy đúng chuyên ngành; gương mẫu; giữ gìn phẩm chất; nghiên cứu khoa học",
-        "Giảng dạy có chất lượng; quản lý học sinh; giữ gìn phẩm chất; phổ cập giáo dục",
-        "Giảng dạy có chất lượng; gương mẫu; tự đánh giá; ứng dụng công nghệ thông tin"
-      ],
-      "dung": 0,
-      "giaiThich": "Bốn nghĩa vụ cốt lõi là giảng dạy có chất lượng, gương mẫu, giữ gìn phẩm chất nhà giáo, không ngừng học tập. \"Tự đánh giá, ứng dụng công nghệ thông tin\" là nhiệm vụ trong Điều lệ tiểu học; \"giảng dạy đúng chuyên ngành, nghiên cứu khoa học\" là quyền; \"quản lý học sinh, phổ cập giáo dục\" là nhiệm vụ trong Điều lệ THCS, THPT."
-    }
-  ]
+ "id": "1-1-3_chuc-nang-nhiem-vu-quyen-han",
+ "ten": "Chức năng, nhiệm vụ, quyền hạn của giáo viên",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, chức năng chính của giáo viên là gì?",
+   "pa": [
+    "Truyền đạt tri thức khoa học, kỹ năng, giá trị",
+    "Làm mắt xích tái sản xuất văn hóa ở thế hệ trẻ",
+    "Hình thành và phát triển toàn diện nhân cách",
+    "Đặt nền móng và định hướng nhân cách học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu ghi rõ chức năng chính là hình thành và phát triển toàn diện nhân cách. \"Truyền đạt tri thức khoa học, kỹ năng, giá trị\" thuộc ý truyền đạt và tổ chức; \"mắt xích tái sản xuất văn hóa\" là ý dấu nối văn hóa; \"đặt nền móng và định hướng\" là một ý riêng, không phải chức năng chính."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trách nhiệm hình thành và phát triển toàn diện nhân cách được tài liệu phân định thế nào?",
+   "pa": [
+    "Thuộc riêng nhà trường; đội ngũ giáo viên lớn nhất",
+    "Thuộc toàn xã hội, gia đình, nhà trường; ngang nhau",
+    "Thuộc toàn xã hội, gia đình, nhà trường; gia đình lớn nhất",
+    "Thuộc toàn xã hội, gia đình, nhà trường; giáo viên lớn nhất"
+   ],
+   "dung": 3,
+   "giaiThich": "Trách nhiệm này thuộc về toàn xã hội, gia đình và nhà trường, trong đó đội ngũ giáo viên có trách nhiệm lớn nhất. Gán trách nhiệm lớn nhất cho gia đình, coi các bên ngang nhau, hay cho rằng chỉ riêng nhà trường chịu trách nhiệm đều sai lệch so với tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý \"giáo viên là mắt xích giữa văn hóa xã hội và việc tái sản xuất văn hóa ở thế hệ trẻ\" có tên gọi nào?",
+   "pa": [
+    "Chuyển giao ngọn đuốc văn minh",
+    "Đặt nền móng và định hướng",
+    "Truyền đạt và tổ chức",
+    "Dấu nối văn hóa"
+   ],
+   "dung": 3,
+   "giaiThich": "Đây là ý \"Dấu nối văn hóa\". \"Truyền đạt và tổ chức\" nói về hướng dẫn lĩnh hội tri thức, giá trị; \"Đặt nền móng và định hướng\" gắn với giai đoạn nhân cách phát triển mạnh nhất; \"ngọn đuốc văn minh\" là nhận định của Comenxki về vai trò giáo viên."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Vì sao tác động của giáo viên vừa đặt nền móng vừa định hướng cho học sinh?",
+   "pa": [
+    "Học ở trường là giai đoạn nhân cách bắt đầu hình thành",
+    "Học ở trường là giai đoạn nhân cách đã ổn định nhất",
+    "Học ở trường là giai đoạn nhân cách phát triển mạnh nhất",
+    "Học ở trường là giai đoạn dễ tiếp thu tri thức nhất"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu giải thích: giai đoạn học ở nhà trường là giai đoạn phát triển mạnh nhất của nhân cách. \"Bắt đầu hình thành nhân cách\" là cách tài liệu mô tả đối tượng của hoạt động sư phạm, không phải lí do ở ý này; \"đã ổn định nhất\" và \"dễ tiếp thu tri thức nhất\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Ở ý truyền đạt và tổ chức, giáo viên hướng dẫn thế hệ trẻ lĩnh hội những gì?",
+   "pa": [
+    "Tri thức, kỹ năng, kỹ xảo, các dạng hoạt động và giao lưu",
+    "Tri thức khoa học, kỹ năng, hệ thống giá trị, tinh hoa văn hóa",
+    "Tri thức khoa học, kỹ năng, hệ thống giá trị, chuẩn mực pháp luật",
+    "Tri thức khoa học, phương pháp, kỹ năng nghề, tinh hoa văn hóa"
+   ],
+   "dung": 1,
+   "giaiThich": "Giáo viên hướng dẫn thế hệ trẻ lĩnh hội tri thức khoa học, kỹ năng, hệ thống giá trị và tinh hoa văn hóa. \"Tri thức, kỹ năng, kỹ xảo, các dạng hoạt động và giao lưu\" là công cụ của hoạt động sư phạm; hai phương án còn lại thay mất một thành phần bằng \"chuẩn mực pháp luật\" hoặc \"phương pháp, kỹ năng nghề\"."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Tinh hoa văn hóa mà giáo viên hướng dẫn thế hệ trẻ lĩnh hội là của ai?",
+   "pa": [
+    "Của dân tộc và nhân loại",
+    "Của nhân loại thời hiện đại",
+    "Của riêng dân tộc Việt Nam",
+    "Của địa phương và dân tộc"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu tinh hoa văn hóa của dân tộc và nhân loại. Các phương án còn lại thu hẹp phạm vi (chỉ dân tộc, chỉ nhân loại hiện đại) hoặc thay \"nhân loại\" bằng \"địa phương\"."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, giáo viên là lực lượng trực tiếp giáo dục và đào tạo đối tượng nào?",
+   "pa": [
+    "Người lao động trong mọi ngành nghề xã hội",
+    "Học sinh cùng cha mẹ học sinh và cộng đồng",
+    "Nguồn nhân lực cho toàn xã hội trong tương lai",
+    "Thế hệ trẻ, thế hệ tương lai của đất nước"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên là lực lượng trực tiếp giáo dục và đào tạo thế hệ trẻ, tức thế hệ tương lai của đất nước. \"Nguồn nhân lực cho xã hội\" là mục đích giáo dục của hoạt động sư phạm; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong nhà trường, giáo viên thực hiện nhóm việc nào đối với hoạt động học tập, rèn luyện của học sinh?",
+   "pa": [
+    "Định hướng, tổ chức, quyết định, kiểm soát, tham vấn",
+    "Định hướng, tổ chức, hướng dẫn, thay thế, tham vấn",
+    "Định hướng, áp đặt, hướng dẫn, kích thích, tham vấn",
+    "Định hướng, tổ chức, hướng dẫn, kích thích, tham vấn"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu liệt kê: định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá và điều chỉnh. Các phương án còn lại chèn những từ không có trong tài liệu: \"quyết định, kiểm soát\", \"áp đặt\", \"thay thế\"."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Xu hướng \"lấy người học làm trung tâm\" tác động thế nào đến vai trò của giáo viên?",
+   "pa": [
+    "Không giảm vai trò chủ đạo, giảm yêu cầu chuyên môn",
+    "Chuyển vai trò chủ đạo sang người học hoàn toàn",
+    "Không giảm vai trò chủ đạo, cần chuyên môn cao hơn",
+    "Giảm bớt vai trò chủ đạo, cần chuyên môn cao hơn"
+   ],
+   "dung": 2,
+   "giaiThich": "Theo tài liệu, xu hướng này không làm giảm vai trò chủ đạo của giáo viên; giáo viên càng cần trình độ chuyên môn cao. Các phương án còn lại đảo một vế: cho rằng vai trò chủ đạo giảm, yêu cầu chuyên môn giảm, hoặc vai trò chủ đạo chuyển hẳn sang người học."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhiệm vụ chung của giáo viên được quy định trong văn bản nào?",
+   "pa": [
+    "Điều lệ trường THCS, THPT 2020",
+    "Điều lệ trường tiểu học 2020",
+    "Luật Giáo dục 2019",
+    "Thông tư 20/2018/TT-BGDĐT"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhiệm vụ chung do Luật Giáo dục 2019 quy định. Hai điều lệ năm 2020 quy định nhiệm vụ cụ thể hơn cho từng cấp học; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, danh sách nhiệm vụ chung của giáo viên gồm bao nhiêu nhiệm vụ?",
+   "pa": [
+    "Ba nhiệm vụ",
+    "Năm nhiệm vụ",
+    "Sáu nhiệm vụ",
+    "Bốn nhiệm vụ"
+   ],
+   "dung": 1,
+   "giaiThich": "Luật Giáo dục 2019 liệt kê năm nhiệm vụ, nhiệm vụ thứ năm là \"các nhiệm vụ khác theo quy định của pháp luật\". Con số bốn dễ nhầm với bốn nghĩa vụ cốt lõi trong phần ý chính cần nhớ."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, giáo viên giáo dục, giảng dạy theo những căn cứ nào?",
+   "pa": [
+    "Chương trình, kế hoạch giáo dục",
+    "Mục tiêu, nguyên lí giáo dục",
+    "Mục tiêu, nội dung giáo dục",
+    "Nguyên lí, phương pháp giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhiệm vụ thứ nhất: giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục. Các phương án còn lại thay một hoặc cả hai từ khóa bằng \"nội dung\", \"phương pháp\", \"chương trình, kế hoạch\"."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, giáo viên phải thực hiện chương trình giáo dục như thế nào?",
+   "pa": [
+    "Sáng tạo và có chất lượng",
+    "Đầy đủ và có chất lượng",
+    "Linh hoạt và có hiệu quả",
+    "Đầy đủ và đúng tiến độ"
+   ],
+   "dung": 1,
+   "giaiThich": "Luật ghi: thực hiện đầy đủ và có chất lượng chương trình giáo dục. \"Đúng tiến độ\", \"linh hoạt, có hiệu quả\", \"sáng tạo\" đều là từ khóa bị thay, không có trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, giáo viên phải gương mẫu thực hiện những gì?",
+   "pa": [
+    "Nghĩa vụ nhà giáo, pháp luật, điều lệ nhà trường",
+    "Nghĩa vụ công dân, pháp luật, điều lệ nhà trường",
+    "Nghĩa vụ công dân, pháp luật, nội quy lớp học",
+    "Nghĩa vụ công dân, pháp luật, chuẩn nghề nghiệp"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhiệm vụ thứ hai: gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường. \"Chuẩn nghề nghiệp\" thuộc Thông tư 20/2018; \"nội quy lớp học\" và \"nghĩa vụ nhà giáo\" là từ khóa bị thay."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, giáo viên phải giữ gìn những gì của nhà giáo?",
+   "pa": [
+    "Đạo đức, phong cách, danh dự",
+    "Phẩm chất, lối sống, uy tín",
+    "Phẩm chất, uy tín, nhân phẩm",
+    "Phẩm chất, uy tín, danh dự"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhiệm vụ thứ ba: giữ gìn phẩm chất, uy tín, danh dự của nhà giáo. \"Đạo đức, phong cách\" là nội dung Tiêu chuẩn 1 của Chuẩn nghề nghiệp; \"nhân phẩm\" thuộc quyền được bảo vệ nhân phẩm, danh dự; \"lối sống\" không có trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Nhiệm vụ nào đối với người học được quy định trong Luật Giáo dục 2019?",
+   "pa": [
+    "Xây dựng quan hệ thân thiện, dân chủ",
+    "Quản lý học sinh trong hoạt động giáo dục",
+    "Tư vấn và hỗ trợ học sinh",
+    "Tôn trọng nhân cách, đối xử công bằng"
+   ],
+   "dung": 3,
+   "giaiThich": "Luật Giáo dục 2019 yêu cầu tôn trọng nhân cách người học, đối xử công bằng. \"Quản lý học sinh trong hoạt động giáo dục\" thuộc Điều lệ THCS, THPT 2020; \"quan hệ thân thiện, dân chủ\" thuộc Điều lệ tiểu học 2020; \"tư vấn và hỗ trợ học sinh\" thuộc Tiêu chuẩn 2 của Chuẩn nghề nghiệp."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, giáo viên có nhiệm vụ bảo vệ gì của người học?",
+   "pa": [
+    "Quyền, lợi ích chính đáng",
+    "Quyền, nghĩa vụ học tập",
+    "An toàn, sức khỏe",
+    "Nhân phẩm, danh dự"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhiệm vụ thứ ba có ý bảo vệ quyền, lợi ích chính đáng của người học. \"Nhân phẩm, danh dự\" là thứ nhà giáo được bảo vệ (quyền của giáo viên); hai phương án còn lại không có trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, giáo viên không ngừng học tập, rèn luyện để nâng cao những gì?",
+   "pa": [
+    "Phẩm chất đạo đức, trình độ chuyên môn, nghiệp vụ",
+    "Năng lực thích ứng, trình độ chuyên môn, nghiệp vụ",
+    "Phẩm chất chính trị, trình độ chuyên môn, lý luận",
+    "Phẩm chất đạo đức, trình độ ngoại ngữ, tin học"
+   ],
+   "dung": 0,
+   "giaiThich": "Nhiệm vụ thứ tư: nâng cao phẩm chất đạo đức, trình độ chuyên môn, nghiệp vụ. \"Ngoại ngữ, tin học\" gần với Tiêu chuẩn 5 của Chuẩn nghề nghiệp; \"năng lực thích ứng\" thuộc nhóm năng lực tự học, tự bồi dưỡng; \"phẩm chất chính trị, lý luận\" không có trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Bên cạnh nâng cao phẩm chất và trình độ, nhiệm vụ học tập, rèn luyện còn hướng tới điều gì?",
+   "pa": [
+    "Đổi mới mục tiêu giáo dục",
+    "Đổi mới hình thức kiểm tra",
+    "Đổi mới phương pháp giảng dạy",
+    "Đổi mới chương trình giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhiệm vụ thứ tư kết thúc bằng ý đổi mới phương pháp giảng dạy. Chương trình, hình thức kiểm tra, mục tiêu giáo dục là từ khóa bị thay, không có trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Nhiệm vụ cuối cùng trong danh sách nhiệm vụ chung theo Luật Giáo dục 2019 là gì?",
+   "pa": [
+    "Các nhiệm vụ khác theo điều lệ nhà trường",
+    "Các nhiệm vụ khác theo quy định của pháp luật",
+    "Các nhiệm vụ khác do hiệu trưởng phân công",
+    "Các nhiệm vụ khác theo kế hoạch năm học"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhiệm vụ thứ năm là các nhiệm vụ khác theo quy định của pháp luật. \"Do hiệu trưởng phân công\" là nhiệm vụ trong Điều lệ THCS, THPT 2020; \"điều lệ nhà trường\" xuất hiện ở nhiệm vụ thứ hai (gương mẫu thực hiện); \"kế hoạch năm học\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Phủ định",
+   "hoi": "Nội dung nào KHÔNG thuộc nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
+   "pa": [
+    "Học tập, rèn luyện để đổi mới phương pháp giảng dạy",
+    "Đối xử công bằng, tôn trọng nhân cách người học",
+    "Ứng dụng công nghệ thông tin trong dạy học",
+    "Gương mẫu thực hiện nghĩa vụ công dân, pháp luật"
+   ],
+   "dung": 2,
+   "giaiThich": "Ứng dụng công nghệ thông tin là nhiệm vụ trong Điều lệ trường tiểu học 2020, không nằm trong danh sách của Luật Giáo dục 2019. Đối xử công bằng (nhiệm vụ 3), gương mẫu thực hiện nghĩa vụ công dân (nhiệm vụ 2) và đổi mới phương pháp giảng dạy (nhiệm vụ 4) đều thuộc Luật."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, điều lệ của mỗi cấp học quy định nhiệm vụ giáo viên theo cách nào so với Luật?",
+   "pa": [
+    "Quy định riêng, nội dung cụ thể hơn",
+    "Thay thế Luật, áp dụng riêng từng cấp",
+    "Nhắc lại nguyên văn nội dung của Luật",
+    "Quy định chung, nội dung khái quát hơn"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu ghi: mỗi cấp học còn có điều lệ riêng, nội dung cụ thể hơn. Điều lệ không khái quát hơn, không thay thế Luật và cũng không nhắc lại nguyên văn Luật."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Điều lệ trường tiểu học và Điều lệ trường THCS, THPT nêu trong tài liệu được ban hành năm nào?",
+   "pa": [
+    "Cùng năm 2018",
+    "Cùng năm 2020",
+    "Lần lượt năm 2019 và 2020",
+    "Cùng năm 2019"
+   ],
+   "dung": 1,
+   "giaiThich": "Cả hai điều lệ đều ghi năm 2020. Năm 2019 là năm của Luật Giáo dục; năm 2018 là năm của Thông tư 20/2018/TT-BGDĐT về Chuẩn nghề nghiệp."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên tự chủ, tự chịu trách nhiệm về những gì?",
+   "pa": [
+    "Kế hoạch và chuyên môn",
+    "Chương trình và sách giáo khoa",
+    "Chất lượng và hiệu quả giáo dục",
+    "Kế hoạch và kết quả học tập"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều lệ tiểu học 2020 ghi: tự chủ, tự chịu trách nhiệm về kế hoạch và chuyên môn. \"Chất lượng, hiệu quả giáo dục\" là trách nhiệm của giáo viên THCS, THPT; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên xây dựng mối quan hệ thân thiện, dân chủ với ai?",
+   "pa": [
+    "Học sinh, cha mẹ học sinh và cộng đồng",
+    "Học sinh, tổ chuyên môn và nhà trường",
+    "Học sinh, đồng nghiệp và cộng đồng",
+    "Học sinh, cha mẹ học sinh và đồng nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Đối tượng của mối quan hệ này là học sinh, cha mẹ học sinh và cộng đồng. Các phương án còn lại thay một hoặc hai đối tượng bằng đồng nghiệp, tổ chuyên môn, nhà trường."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường tiểu học 2020, mối quan hệ giáo viên xây dựng với học sinh, cha mẹ và cộng đồng có tính chất gì?",
+   "pa": [
+    "Thân thiện, dân chủ",
+    "An toàn, lành mạnh",
+    "Gắn bó, hợp tác",
+    "Bình đẳng, tôn trọng"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều lệ tiểu học 2020 nêu mối quan hệ thân thiện, dân chủ. \"An toàn, lành mạnh\" là tính chất của môi trường giáo dục trong Tiêu chuẩn 3 của Chuẩn nghề nghiệp; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường tiểu học 2020, giáo viên phối hợp với tổ chức nào?",
+   "pa": [
+    "Đội Thiếu niên Tiền phong",
+    "Đoàn Thanh niên Cộng sản",
+    "Hội Cha mẹ học sinh",
+    "Công đoàn nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều lệ tiểu học 2020 nêu nhiệm vụ phối hợp với Đội Thiếu niên Tiền phong. Ba tổ chức còn lại không được nêu trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, nhiệm vụ nào chỉ được nêu trong Điều lệ trường tiểu học 2020?",
+   "pa": [
+    "Quản lý học sinh trong hoạt động giáo dục",
+    "Chịu trách nhiệm về chất lượng, hiệu quả",
+    "Tự đánh giá",
+    "Tổ chức hoạt động dạy học theo kế hoạch"
+   ],
+   "dung": 2,
+   "giaiThich": "Tự đánh giá là nhiệm vụ trong Điều lệ tiểu học 2020. Quản lý học sinh trong hoạt động giáo dục, chịu trách nhiệm về chất lượng, hiệu quả và tổ chức dạy học theo kế hoạch đều thuộc Điều lệ THCS, THPT 2020."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong tài liệu, ý \"tự chủ, tự chịu trách nhiệm về kế hoạch và chuyên môn\" được xếp vào nhóm nào?",
+   "pa": [
+    "Quyền bổ sung trong điều lệ các cấp",
+    "Nhiệm vụ của giáo viên THCS, THPT",
+    "Nhiệm vụ của giáo viên tiểu học",
+    "Nhiệm vụ chung theo Luật Giáo dục"
+   ],
+   "dung": 2,
+   "giaiThich": "Ý này thuộc nhiệm vụ của giáo viên tiểu học theo Điều lệ 2020. Dễ nhầm với quyền \"được tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường\" do điều lệ từng cấp bổ sung; Luật Giáo dục 2019 và Điều lệ THCS, THPT không nêu ý này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Phủ định",
+   "hoi": "Nhiệm vụ nào KHÔNG được nêu trong Điều lệ trường tiểu học 2020?",
+   "pa": [
+    "Tự chủ, tự chịu trách nhiệm về chuyên môn",
+    "Phối hợp với Đội Thiếu niên Tiền phong",
+    "Ứng dụng công nghệ thông tin",
+    "Tham gia phổ cập giáo dục THCS ở địa phương"
+   ],
+   "dung": 3,
+   "giaiThich": "Tham gia phổ cập giáo dục THCS ở địa phương là nhiệm vụ trong Điều lệ THCS, THPT 2020. Ứng dụng công nghệ thông tin, phối hợp với Đội Thiếu niên Tiền phong và tự chủ, tự chịu trách nhiệm về chuyên môn đều thuộc Điều lệ tiểu học 2020."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Tình huống",
+   "hoi": "Cô Mai dạy tiểu học, tự soạn bài giảng điện tử và dạy bằng phần mềm trình chiếu. Cô thực hiện nhiệm vụ nào trong Điều lệ 2020?",
+   "pa": [
+    "Ứng dụng công nghệ thông tin",
+    "Xây dựng quan hệ thân thiện, dân chủ",
+    "Tự đánh giá",
+    "Phối hợp với Đội Thiếu niên Tiền phong"
+   ],
+   "dung": 0,
+   "giaiThich": "Soạn bài giảng điện tử và dạy bằng phần mềm là ứng dụng công nghệ thông tin, nhiệm vụ trong Điều lệ tiểu học 2020. Tự đánh giá, phối hợp với Đội và xây dựng quan hệ thân thiện, dân chủ cũng là nhiệm vụ của giáo viên tiểu học nhưng không khớp với việc cô Mai làm."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên quản lý học sinh trong phạm vi nào?",
+   "pa": [
+    "Trong và ngoài nhà trường",
+    "Trong giờ học trên lớp",
+    "Trong hoạt động giáo dục",
+    "Trong lớp được chủ nhiệm"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều lệ THCS, THPT 2020 ghi: quản lý học sinh trong hoạt động giáo dục. Các phương án còn lại thu hẹp hoặc mở rộng phạm vi so với tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên chịu trách nhiệm về điều gì?",
+   "pa": [
+    "Chương trình giáo dục nhà trường",
+    "Kết quả thi cử của học sinh",
+    "Kế hoạch và chuyên môn",
+    "Chất lượng, hiệu quả giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Giáo viên THCS, THPT chịu trách nhiệm về chất lượng, hiệu quả giáo dục. \"Kế hoạch và chuyên môn\" là nội dung giáo viên tiểu học tự chủ, tự chịu trách nhiệm; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên tham gia phổ cập giáo dục cấp nào ở địa phương?",
+   "pa": [
+    "Trung học cơ sở",
+    "Trung học phổ thông",
+    "Mầm non",
+    "Tiểu học"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu ghi: tham gia phổ cập giáo dục THCS ở địa phương. Các cấp còn lại không được nêu trong nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên thực hiện nhiệm vụ do ai phân công?",
+   "pa": [
+    "Hội đồng trường",
+    "Hiệu trưởng",
+    "Phòng Giáo dục và Đào tạo",
+    "Tổ trưởng chuyên môn"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều lệ THCS, THPT 2020 ghi: thực hiện nhiệm vụ do hiệu trưởng phân công. Tổ trưởng chuyên môn, Phòng Giáo dục và Đào tạo, Hội đồng trường không được nêu ở nhiệm vụ này."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Điều lệ trường THCS, THPT 2020, giáo viên tổ chức các hoạt động dạy học, giáo dục theo căn cứ nào?",
+   "pa": [
+    "Theo kế hoạch",
+    "Theo nhu cầu học sinh",
+    "Theo chuẩn nghề nghiệp",
+    "Theo mục tiêu, nguyên lí"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều lệ THCS, THPT 2020 ghi: tổ chức các hoạt động dạy học, giáo dục theo kế hoạch. \"Mục tiêu, nguyên lí\" là căn cứ giáo dục, giảng dạy trong Luật Giáo dục 2019; \"chuẩn nghề nghiệp\" thuộc Thông tư 20/2018; \"nhu cầu học sinh\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Phủ định",
+   "hoi": "Nhiệm vụ nào KHÔNG được nêu trong Điều lệ trường THCS, THPT 2020?",
+   "pa": [
+    "Tham gia phổ cập giáo dục THCS",
+    "Quản lý học sinh trong hoạt động giáo dục",
+    "Thực hiện nhiệm vụ do hiệu trưởng phân công",
+    "Phối hợp với Đội Thiếu niên Tiền phong"
+   ],
+   "dung": 3,
+   "giaiThich": "Phối hợp với Đội Thiếu niên Tiền phong là nhiệm vụ trong Điều lệ tiểu học 2020. Quản lý học sinh trong hoạt động giáo dục, tham gia phổ cập giáo dục THCS và thực hiện nhiệm vụ do hiệu trưởng phân công đều thuộc Điều lệ THCS, THPT 2020."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Các quyền chính của nhà giáo, như được giảng dạy đúng chuyên ngành, do văn bản nào quy định?",
+   "pa": [
+    "Điều lệ trường THCS, THPT 2020",
+    "Luật Giáo dục 2019",
+    "Thông tư 20/2018/TT-BGDĐT",
+    "Điều lệ trường tiểu học 2020"
+   ],
+   "dung": 1,
+   "giaiThich": "Các quyền chính do Luật Giáo dục 2019 quy định. Điều lệ từng cấp chỉ bổ sung thêm một số quyền; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp, không quy định quyền."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, nhà giáo được giảng dạy như thế nào?",
+   "pa": [
+    "Đúng hạng chức danh nghề nghiệp",
+    "Đúng nguyện vọng cá nhân",
+    "Đúng chuyên ngành đào tạo",
+    "Đúng cấp học đã đăng kí"
+   ],
+   "dung": 2,
+   "giaiThich": "Quyền trong Luật là được giảng dạy đúng chuyên ngành đào tạo. \"Hạng chức danh nghề nghiệp\" gắn với quyền được thay đổi hạng do điều lệ bổ sung; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, cùng với đào tạo nâng cao trình độ, nhà giáo còn được gì?",
+   "pa": [
+    "Bồi dưỡng chuyên môn, nghiệp vụ",
+    "Bồi dưỡng lý luận chính trị",
+    "Cấp chứng chỉ nghiệp vụ sư phạm",
+    "Thay đổi hạng chức danh"
+   ],
+   "dung": 0,
+   "giaiThich": "Luật ghi: được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ. \"Thay đổi hạng chức danh\" là quyền do điều lệ bổ sung; \"chứng chỉ nghiệp vụ sư phạm\" thuộc yêu cầu trình độ đào tạo trong Chuẩn nghề nghiệp; \"lý luận chính trị\" không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, quyền nào được nêu cùng một ý với quyền hợp đồng thỉnh giảng?",
+   "pa": [
+    "Bồi dưỡng chuyên môn, nghiệp vụ",
+    "Thay đổi hạng chức danh",
+    "Tự chủ thực hiện chuyên môn",
+    "Nghiên cứu khoa học"
+   ],
+   "dung": 3,
+   "giaiThich": "Luật ghi: được hợp đồng thỉnh giảng và nghiên cứu khoa học. \"Bồi dưỡng chuyên môn, nghiệp vụ\" cũng thuộc Luật nhưng đi cùng ý đào tạo nâng cao trình độ; \"tự chủ thực hiện chuyên môn\" và \"thay đổi hạng chức danh\" là quyền do điều lệ bổ sung."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, nhà giáo được bảo vệ những gì?",
+   "pa": [
+    "Quyền, lợi ích chính đáng",
+    "Uy tín, danh dự",
+    "Nhân phẩm, danh dự",
+    "Phẩm chất, uy tín"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhà giáo có quyền được bảo vệ nhân phẩm, danh dự. \"Uy tín, danh dự\" và \"phẩm chất, uy tín\" là những thứ giáo viên có nhiệm vụ giữ gìn; \"quyền, lợi ích chính đáng\" là của người học mà giáo viên có nhiệm vụ bảo vệ."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục 2019, nhà giáo được nghỉ những dịp nào?",
+   "pa": [
+    "Nghỉ hè, nghỉ học kì, nghỉ phép",
+    "Nghỉ hè, nghỉ Tết, nghỉ học kì",
+    "Nghỉ Tết, nghỉ lễ, nghỉ học kì",
+    "Nghỉ hè, nghỉ Tết, nghỉ lễ"
+   ],
+   "dung": 1,
+   "giaiThich": "Luật ghi: được nghỉ hè, nghỉ Tết và nghỉ học kì theo quy định. Các phương án còn lại thay một dịp bằng \"nghỉ lễ\" hoặc \"nghỉ phép\", không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Phủ định",
+   "hoi": "Quyền nào KHÔNG thuộc các quyền chính do Luật Giáo dục 2019 quy định?",
+   "pa": [
+    "Được bảo vệ nhân phẩm, danh dự",
+    "Được thay đổi hạng chức danh nghề nghiệp",
+    "Được hợp đồng thỉnh giảng và nghiên cứu",
+    "Được giảng dạy đúng chuyên ngành đào tạo"
+   ],
+   "dung": 1,
+   "giaiThich": "Được thay đổi hạng chức danh nghề nghiệp là quyền do điều lệ từng cấp bổ sung. Giảng dạy đúng chuyên ngành, được bảo vệ nhân phẩm, danh dự và hợp đồng thỉnh giảng, nghiên cứu khoa học đều là quyền chính trong Luật Giáo dục 2019."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, quyền được hưởng lương, phụ cấp của giáo viên do văn bản nào bổ sung?",
+   "pa": [
+    "Nghị quyết Trung ương 2 khóa VIII",
+    "Điều lệ từng cấp học",
+    "Luật Giáo dục 2019",
+    "Thông tư 20/2018/TT-BGDĐT"
+   ],
+   "dung": 1,
+   "giaiThich": "Quyền hưởng lương, phụ cấp do điều lệ từng cấp bổ sung. Luật Giáo dục 2019 quy định các quyền chính khác; Thông tư 20/2018 là Chuẩn nghề nghiệp; Nghị quyết Trung ương 2 khóa VIII khẳng định vai trò của giáo viên."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo điều lệ từng cấp, giáo viên được tự chủ thực hiện nhiệm vụ chuyên môn trong điều kiện nào?",
+   "pa": [
+    "Có sự giám sát của tổ chuyên môn và nhà trường",
+    "Có sự đồng ý của hiệu trưởng và tổ chuyên môn",
+    "Có sự hỗ trợ của cha mẹ học sinh và cộng đồng",
+    "Có sự hỗ trợ của tổ chuyên môn và nhà trường"
+   ],
+   "dung": 3,
+   "giaiThich": "Điều lệ bổ sung quyền tự chủ thực hiện nhiệm vụ chuyên môn với sự hỗ trợ của tổ chuyên môn và nhà trường. Các phương án còn lại thay \"hỗ trợ\" bằng \"đồng ý\", \"giám sát\" hoặc đổi chủ thể hỗ trợ thành cha mẹ, cộng đồng."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong tài liệu, quyền được khen thưởng của giáo viên thuộc nhóm nào?",
+   "pa": [
+    "Quyền chính theo Luật Giáo dục 2019",
+    "Nhiệm vụ theo Điều lệ THCS, THPT",
+    "Tiêu chuẩn trong Chuẩn nghề nghiệp",
+    "Quyền do điều lệ từng cấp bổ sung"
+   ],
+   "dung": 3,
+   "giaiThich": "Được khen thưởng nằm trong nhóm quyền điều lệ từng cấp bổ sung, cùng với hưởng lương, phụ cấp, thay đổi hạng chức danh và tự chủ chuyên môn. Đây không phải quyền chính trong Luật, không phải nhiệm vụ, cũng không phải tiêu chuẩn của Thông tư 20/2018."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Tình huống",
+   "hoi": "Thầy Nam tốt nghiệp sư phạm Toán nhưng bị xếp dạy Ngữ văn. Quyền nào theo Luật Giáo dục 2019 chưa được bảo đảm?",
+   "pa": [
+    "Được hợp đồng thỉnh giảng",
+    "Được bồi dưỡng chuyên môn, nghiệp vụ",
+    "Được giảng dạy đúng chuyên ngành đào tạo",
+    "Được thay đổi hạng chức danh nghề nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Bị xếp dạy môn khác chuyên ngành là chưa bảo đảm quyền được giảng dạy đúng chuyên ngành đào tạo. Bồi dưỡng chuyên môn và hợp đồng thỉnh giảng là quyền khác trong Luật, không liên quan tình huống; thay đổi hạng chức danh là quyền do điều lệ bổ sung."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Phần ý chính cần nhớ nêu nghĩa vụ cốt lõi của giáo viên gồm những gì?",
+   "pa": [
+    "Giảng dạy có chất lượng; gương mẫu; giữ gìn phẩm chất; không ngừng học tập",
+    "Giảng dạy đúng chuyên ngành; gương mẫu; giữ gìn phẩm chất; nghiên cứu khoa học",
+    "Giảng dạy có chất lượng; quản lý học sinh; giữ gìn phẩm chất; phổ cập giáo dục",
+    "Giảng dạy có chất lượng; gương mẫu; tự đánh giá; ứng dụng công nghệ thông tin"
+   ],
+   "dung": 0,
+   "giaiThich": "Bốn nghĩa vụ cốt lõi là giảng dạy có chất lượng, gương mẫu, giữ gìn phẩm chất nhà giáo, không ngừng học tập. \"Tự đánh giá, ứng dụng công nghệ thông tin\" là nhiệm vụ trong Điều lệ tiểu học; \"giảng dạy đúng chuyên ngành, nghiên cứu khoa học\" là quyền; \"quản lý học sinh, phổ cập giáo dục\" là nhiệm vụ trong Điều lệ THCS, THPT."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG PHẢI là nhiệm vụ của nhà giáo được quy định trong Luật Giáo dục (2019)?",
+   "pa": [
+    "Giảng dạy, giáo dục theo mục tiêu, nguyên lí giáo dục, thực hiện đầy đủ và có chất lượng chương trình giáo dục",
+    "Tôn trọng, đối xử công bằng với người học",
+    "Gương mẫu thực hiện nghĩa vụ pháp lý, điều lệ nhà trường, quy tắc ứng xử của nhà giáo",
+    "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo"
+   ],
+   "dung": 2,
+   "giaiThich": "Theo đề ôn, phương án về “nghĩa vụ pháp lý” là phương án bị thay từ khóa (nhiệm vụ nêu nghĩa vụ công dân); ba nhiệm vụ còn lại đúng theo Luật Giáo dục 2019."
+  }
+ ]
 }

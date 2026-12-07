@@ -1,0 +1,59 @@
+{
+ "id": "1-1-1_bo-de",
+ "ten": "Sự ra đời và phát triển của nghề giáo",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, nghề giáo thuộc ngành nào?",
+   "pa": [
+    "Ngành giáo dục học",
+    "Ngành sư phạm",
+    "Ngành văn hóa, nghệ thuật",
+    "Ngành khoa học xã hội"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu ghi nghề giáo thuộc ngành sư phạm. Giáo dục học là tên môn khoa học; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo nghĩa Hán Việt, hai chữ trong \"sư phạm\" có nghĩa là gì?",
+   "pa": [
+    "\"Sư\" là thầy, \"phạm\" là phương pháp, cách thức",
+    "\"Sư\" là học, \"phạm\" là khuôn thước, mẫu mực",
+    "\"Sư\" là thầy, \"phạm\" là phạm vi, giới hạn",
+    "\"Sư\" là thầy, \"phạm\" là khuôn thước, mẫu mực"
+   ],
+   "dung": 3,
+   "giaiThich": "Theo nghĩa Hán Việt, \"sư\" là thầy, \"phạm\" là khuôn thước, mẫu mực. Các phương án còn lại đổi nghĩa của một trong hai chữ."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Tài liệu giới thiệu nghề giáo trong xã hội như thế nào?",
+   "pa": [
+    "Nghề phổ biến được xã hội cần đến",
+    "Nghề đặc thù được xã hội ưu đãi",
+    "Nghề cao quý được xã hội coi trọng",
+    "Nghề cao quý được nhà nước bảo trợ"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu mô tả nghề giáo là nghề cao quý được xã hội coi trọng. Các phương án còn lại đổi một vế thành \"nhà nước bảo trợ\", \"phổ biến\", \"ưu đãi\", không có trong tài liệu."
+  },
+  {
+   "muc": "1.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "“Sư phạm” được hiểu theo nghĩa thông thường là gì?",
+   "pa": [
+    "Người định hướng chiến lược phát triển nhân cách của học sinh",
+    "Người chuyển giao của thế hệ",
+    "Người thầy khuôn phép, mẫu mực, tấm gương sáng",
+    "Người soi đường cho con đường học tập của học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Theo nghĩa thông thường, sư phạm chỉ người thầy mẫu mực, khuôn phép, tấm gương sáng; theo nghĩa khoa học, sư phạm là khoa học giáo dục con người."
+  }
+ ]
+}

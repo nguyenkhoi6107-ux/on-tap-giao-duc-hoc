@@ -1,0 +1,46 @@
+{
+ "id": "4-2-1_bo-de",
+ "ten": "Tìm hiểu học sinh lớp chủ nhiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.1",
+   "mucDo": "Tình huống",
+   "hoi": "Khi được giao chủ nhiệm một lớp mới, việc đầu tiên cần làm là gì?",
+   "pa": [
+    "Tổ chức họp phụ huynh",
+    "Tìm hiểu tình hình học sinh một cách toàn diện",
+    "Xây dựng kế hoạch chủ nhiệm",
+    "Lựa chọn đội ngũ cán bộ lớp"
+   ],
+   "dung": 1,
+   "giaiThich": "Tìm hiểu học sinh là nội dung đầu tiên của công tác chủ nhiệm, làm căn cứ để xây dựng kế hoạch và chọn cán bộ lớp."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Giáo viên chủ nhiệm có thể tìm hiểu tập thể học sinh thông qua cách nào sau đây?",
+   "pa": [
+    "Trao đổi, trò chuyện tâm tình với học sinh",
+    "Điều tra kĩ càng gia đình của học sinh",
+    "Hỏi sâu quá mức thông tin cá nhân của học sinh",
+    "Tìm hiểu tâm sinh lý của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Cách thức tìm hiểu gồm nghiên cứu hồ sơ, trao đổi với học sinh, quan sát. Tâm sinh lý là nội dung tìm hiểu, không phải cách thức; hỏi quá mức hay điều tra kĩ gia đình là không phù hợp."
+  },
+  {
+   "muc": "4.2.1",
+   "mucDo": "Phủ định",
+   "hoi": "Giáo viên chủ nhiệm có thể tìm hiểu đặc điểm học sinh KHÔNG THÔNG QUA nghiên cứu điều nào?",
+   "pa": [
+    "Học bạ",
+    "Sổ liên lạc",
+    "Lí lịch cơ bản",
+    "Đơn xin chuyển lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tìm hiểu học sinh bằng nghiên cứu hồ sơ học sinh như sổ liên lạc, lí lịch cơ bản, học bạ; đơn xin chuyển lớp không phải hồ sơ dùng để tìm hiểu đặc điểm học sinh."
+  }
+ ]
+}

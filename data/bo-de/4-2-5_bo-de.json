@@ -1,0 +1,33 @@
+{
+ "id": "4-2-5_bo-de",
+ "ten": "Phát triển môi trường giáo dục lớp học",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Đâu là một trong những thành tố của môi trường giáo dục an toàn?",
+   "pa": [
+    "Môi trường tâm lý – xã hội",
+    "Môi trường tâm lý – giáo dục",
+    "Môi trường tinh thần",
+    "Môi trường văn hóa – xã hội"
+   ],
+   "dung": 0,
+   "giaiThich": "Môi trường giáo dục lớp học gồm môi trường vật chất và môi trường tâm lý - xã hội (bầu không khí, quan hệ)."
+  },
+  {
+   "muc": "4.2.5",
+   "mucDo": "Phủ định",
+   "hoi": "Hành vi nào KHÔNG PHẢI là hành vi kiến tạo môi trường giáo dục an toàn?",
+   "pa": [
+    "Thường xuyên kiểm tra chất lượng bàn ghế",
+    "Bắt học sinh uống nước giẻ lau bảng",
+    "Xây dựng bầu không khí vui tươi",
+    "Trang trí lớp học được chú trọng mỗi tháng"
+   ],
+   "dung": 1,
+   "giaiThich": "Trang trí lớp, kiểm tra bàn ghế thuộc môi trường vật chất; bầu không khí vui tươi thuộc môi trường tâm lý - xã hội. Bắt uống nước giẻ lau bảng gây hại, không kiến tạo môi trường an toàn."
+  }
+ ]
+}

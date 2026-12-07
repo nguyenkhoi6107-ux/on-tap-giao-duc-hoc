@@ -1,0 +1,33 @@
+{
+ "id": "5-3-1_bo-de",
+ "ten": "Hình thức và phương pháp tổ chức hoạt động trải nghiệm ở trường phổ thông",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "5.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Phương pháp nào thuộc hình thức thể nghiệm, tương tác?",
+   "pa": [
+    "Phương pháp tổ chức hoạt động tình nguyện",
+    "Phương pháp tổ chức lao động công ích",
+    "Phương pháp tổ chức tham quan",
+    "Phương pháp tổ chức diễn đàn, giao lưu"
+   ],
+   "dung": 3,
+   "giaiThich": "Hình thức thể nghiệm, tương tác gồm tọa đàm, hội nghị, diễn đàn, giao lưu, trò chơi, sân khấu hóa, hội thi. Tham quan thuộc hình thức khám phá; tình nguyện, lao động công ích thuộc hình thức cống hiến."
+  },
+  {
+   "muc": "5.3.1",
+   "mucDo": "Phủ định",
+   "hoi": "Phương pháp nào KHÔNG THUỘC hình thức thể nghiệm, tương tác?",
+   "pa": [
+    "Phương pháp tổ chức dự án",
+    "Phương pháp tổ chức sân khấu tương tác",
+    "Phương pháp tổ chức tọa đàm, hội nghị, hội thảo chuyên đề",
+    "Phương pháp tổ chức trò chơi"
+   ],
+   "dung": 0,
+   "giaiThich": "Tọa đàm, hội nghị, hội thảo chuyên đề, sân khấu hóa, trò chơi thuộc hình thức thể nghiệm, tương tác. Tổ chức dự án thuộc hình thức nghiên cứu."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "4-2-2_bo-de",
+ "ten": "Xây dựng kế hoạch giáo dục của lớp chủ nhiệm",
+ "ngay": "2026-12-07",
+ "cau": [
+  {
+   "muc": "4.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Để thiết kế kế hoạch giáo dục cho lớp (kế hoạch chủ nhiệm), giáo viên chủ nhiệm cần căn cứ vào đâu?",
+   "pa": [
+    "Đặc điểm môn học",
+    "Phán đoán của bản thân",
+    "Mục tiêu, nhiệm vụ, kế hoạch giáo dục của nhà trường",
+    "Điều kiện tổ chức hoạt động giảng dạy"
+   ],
+   "dung": 2,
+   "giaiThich": "Kế hoạch giáo dục lớp căn cứ vào mục tiêu, chương trình hành động của ngành, cấp học; mục tiêu, nhiệm vụ của trường; đặc điểm lớp; đặc điểm địa phương; dự báo của giáo viên chủ nhiệm."
+  },
+  {
+   "muc": "4.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Ý nào mô tả đúng cách thức xây dựng kế hoạch giáo dục của lớp chủ nhiệm?",
+   "pa": [
+    "Phân tích, đánh giá tình hình ⇒ Xây dựng nội dung hoạt động giáo dục cụ thể ⇒ Xác định mục tiêu cần đạt ⇒ Xây dựng biện pháp, điều kiện thực hiện ⇒ Phân công lực lượng, tiến độ ⇒ Định hướng kiểm tra, đánh giá, điều chỉnh",
+    "Phân tích, đánh giá tình hình ⇒ Xác định mục tiêu cần đạt ⇒ Xây dựng biện pháp, điều kiện thực hiện ⇒ Xây dựng nội dung hoạt động giáo dục cụ thể ⇒ Phân công lực lượng, tiến độ ⇒ Định hướng kiểm tra, đánh giá, điều chỉnh",
+    "Phân tích, đánh giá tình hình ⇒ Xác định mục tiêu cần đạt ⇒ Xây dựng nội dung hoạt động giáo dục cụ thể ⇒ Xây dựng biện pháp, điều kiện thực hiện ⇒ Phân công lực lượng, tiến độ ⇒ Định hướng kiểm tra, đánh giá, điều chỉnh",
+    "Phân tích, đánh giá tình hình ⇒ Xây dựng biện pháp, điều kiện thực hiện ⇒ Xác định mục tiêu cần đạt ⇒ Xây dựng nội dung hoạt động giáo dục cụ thể ⇒ Phân công lực lượng, tiến độ ⇒ Định hướng kiểm tra, đánh giá, điều chỉnh"
+   ],
+   "dung": 2,
+   "giaiThich": "Đúng 6 bước: phân tích đánh giá; xác định mục tiêu, chỉ tiêu; xây dựng nội dung hoạt động; xây dựng biện pháp, điều kiện; phân công lực lượng, tiến độ; định hướng kiểm tra, đánh giá, điều chỉnh. Các phương án khác đảo thứ tự mục tiêu, nội dung, biện pháp."
+  }
+ ]
+}
