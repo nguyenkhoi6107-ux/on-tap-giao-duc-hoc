@@ -929,15 +929,15 @@
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường tiểu học (2020), khi được cấp có thẩm quyền cử đi học tập, bồi dưỡng, giáo viên được hưởng gì?",
+   "hoi": "Quyền \"được thay đổi hạng chức danh nghề nghiệp\" được nêu trong văn bản nào?",
    "pa": [
-    "Nguyên lương, phụ cấp theo lương và các chế độ chính sách khác",
-    "Lương, phụ cấp ưu đãi và hỗ trợ kinh phí học tập",
-    "Lương, phụ cấp theo lương và các chế độ chính sách khác",
-    "Nguyên lương và hỗ trợ kinh phí học tập, bồi dưỡng"
+    "Luật Giáo dục (2019)",
+    "Điều lệ trường THCS, THPT (2020)",
+    "Bộ luật Lao động",
+    "Điều lệ trường tiểu học (2020)"
    ],
-   "dung": 2,
-   "giaiThich": "Điều lệ trường tiểu học: hưởng lương, phụ cấp theo lương và các chế độ chính sách khác theo quy định. Điều lệ trường THCS, THPT dùng \"hưởng nguyên lương, phụ cấp theo lương\"."
+   "dung": 3,
+   "giaiThich": "Điều lệ trường tiểu học dùng \"thay đổi hạng chức danh nghề nghiệp\"; Điều lệ trường THCS, THPT dùng \"thay đổi chức danh nghề nghiệp\"; Luật Giáo dục (2019) không nêu quyền này."
   },
   {
    "muc": "1.1.3",
@@ -964,19 +964,6 @@
    ],
    "dung": 1,
    "giaiThich": "Điều lệ trường THCS, THPT nêu: được nghỉ hè và các ngày nghỉ khác theo quy định của pháp luật. Việc liệt kê nghỉ Tết âm lịch, nghỉ học kì theo Bộ trưởng là của Luật Giáo dục (2019)."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Quyền \"được thay đổi hạng chức danh nghề nghiệp\" được nêu trong văn bản nào?",
-   "pa": [
-    "Luật Giáo dục (2019)",
-    "Điều lệ trường THCS, THPT (2020)",
-    "Bộ luật Lao động",
-    "Điều lệ trường tiểu học (2020)"
-   ],
-   "dung": 3,
-   "giaiThich": "Điều lệ trường tiểu học dùng \"thay đổi hạng chức danh nghề nghiệp\"; Điều lệ trường THCS, THPT dùng \"thay đổi chức danh nghề nghiệp\"; Luật Giáo dục (2019) không nêu quyền này."
   }
  ]
 }
