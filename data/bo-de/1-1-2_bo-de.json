@@ -18,16 +18,16 @@
   },
   {
    "muc": "1.1.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo tài liệu, vai trò \"truyền đạt và tổ chức\" của giáo viên là gì?",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, để nền văn hoá nhân loại và dân tộc trở thành cơ sở xây dựng nhân cách thế hệ trẻ, thế hệ trẻ phải được rèn luyện theo phương thức nào?",
    "pa": [
-    "Làm mắt xích giữa văn hóa xã hội và việc tái sản xuất văn hóa",
-    "Đặt nền móng và định hướng cho học sinh ở nhà trường",
-    "Hình thành và phát triển toàn diện nhân cách học sinh",
-    "Hướng dẫn thế hệ trẻ lĩnh hội tri thức, kỹ năng, giá trị"
+    "Phương thức giáo dục gia đình thông qua vai trò của cha mẹ",
+    "Phương thức giáo dục nhà trường thông qua vai trò của người giáo viên",
+    "Phương thức giáo dục xã hội thông qua vai trò của cộng đồng",
+    "Phương thức tự giáo dục thông qua các phương tiện công nghệ"
    ],
-   "dung": 3,
-   "giaiThich": "Tài liệu nêu vai trò truyền đạt và tổ chức là giáo viên hướng dẫn thế hệ trẻ lĩnh hội tri thức khoa học, kỹ năng, hệ thống giá trị và tinh hoa văn hóa của dân tộc và nhân loại. Các phương án còn lại là ý có thật nhưng thuộc vai trò khác: \"mắt xích\" là vai trò dấu nối văn hóa; \"đặt nền móng và định hướng\" gắn với giai đoạn nhân cách phát triển mạnh nhất ở nhà trường; \"hình thành và phát triển toàn diện nhân cách\" là chức năng chính của giáo viên."
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu đó là phương thức đặc biệt – phương thức giáo dục nhà trường thông qua vai trò người giáo viên. Gia đình, xã hội tham gia giáo dục nhưng không phải phương thức đặc biệt này."
   },
   {
    "muc": "1.1.2",
@@ -457,19 +457,6 @@
    ],
    "dung": 2,
    "giaiThich": "Giáo viên không chỉ truyền đạt tri thức, kĩ năng, phát triển trí tuệ mà còn giáo dục, bồi dưỡng thế giới quan khoa học, lí tưởng, niềm tin, phẩm chất đạo đức và phát triển năng lực sáng tạo của công dân. Các phương án nhiễu hoặc tuyệt đối hoá (\"duy nhất\") hoặc nêu những ý không được tài liệu dùng để lí giải."
-  },
-  {
-   "muc": "1.1.2",
-   "mucDo": "Thông hiểu",
-   "hoi": "Theo tài liệu, để nền văn hoá nhân loại và dân tộc trở thành cơ sở xây dựng nhân cách thế hệ trẻ, thế hệ trẻ phải được rèn luyện theo phương thức nào?",
-   "pa": [
-    "Phương thức giáo dục gia đình thông qua vai trò của cha mẹ",
-    "Phương thức giáo dục nhà trường thông qua vai trò của người giáo viên",
-    "Phương thức giáo dục xã hội thông qua vai trò của cộng đồng",
-    "Phương thức tự giáo dục thông qua các phương tiện công nghệ"
-   ],
-   "dung": 1,
-   "giaiThich": "Tài liệu nêu đó là phương thức đặc biệt – phương thức giáo dục nhà trường thông qua vai trò người giáo viên. Gia đình, xã hội tham gia giáo dục nhưng không phải phương thức đặc biệt này."
   }
  ]
 }
