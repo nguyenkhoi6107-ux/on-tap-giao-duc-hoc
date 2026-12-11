@@ -678,6 +678,84 @@
    ],
    "dung": 3,
    "giaiThich": "Giáo dục phục vụ mục đích cai trị của chế độ thống trị nên thể hiện tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Giáo dục là một hiện tượng như thế nào?",
+   "pa": [
+    "Tự nhiên",
+    "Xã hội",
+    "Xã hội đặc biệt",
+    "Tự nhiên – xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: giáo dục là một hiện tượng xã hội đặc biệt vì chỉ có trong xã hội loài người giáo dục mới nảy sinh, phát triển và tồn tại vĩnh hằng. Chỉ nói “xã hội” là thiếu ý “đặc biệt”."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Mô tả “Giáo dục tồn tại song hành với sự tồn tại và phát triển của con người” phù hợp với tính chất cơ bản nào của giáo dục?",
+   "pa": [
+    "Văn hóa – xã hội",
+    "Giai cấp",
+    "Xã hội – lịch sử",
+    "Phổ biến và vĩnh hằng"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: giáo dục tồn tại và phát triển cùng với sự tồn tại và phát triển của xã hội loài người, đó là tính phổ biến và vĩnh hằng. “Văn hóa – xã hội” là một chức năng của giáo dục, không phải tính chất; xã hội – lịch sử nói về sự khác nhau giữa các thời kì."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Mục tiêu, nội dung giáo dục thời phong kiến (đào tạo người trung thành với vua, thuộc Tứ thư Ngũ kinh) khác hẳn ngày nay (đào tạo công dân toàn cầu). Đây là minh chứng cho tính chất nào?",
+   "pa": [
+    "Tính xã hội và lịch sử",
+    "Tính nhân văn",
+    "Tính phổ biến và vĩnh hằng",
+    "Tính giai cấp"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu: tính chất, mục đích, nhiệm vụ, nội dung của một nền giáo dục chịu sự quy định của xã hội ở giai đoạn ấy; thời kì lịch sử khác nhau thì nền giáo dục khác nhau, đó là tính xã hội – lịch sử. Phổ biến và vĩnh hằng nói về điểm chung không đổi qua các thời kì."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Dù ở chế độ phong kiến hay hiện đại, giáo dục đều phải truyền thụ kinh nghiệm xã hội và đào tạo thế hệ trẻ. Điều này thể hiện tính chất nào?",
+   "pa": [
+    "Tính nhân văn",
+    "Tính xã hội và lịch sử",
+    "Tính phổ biến và vĩnh hằng",
+    "Tính giai cấp"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu: trong bất kì chế độ xã hội hay giai đoạn lịch sử nào, mục đích của giáo dục vẫn là chăm sóc, dạy dỗ, đào tạo con người, truyền thụ kinh nghiệm xã hội cho thế hệ trẻ, đó là tính phổ biến và vĩnh hằng. Câu này nhấn vào điểm chung giữa các thời kì, khác với câu hỏi về sự khác biệt (tính xã hội – lịch sử)."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Thực dân Pháp thi hành chính sách “ngu dân”, hạn chế mở trường để giữ dân trí thấp, củng cố chế độ thuộc địa. Điều này thể hiện rõ nhất tính chất nào của giáo dục?",
+   "pa": [
+    "Tính phổ biến và vĩnh hằng",
+    "Tính xã hội và lịch sử",
+    "Tính nhân văn",
+    "Tính giai cấp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu: trong xã hội có giai cấp, giáo dục bao giờ cũng mang tính giai cấp, phản ánh lợi ích của giai cấp đó trong hoạt động giáo dục. Chính sách ngu dân nhằm bảo vệ lợi ích của chính quyền thực dân, nên thể hiện tính giai cấp."
+  },
+  {
+   "muc": "2.1.1",
+   "mucDo": "Tình huống",
+   "hoi": "Giáo dục và nhà trường trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là công cụ chuyên chính của giai cấp công nhân. Điều này thể hiện tính chất gì của giáo dục?",
+   "pa": [
+    "Tính nhân văn",
+    "Tính giai cấp",
+    "Tính xã hội – lịch sử",
+    "Tính phổ biến và vĩnh hằng"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 1, câu 16. Giáo dục là công cụ của một giai cấp, phản ánh lợi ích của giai cấp đó, nên đây là tính giai cấp. Tài liệu nêu tính giai cấp là quy luật quan trọng, thể hiện trong mục đích, nội dung, phương pháp và hình thức tổ chức giáo dục."
   }
  ]
 }

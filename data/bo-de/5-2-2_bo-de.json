@@ -236,6 +236,45 @@
    ],
    "dung": 0,
    "giaiThich": "Nội dung giáo dục địa phương là những vấn đề về kinh tế, xã hội hoặc thời sự về văn hoá, lịch sử, địa lí, môi trường, hướng nghiệp... của địa phương."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Phủ định",
+   "hoi": "Yêu cầu cần đạt nào KHÔNG THUỘC mạch nội dung “Hoạt động hướng đến bản thân” (CT HĐTN, HN 2018)?",
+   "pa": [
+    "Nhận diện được sự chủ động của bản thân trong môi trường học tập, giao tiếp khác nhau",
+    "Thể hiện sự chăm sóc đến các thành viên trong gia đình",
+    "Nhận diện được sự trưởng thành của bản thân",
+    "Tuân thủ kỷ luật, quy định của nhóm, tập thể trường, lớp, cộng đồng"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 1, câu 6. Theo lời giải trong tài liệu, ba yêu cầu còn lại là YCCĐ thuộc mạch hướng đến bản thân của lớp 10, 12 và 11. Chăm sóc thành viên gia đình thuộc “Hoạt động chăm sóc gia đình”, một hoạt động của mạch hướng đến xã hội."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tỷ trọng mạch nội dung “Hoạt động hướng đến tự nhiên” trong chương trình HĐTN, HN ở cấp THCS là bao nhiêu?",
+   "pa": [
+    "20%",
+    "15%",
+    "25%",
+    "30%"
+   ],
+   "dung": 1,
+   "giaiThich": "Đề 1, câu 37. Bảng phân bổ: ở THCS, hướng vào bản thân 40%, hướng đến xã hội 25%, hướng đến tự nhiên 15%, hướng nghiệp 20%. 20% là hướng nghiệp, 25% là xã hội ở THCS."
+  },
+  {
+   "muc": "5.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Tỷ trọng mạch nội dung “Hoạt động hướng vào bản thân” trong chương trình HĐTN, HN ở cấp THPT là bao nhiêu?",
+   "pa": [
+    "30%",
+    "20%",
+    "10%",
+    "40%"
+   ],
+   "dung": 0,
+   "giaiThich": "Đề 2, câu 10. Bảng phân bổ: ở THPT, hướng vào bản thân 30%, xã hội 25%, tự nhiên 15%, hướng nghiệp 30%. 40% là hướng vào bản thân ở THCS; 60% là ở tiểu học."
   }
  ]
 }

@@ -288,6 +288,19 @@
    ],
    "dung": 1,
    "giaiThich": "Nhà trường, tổ chuyên môn và giáo viên chủ động phát triển mạch nội dung, bài học, chủ đề giáo dục, sử dụng sách giáo khoa, học liệu phù hợp với đối tượng học sinh, đặc điểm nhà trường, địa phương."
+  },
+  {
+   "muc": "3.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Hoạt động trải nghiệm, hướng nghiệp được tổ chức bao nhiêu tiết trong một năm học?",
+   "pa": [
+    "35 tiết",
+    "140 tiết",
+    "105 tiết",
+    "70 tiết"
+   ],
+   "dung": 2,
+   "giaiThich": "Đề 3, câu 44. Tài liệu: hoạt động trải nghiệm (tiểu học) và hoạt động trải nghiệm, hướng nghiệp (THCS, THPT) là 105 tiết, tức 3 tiết/tuần trong 35 tuần thực học. 35 tiết là nội dung giáo dục địa phương."
   }
  ]
 }

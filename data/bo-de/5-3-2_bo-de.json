@@ -288,6 +288,19 @@
    ],
    "dung": 2,
    "giaiThich": "Các câu lạc bộ theo sở thích, năng khiếu như: tin học, robot, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, văn học dân gian, các loại hình nghệ thuật, ngoại ngữ..."
+  },
+  {
+   "muc": "5.3.2",
+   "mucDo": "Phủ định",
+   "hoi": "Đâu KHÔNG THUỘC loại hình tổ chức hoạt động trải nghiệm bắt buộc?",
+   "pa": [
+    "Hoạt động câu lạc bộ",
+    "Hoạt động giáo dục theo chủ đề",
+    "Sinh hoạt lớp",
+    "Sinh hoạt dưới cờ"
+   ],
+   "dung": 0,
+   "giaiThich": "Đề 1, câu 47. Tài liệu: có bốn loại hình là sinh hoạt dưới cờ, sinh hoạt lớp, hoạt động giáo dục theo chủ đề và hoạt động câu lạc bộ; trong đó hoạt động câu lạc bộ là loại hình tự chọn, không bắt buộc."
   }
  ]
 }
