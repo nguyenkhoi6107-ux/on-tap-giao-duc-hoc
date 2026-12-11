@@ -5,6 +5,10 @@ const app = document.getElementById("app");
 const S = { deCuong: [], bo: {}, thuTu: [], quiz: null, sc: null, obs: [], dongHo: 0 };
 const KEY = id => "otgdh.lichsu." + id;
 const KEY_DO = "otgdh.danglam";
+const DE = "__de__";          /* id của đề kiểm tra tổng hợp (câu lấy từ nhiều bộ) */
+const SO_CAU_DE = 40;
+const hashCua = id => id === DE ? "#de" : "#bo=" + encodeURIComponent(id);
+const tenCua = id => id === DE ? "Đề kiểm tra tổng hợp" : S.bo[id].ten;
 const CHU = ["A", "B", "C", "D", "E", "F"];
 const giam = matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -81,6 +85,8 @@ async function taiDuLieu() {
   const ds = await Promise.all(ids.map(id => j("data/bo-de/" + id + ".json")));
   ds.forEach(b => { S.bo[b.id] = b; });
   S.thuTu = ds.map(b => b.id);
+  S.phanCua = {}; let p = null;
+  for (const m of S.deCuong) { if (m.cap === 0) p = m.ma; S.phanCua[m.ma] = p; }
   const soCau = ds.reduce((s, b) => s + b.cau.length, 0);
   S.tongCau = soCau;
   document.getElementById("tong").textContent = ds.length + " bộ đề · " + soCau + " câu";
@@ -103,19 +109,68 @@ function trangThaiCau(id) {
 function luuDangDo() {
   const Z = S.quiz; if (!Z) return;
   ghi(KEY_DO, { id: Z.id, cheDo: Z.cheDo, k: Z.k, ms: thoiGian(Z), t: Date.now(),
-    ds: Z.ds.map(x => ({ i: x.q.i, o: x.pa.map(p => p.j), c: x.chon })) });
+    ds: Z.ds.map(x => ({ i: x.q.i, b: x.q.bo, o: x.pa.map(p => p.j), c: x.chon })) });
 }
 function docDangDo() {
   const d = doc(KEY_DO, null);
-  if (!d || !S.bo[d.id] || !Array.isArray(d.ds) || !d.ds.length) return null;
-  const bo = S.bo[d.id];
+  if (!d || (d.id !== DE && !S.bo[d.id]) || !Array.isArray(d.ds) || !d.ds.length) return null;
   for (const x of d.ds) {
-    const q = bo.cau[x.i];
+    const bo = S.bo[x.b || d.id], q = bo && bo.cau[x.i];
     if (!q || !Array.isArray(x.o) || x.o.length !== q.pa.length || x.o.some(j => q.pa[j] == null)) return null;
   }
   return d;
 }
 const boDangDo = () => { try { localStorage.removeItem(KEY_DO); } catch {} };
+
+/* Bốc đề tổng hợp: gom mọi câu theo phần, trộn từng phần, rồi lần lượt rút mỗi phần một câu
+   (thứ tự phần cũng trộn mỗi vòng) cho tới khi đủ số câu. Phần nào hết câu thì các phần còn lại bù.
+   Nhờ vậy đề trải đều 5 phần (40 câu ≈ 8 câu/phần) mà câu cụ thể vẫn ngẫu nhiên hoàn toàn. */
+function nganCauTheoPhan() {
+  const nhom = new Map();
+  for (const id of S.thuTu) S.bo[id].cau.forEach((q, i) => {
+    const p = S.phanCua[q.muc] || "?";
+    if (!nhom.has(p)) nhom.set(p, []);
+    nhom.get(p).push({ ...q, i, bo: id });
+  });
+  return nhom;
+}
+function bocDe(n = SO_CAU_DE) {
+  const ngan = [...nganCauTheoPhan().values()].map(tron), de = [];
+  while (de.length < n && ngan.some(a => a.length))
+    for (const a of tron(ngan)) { if (de.length >= n) break; if (a.length) de.push(a.pop()); }
+  return de;
+}
+function taoDe() {
+  const de = bocDe();
+  if (!de.length) return;
+  if (location.hash !== "#de") history.pushState(null, "", "#de");
+  batDau(DE, de, "kiemtra");
+}
+/* Câu sai của một lần làm, đọc lại theo dữ liệu hiện có. */
+function cauSai(id, r) {
+  if (id === DE) return (r.sai || []).filter(x => x && S.bo[x.b] && S.bo[x.b].cau[x.i]).map(x => ({ ...S.bo[x.b].cau[x.i], i: x.i, bo: x.b }));
+  const b = S.bo[id]; return (r.sai || []).filter(i => b.cau[i]).map(i => ({ ...b.cau[i], i }));
+}
+
+/* Thanh số câu đã làm: xanh = đúng, đỏ = sai, phần còn lại = chưa làm.
+   lon = true: bản lớn có số liệu; false: bản mảnh trong tiêu đề phần. */
+function thanhDaLam(dung, sai, tong, lon) {
+  const lam = dung + sai, pt = n => tong ? (n / tong * 100).toFixed(2) + "%" : "0%";
+  const nhan = "Đã làm " + lam + "/" + tong + " câu: " + dung + " đúng, " + sai + " sai";
+  const thanh = el("div", { class: "dl__thanh", role: "img", "aria-label": nhan },
+    el("i", { class: "dl__dung", style: { "--w": pt(dung) } }),
+    el("i", { class: "dl__sai", style: { "--w": pt(sai) } }));
+  if (!lon) return el("div", { class: "dl dl--manh", title: nhan }, thanh);
+  return el("div", { class: "dl dl--lon" },
+    el("div", { class: "dl__dau" },
+      el("span", { class: "dl__so" }, el("b", {}, String(lam)), "/" + tong, el("small", {}, " câu đã làm")),
+      el("span", { class: "dl__pt" }, tong ? Math.round(lam / tong * 100) + "%" : "")),
+    thanh,
+    el("div", { class: "dl__chu", "aria-hidden": "true" },
+      el("span", {}, el("i", { class: "cham dung" }), el("b", {}, String(dung)), " đúng"),
+      el("span", {}, el("i", { class: "cham sai" }), el("b", {}, String(sai)), " sai"),
+      el("span", {}, el("i", { class: "cham chua" }), el("b", {}, String(Math.max(0, tong - lam))), " chưa làm")));
+}
 
 /* ========================================================== TRANG CHỦ == */
 function trangChu() {
@@ -161,32 +216,49 @@ function trangChu() {
   /* --- ôn tiếp --- */
   const dd = docDangDo();
   let ganNhat = null;
-  for (const id of S.thuTu) { const ls = lichSu(id); const r = ls[ls.length - 1]; if (r && (!ganNhat || r.t > ganNhat.r.t)) ganNhat = { id, r }; }
+  for (const id of [...S.thuTu, DE]) for (const r of lichSu(id)) if (!r.de && (!ganNhat || r.t > ganNhat.r.t)) ganNhat = { id, r };
   const otNoi = [];
   if (dd) {
-    const b = S.bo[dd.id], daLam = dd.ds.filter(x => x.c !== null).length;
-    otNoi.push(el("p", { class: "on-tiep__dong" }, "Bạn đang làm dở ", el("b", {}, b.ten), ": ",
+    const daLam = dd.ds.filter(x => x.c !== null).length;
+    otNoi.push(el("p", { class: "on-tiep__dong" }, "Bạn đang làm dở ", el("b", {}, tenCua(dd.id)), ": ",
       dd.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập", ", đã chọn " + daLam + "/" + dd.ds.length + " câu."),
       el("p", { class: "on-tiep__phu" }, "Lưu lúc " + ngayGio(dd.t) + (dd.cheDo === "kiemtra" ? " · đã làm " + mmss(dd.ms) : "")),
       el("div", { class: "btns" },
         el("button", { class: "btn pri", type: "button", on: { click: () => tiepTuc(dd) } }, "Làm tiếp bài đang dở"),
-        el("a", { class: "btn ghost", href: "#bo=" + encodeURIComponent(dd.id) }, "Mở bộ đề")));
+        el("a", { class: "btn ghost", href: hashCua(dd.id) }, dd.id === DE ? "Mở trang đề" : "Mở bộ đề")));
   } else if (ganNhat) {
-    const b = S.bo[ganNhat.id], r = ganNhat.r, sai = (r.sai || []).filter(i => b.cau[i]);
-    otNoi.push(el("p", { class: "on-tiep__dong" }, "Lần gần nhất bạn làm ", el("b", {}, b.ten), " và được ",
+    const r = ganNhat.r, sai = cauSai(ganNhat.id, r);
+    otNoi.push(el("p", { class: "on-tiep__dong" }, "Lần gần nhất bạn làm ", el("b", {}, tenCua(ganNhat.id)), " và được ",
       el("b", {}, diem10(r.dung, r.tong) + " điểm"), " (đúng " + r.dung + "/" + r.tong + " câu)."),
       el("p", { class: "on-tiep__phu" }, (r.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập") + " · " + ngayGio(r.t)),
       el("div", { class: "btns" },
-        sai.length ? el("button", { class: "btn warn", type: "button", on: { click: () =>
-          batDau(ganNhat.id, sai.map(i => ({ ...b.cau[i], i })), "luyen") } }, "Làm lại " + sai.length + " câu sai") : null,
-        el("a", { class: sai.length ? "btn" : "btn pri", href: "#bo=" + encodeURIComponent(ganNhat.id) }, "Mở bộ đề")));
+        sai.length ? el("button", { class: "btn warn", type: "button", on: { click: () => {
+          if (location.hash !== hashCua(ganNhat.id)) history.pushState(null, "", hashCua(ganNhat.id));
+          batDau(ganNhat.id, sai, "luyen"); } } }, "Làm lại " + sai.length + " câu sai") : null,
+        el("a", { class: sai.length ? "btn" : "btn pri", href: hashCua(ganNhat.id) }, ganNhat.id === DE ? "Mở trang đề" : "Mở bộ đề")));
   } else {
     const id = S.thuTu[S.thuTu.length - 1], b = id && S.bo[id];
     otNoi.push(el("p", { class: "on-tiep__dong" }, "Máy này chưa có lần làm nào. Bắt đầu với bộ đề mới nhất, hoặc chọn theo mục lục bên dưới."),
       b ? el("div", { class: "btns" }, el("a", { class: "btn pri", href: "#bo=" + encodeURIComponent(id) }, b.ten + " · " + b.cau.length + " câu")) : null);
   }
+  let khoDung = 0, khoSai = 0;
+  for (const id of S.thuTu) for (const v of Object.values(tt[id])) v ? khoDung++ : khoSai++;
   const onTiep = el("section", { class: "on-tiep", id: "on-tiep", "aria-labelledby": "ot-h" },
-    el("div", { class: "on-tiep__inner" }, el("h2", { id: "ot-h" }, "Ôn tiếp"), otNoi));
+    el("div", { class: "on-tiep__inner" }, el("h2", { id: "ot-h" }, "Ôn tiếp"),
+      thanhDaLam(khoDung, khoSai, S.tongCau, true), otNoi));
+
+  /* --- tạo đề kiểm tra --- */
+  const soDe = Math.min(SO_CAU_DE, S.tongCau);
+  const deKT = el("section", { class: "tao-de", id: "tao-de", "aria-labelledby": "td-h" },
+    el("div", { class: "tao-de__inner" },
+      el("div", { class: "tao-de__chu" },
+        el("div", { class: "page__ke" }, "Thi thử"),
+        el("h2", { id: "td-h" }, "Đề kiểm tra tổng hợp"),
+        el("p", {}, soDe + " câu bốc ngẫu nhiên trải đều cả 5 phần, làm như đề chính thức: có đồng hồ, làm hết rồi nộp mới chấm. Mỗi lần bấm là một đề mới."),
+        S.tongCau < SO_CAU_DE ? el("p", { class: "tao-de__luu" }, "Kho hiện mới có " + S.tongCau + " câu nên đề tạm gồm " + S.tongCau + " câu; khi thêm bộ đề, đề sẽ tự lên đủ " + SO_CAU_DE + " câu.") : null),
+      el("div", { class: "btns" },
+        el("button", { class: "btn pri", type: "button", on: { click: taoDe } }, "Tạo đề " + soDe + " câu"),
+        el("a", { class: "btn ghost", href: "#de" }, "Lịch sử đề"))));
 
   /* --- mục lục --- */
   const mucLucDau = el("div", { class: "muc-luc__dau" },
@@ -204,12 +276,13 @@ function trangChu() {
     const soPhan = (m.ten.match(/^Phần\s+(\d+)/) || [])[1] || String(idx + 1);
     const tenPhan = m.ten.replace(/^Phần\s+\d+\.\s*/, "");
     let lamPhan = 0; con.forEach(c => { lamPhan += thongKe(c.ma).lam; });
-    const tom = boIds.size + " bộ đề" + (tong ? (lamPhan ? " · đã đúng " + dung + "/" + tong + " câu" : " · " + tong + " câu, chưa làm") : "");
-    const det = el("details", { class: "phan", open: boIds.size > 0 },
+    const tom = boIds.size + " bộ đề" + (tong ? (lamPhan ? " · đã làm " + lamPhan + "/" + tong + " câu: " + dung + " đúng, " + (lamPhan - dung) + " sai" : " · " + tong + " câu, chưa làm") : "");
+    const det = el("details", { class: "phan" },
       el("summary", {},
         el("h3", {}, tenPhan, m.trongTam ? [" ", el("span", { class: "tag tt" }, "Trọng tâm")] : null),
         el("span", { class: "phan__mo", "aria-hidden": "true" }, svg("M6 9l6 6 6-6")),
-        el("span", { class: "phan__tom" }, tom)),
+        el("span", { class: "phan__tom" }, tom),
+        tong ? thanhDaLam(dung, lamPhan - dung, tong, false) : null),
       con.map((c, ci) => {
         const bos = boTheoMuc[c.ma] || [], s = thongKe(c.ma);
         const coCon = con[ci + 1] && con[ci + 1].cap > c.cap;
@@ -238,7 +311,8 @@ function trangChu() {
 
   /* --- lời cuối sách --- */
   let tongDung = 0, soLan = 0;
-  for (const id of S.thuTu) { soLan += lichSu(id).length; tongDung += Object.values(tt[id]).filter(Boolean).length; }
+  for (const id of S.thuTu) { soLan += lichSu(id).filter(r => !r.de).length; tongDung += Object.values(tt[id]).filter(Boolean).length; }
+  soLan += lichSu(DE).length;
   const so = (n, nhan) => el("div", {}, el("b", n > 0 ? { "data-sc-count": "0 " + n } : {}, String(n)), el("span", {}, nhan));
   const colophon = el("footer", { class: "colophon", "aria-label": "Lời cuối" },
     el("div", { class: "colophon__in" },
@@ -250,7 +324,7 @@ function trangChu() {
       el("p", {}, "Trang tĩnh, ai có link cũng làm được, không cần đăng nhập. Lịch sử điểm, danh sách câu sai và bài đang làm dở chỉ lưu trên trình duyệt của máy này."),
       el("p", {}, "Phím tắt khi làm bài trên máy tính: 1 đến 4 hoặc A đến D để chọn, Enter hoặc mũi tên phải để sang câu, mũi tên trái để quay lại (chế độ Kiểm tra).")));
 
-  show([hero, onTiep, el("section", { class: "muc-luc", "aria-labelledby": "ml-h" }, mucLucDau, chuongs), colophon]);
+  show([hero, onTiep, deKT, el("section", { class: "muc-luc", "aria-labelledby": "ml-h" }, mucLucDau, chuongs), colophon]);
   document.body.classList.add("trang-chu");
   ganHieuUng();
 }
@@ -315,7 +389,7 @@ function trangBo(id, muc) {
         el("th", { scope: "col", class: "so" }, "Đúng"), el("th", { scope: "col", class: "so" }, "Điểm"), coGio ? el("th", { scope: "col", class: "so" }, "Thời gian") : null)),
       el("tbody", {}, ls.slice(-8).reverse().map(r => el("tr", {},
         el("td", {}, ngayGio(r.t)),
-        el("td", {}, r.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập"),
+        el("td", {}, r.de ? "Trong đề tổng hợp" : r.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập"),
         el("td", { class: "so" }, r.dung + "/" + r.tong),
         el("td", { class: "so" }, diem10(r.dung, r.tong)),
         coGio ? el("td", { class: "so" }, r.ms ? mmss(r.ms) : "") : null))))
@@ -329,6 +403,44 @@ function trangBo(id, muc) {
       el("p", { class: "huong-dan" }, "Luyện tập: chọn xong là thấy đáp án và giải thích ngay. Kiểm tra: làm hết rồi nộp mới chấm điểm, có đồng hồ tính giờ. Thứ tự câu và phương án được trộn mỗi lần làm."),
       dangDo, scope, btns),
     lsCard));
+}
+
+/* ====================================================== TRANG ĐỀ TỔNG HỢP == */
+function trangDe() {
+  const ls = lichSu(DE), dd = docDangDo(), soDe = Math.min(SO_CAU_DE, S.tongCau);
+  const nhom = nganCauTheoPhan();
+  const phanDs = S.deCuong.filter(m => m.cap === 0);
+  const bang = el("ul", { class: "de-phan" }, phanDs.map(m => {
+    const k = (nhom.get(m.ma) || []).length;
+    return el("li", { class: k ? "" : "trong" }, el("span", {}, m.ten), el("span", {}, k ? k + " câu trong kho" : "chưa có câu"));
+  }));
+  const dangDo = dd && dd.id === DE ? el("div", { class: "dang-do" },
+    el("p", {}, "Đề đang làm dở: đã chọn " + dd.ds.filter(x => x.c !== null).length + "/" + dd.ds.length + " câu · đã làm " + mmss(dd.ms) + "."),
+    el("div", { class: "btns" },
+      el("button", { class: "btn pri", type: "button", on: { click: () => tiepTuc(dd) } }, "Làm tiếp"),
+      el("button", { class: "btn ghost", type: "button", on: { click: () => { boDangDo(); trangDe(); } } }, "Bỏ đề này"))) : null;
+  const cuoi = ls[ls.length - 1], saiCuoi = cuoi ? cauSai(DE, cuoi) : [];
+  show(el("div", { class: "khung" },
+    el("a", { class: "back", href: "#" }, "← Trang chủ"),
+    el("div", { class: "to-giay" }, el("h1", { class: "bo__ten" }, "Đề kiểm tra tổng hợp"),
+      el("p", { class: "sub" }, soDe + " câu · bốc ngẫu nhiên từ toàn bộ kho, trải đều các phần"),
+      el("p", { class: "huong-dan" }, "Mỗi lần bấm Tạo đề là một đề mới: câu được rút xen kẽ từng phần nên phần nào cũng có mặt, còn câu cụ thể, thứ tự câu và thứ tự phương án đều trộn ngẫu nhiên. Làm như Kiểm tra: có đồng hồ, làm hết rồi nộp mới chấm điểm."),
+      S.tongCau < SO_CAU_DE ? el("p", { class: "tao-de__luu" }, "Kho hiện mới có " + S.tongCau + " câu nên đề tạm gồm " + S.tongCau + " câu.") : null,
+      bang, dangDo,
+      el("div", { class: "btns" },
+        el("button", { class: "btn pri", type: "button", on: { click: taoDe } }, "Tạo đề " + soDe + " câu"),
+        saiCuoi.length ? el("button", { class: "btn warn", type: "button", on: { click: () => batDau(DE, saiCuoi, "luyen") } }, "Luyện " + saiCuoi.length + " câu sai của đề gần nhất") : null)),
+    el("div", { class: "to-giay" }, el("h2", { style: { "font-size": "var(--sc-t-lg)" } }, "Các đề đã làm trên máy này"),
+      ls.length ? el("table", { class: "ls" },
+        el("thead", {}, el("tr", {}, el("th", { scope: "col" }, "Lúc"), el("th", { scope: "col" }, "Chế độ"),
+          el("th", { scope: "col", class: "so" }, "Đúng"), el("th", { scope: "col", class: "so" }, "Điểm"), el("th", { scope: "col", class: "so" }, "Thời gian"))),
+        el("tbody", {}, ls.slice(-10).reverse().map(r => el("tr", {},
+          el("td", {}, ngayGio(r.t)),
+          el("td", {}, r.cheDo === "kiemtra" ? "Cả đề" : "Luyện câu sai"),
+          el("td", { class: "so" }, r.dung + "/" + r.tong),
+          el("td", { class: "so" }, diem10(r.dung, r.tong)),
+          el("td", { class: "so" }, r.ms ? mmss(r.ms) : "")))))
+        : el("p", { class: "empty" }, "Chưa làm đề nào."))));
 }
 
 /* =========================================================== LÀM BÀI == */
@@ -354,11 +466,10 @@ function batDau(id, ds, cheDo) {
   luuDangDo(); chayDongHo(); veCau(true);
 }
 function tiepTuc(d) {
-  const bo = S.bo[d.id];
   S.quiz = { id: d.id, cheDo: d.cheDo, k: Math.min(Math.max(0, d.k | 0), d.ds.length - 1), ms: d.ms || 0, t0: 0, xacNhan: false,
-    ds: d.ds.map(x => { const q = { ...bo.cau[x.i], i: x.i };
+    ds: d.ds.map(x => { const q = { ...S.bo[x.b || d.id].cau[x.i], i: x.i, bo: x.b };
       return { q, pa: x.o.map(j => ({ t: q.pa[j], j, dung: j === q.dung })), chon: x.c == null ? null : x.c }; }) };
-  if (location.hash !== "#bo=" + encodeURIComponent(d.id)) history.replaceState(null, "", "#bo=" + encodeURIComponent(d.id));
+  if (location.hash !== hashCua(d.id)) history.replaceState(null, "", hashCua(d.id));
   chayDongHo(); veCau(true);
 }
 
@@ -416,9 +527,12 @@ function veCau(moi) {
     el("a", { class: "back", href: "#", on: { click: e => { e.preventDefault(); thoat(); } } }, "← Thoát bài"),
     el("div", { class: "to-giay" },
       el("div", { class: "qhead" },
-        el("span", {}, (luyen ? "Luyện tập" : "Kiểm tra") + " · Câu " + (Z.k + 1) + "/" + n),
+        el("span", {}, (Z.id === DE && !luyen ? "Đề tổng hợp" : luyen ? "Luyện tập" : "Kiểm tra") + " · Câu " + (Z.k + 1) + "/" + n),
         el("span", {}, Z.cheDo === "kiemtra" ? [el("span", { class: "dongho", id: "dongho", "aria-label": "Thời gian đã làm" }, mmss(thoiGian(Z))), " · "] : null, "Mục " + it.q.muc)),
-      el("div", { class: "bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(n), "aria-valuenow": String(luyen ? Z.k + (daChon ? 1 : 0) : soLam) },
+      luyen ? (() => {
+        const xong = Z.ds.filter(x => x.chon !== null), d = xong.filter(x => x.pa[x.chon].dung).length;
+        return thanhDaLam(d, xong.length - d, n, true);
+      })() : el("div", { class: "bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(n), "aria-valuenow": String(soLam) },
         el("i", { style: { transform: "scaleX(" + tienDo.toFixed(4) + ")" } })),
       el("h1", { class: "qtext", id: "cau-hoi" }, it.q.hoi),
       el("div", { role: "group", "aria-labelledby": "cau-hoi" }, opts), gt, luoi,
@@ -427,16 +541,32 @@ function veCau(moi) {
       el("div", { class: "thanh" }, nhac, thanh))), moi);
 }
 
-function thoat() { const id = S.quiz.id; luuDangDo(); dungDongHo(); S.quiz = null; location.hash = "#bo=" + encodeURIComponent(id); trangBo(id); }
+function thoat() { const id = S.quiz.id; luuDangDo(); dungDongHo(); S.quiz = null; location.hash = hashCua(id); id === DE ? trangDe() : trangBo(id); }
 
 function ketThuc() {
   const Z = S.quiz, n = Z.ds.length;
   const ms = thoiGian(Z); dungDongHo();
   const sai = Z.ds.filter(x => x.chon === null || !x.pa[x.chon].dung);
   const dung = n - sai.length;
-  const ban = { t: Date.now(), cheDo: Z.cheDo, dung, tong: n, sai: sai.map(x => x.q.i), cau: Z.ds.map(x => x.q.i) };
-  if (Z.cheDo === "kiemtra") ban.ms = ms;
-  luuLichSu(Z.id, ban);
+  const t = Date.now();
+  if (Z.id === DE) {
+    /* Đề tổng hợp: một bản ghi tóm tắt cho trang đề, và mỗi bộ nguồn một bản ghi (de: true)
+       để thanh tiến độ và đường chấm mục lục cập nhật theo các câu vừa làm. */
+    const ref = x => ({ b: x.q.bo, i: x.q.i });
+    const ban = { t, cheDo: Z.cheDo, dung, tong: n, sai: sai.map(ref) };
+    if (Z.cheDo === "kiemtra") ban.ms = ms;
+    luuLichSu(DE, ban);
+    const theoBo = {};
+    for (const x of Z.ds) (theoBo[x.q.bo] = theoBo[x.q.bo] || []).push(x);
+    for (const [b, xs] of Object.entries(theoBo)) {
+      const s = xs.filter(x => sai.includes(x));
+      luuLichSu(b, { t, cheDo: Z.cheDo, de: true, dung: xs.length - s.length, tong: xs.length, sai: s.map(x => x.q.i), cau: xs.map(x => x.q.i) });
+    }
+  } else {
+    const ban = { t, cheDo: Z.cheDo, dung, tong: n, sai: sai.map(x => x.q.i), cau: Z.ds.map(x => x.q.i) };
+    if (Z.cheDo === "kiemtra") ban.ms = ms;
+    luuLichSu(Z.id, ban);
+  }
   boDangDo();
   S.quiz = null;
   let chiSai = false;
@@ -452,13 +582,14 @@ function ketThuc() {
   }));
   veDs();
   show(el("div", { class: "khung" },
-    el("a", { class: "back", href: "#bo=" + encodeURIComponent(Z.id) }, "← Về bộ đề"),
+    el("a", { class: "back", href: hashCua(Z.id) }, Z.id === DE ? "← Về trang đề" : "← Về bộ đề"),
     el("div", { class: "to-giay" },
-      el("p", { class: "sub" }, Z.cheDo === "kiemtra" ? "Kết quả kiểm tra" : "Kết quả luyện tập"),
+      el("p", { class: "sub" }, Z.id === DE && Z.cheDo === "kiemtra" ? "Kết quả đề kiểm tra tổng hợp" : Z.cheDo === "kiemtra" ? "Kết quả kiểm tra" : "Kết quả luyện tập"),
       el("div", { class: "diem" }, diem10(dung, n)),
       el("div", {}, "Đúng " + dung + "/" + n + " câu" + (Z.cheDo === "kiemtra" ? " · thời gian " + mmss(ms) : "")),
       el("div", { class: "btns" },
-        el("button", { class: "btn pri", type: "button", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo) } }, "Làm lại"),
+        Z.id === DE ? el("button", { class: "btn pri", type: "button", on: { click: taoDe } }, "Tạo đề mới") : null,
+        el("button", { class: Z.id === DE ? "btn" : "btn pri", type: "button", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo) } }, Z.id === DE ? "Làm lại đề này" : "Làm lại"),
         sai.length ? el("button", { class: "btn warn", type: "button", on: { click: () => batDau(Z.id, sai.map(x => x.q), "luyen") } }, "Luyện " + sai.length + " câu sai") : null,
         sai.length ? el("button", { class: "btn", type: "button", "aria-pressed": "false", on: { click: e => { chiSai = !chiSai;
           e.currentTarget.textContent = chiSai ? "Xem tất cả câu" : "Chỉ xem câu sai"; e.currentTarget.setAttribute("aria-pressed", String(chiSai)); veDs(); } } }, "Chỉ xem câu sai") : null)),
@@ -484,7 +615,7 @@ function route() {
   const p = new URLSearchParams(location.hash.slice(1));
   if (S.quiz) { luuDangDo(); dungDongHo(); }
   S.quiz = null;
-  if (p.get("bo")) trangBo(p.get("bo"), p.get("muc")); else trangChu();
+  if (p.get("bo")) trangBo(p.get("bo"), p.get("muc")); else if (p.has("de")) trangDe(); else trangChu();
 }
 document.getElementById("home").addEventListener("click", e => { e.preventDefault(); if (location.hash) location.hash = ""; route(); });
 window.addEventListener("hashchange", route);
