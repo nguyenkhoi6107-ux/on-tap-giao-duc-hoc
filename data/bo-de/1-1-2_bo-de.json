@@ -1,7 +1,7 @@
 {
  "id": "1-1-2_bo-de",
  "ten": "Vị trí, vai trò của giáo viên",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "1.1.2",
@@ -483,6 +483,84 @@
    ],
    "dung": 1,
    "giaiThich": "Đề 2, câu 16. Tài liệu: giáo viên không chỉ truyền đạt tri thức khoa học, kĩ năng, kĩ xảo mà còn giáo dục, bồi dưỡng thế giới quan khoa học, lí tưởng, niềm tin đúng đắn, khơi dậy và phát triển phẩm chất đạo đức. “Hướng dẫn các phương pháp học tập” không nằm trong danh sách này."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vị trí như thế nào trong ngành giáo dục?",
+   "pa": [
+    "Lực lượng tiên phong của ngành giáo dục",
+    "Lực lượng chủ đạo của ngành giáo dục",
+    "Lực lượng quyết định của ngành giáo dục",
+    "Lực lượng nòng cốt của ngành giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 3: nhà giáo là lực lượng nòng cốt của ngành giáo dục, có vị thế quan trọng trong xã hội. \"Quyết định\" là chữ dùng cho vai trò đối với chất lượng giáo dục (khoản 2); \"chủ đạo\" là vai trò của Nhà nước (Điều 6)."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vai trò quyết định trong việc gì?",
+   "pa": [
+    "Xây dựng xã hội học tập",
+    "Xây dựng nền văn hóa tiên tiến",
+    "Xây dựng nguồn nhân lực",
+    "Bảo đảm chất lượng giáo dục"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 2 Điều 3: nhà giáo có vai trò quyết định trong việc bảo đảm chất lượng giáo dục; có vai trò quan trọng (không phải quyết định) trong xây dựng nguồn nhân lực, xã hội học tập, xã hội số và nền văn hóa."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Phủ định",
+   "hoi": "Lĩnh vực nào KHÔNG được Luật Nhà giáo 2025 nêu là nơi nhà giáo có vai trò quan trọng?",
+   "pa": [
+    "Xây dựng nền kinh tế tri thức",
+    "Xây dựng xã hội học tập, xã hội số",
+    "Xây dựng nền văn hóa đậm đà bản sắc dân tộc",
+    "Xây dựng nguồn nhân lực"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 2 Điều 3 nêu vai trò quan trọng trong xây dựng nguồn nhân lực, xã hội học tập, xã hội số và nền văn hóa tiên tiến, đậm đà bản sắc dân tộc. \"Nền kinh tế tri thức\" không có trong điều này."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vị thế quan trọng trong xã hội và được đối xử thế nào?",
+   "pa": [
+    "Được tôn trọng, ưu đãi, khen thưởng",
+    "Được tin tưởng, bảo vệ, đãi ngộ",
+    "Được tôn trọng, bảo vệ, tôn vinh",
+    "Được ưu tiên, bảo vệ, tôn vinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 1 Điều 3: nhà giáo có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, ai giữ vai trò chủ đạo trong xây dựng và phát triển đội ngũ nhà giáo?",
+   "pa": [
+    "Bộ Giáo dục và Đào tạo",
+    "Nhà nước",
+    "Toàn xã hội",
+    "Cơ sở giáo dục"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 6: Nhà nước giữ vai trò chủ đạo trong xây dựng và phát triển đội ngũ nhà giáo; bảo đảm số lượng, cơ cấu và chất lượng đội ngũ."
+  },
+  {
+   "muc": "1.1.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, ngày Nhà giáo Việt Nam là ngày nào?",
+   "pa": [
+    "Ngày 20 tháng 11 hằng năm",
+    "Ngày 19 tháng 5 hằng năm",
+    "Ngày 5 tháng 9 hằng năm",
+    "Ngày 15 tháng 10 hằng năm"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều 32 Luật Nhà giáo 2025: ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam."
   }
  ]
 }

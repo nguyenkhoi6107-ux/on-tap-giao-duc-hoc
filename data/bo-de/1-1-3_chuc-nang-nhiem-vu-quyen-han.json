@@ -1,7 +1,7 @@
 {
  "id": "1-1-3_chuc-nang-nhiem-vu-quyen-han",
  "ten": "Chức năng, nhiệm vụ, quyền hạn của giáo viên",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "1.1.3",
@@ -123,158 +123,158 @@
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Nhiệm vụ chung của giáo viên được quy định trong văn bản nào?",
+   "hoi": "Các nghĩa vụ riêng của nhà giáo (ngoài nghĩa vụ viên chức, người lao động) được quy định tại đâu?",
    "pa": [
-    "Điều lệ trường THCS, THPT 2020",
-    "Điều lệ trường tiểu học 2020",
-    "Luật Giáo dục 2019",
-    "Thông tư 20/2018/TT-BGDĐT"
+    "Điều 7 Luật Nhà giáo 2025",
+    "Điều 9 Luật Nhà giáo 2025",
+    "Điều 11 Luật Nhà giáo 2025",
+    "Điều 8 Luật Nhà giáo 2025"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều 9 Luật Nhà giáo 2025 quy định nghĩa vụ của nhà giáo. Điều 8 là quyền của nhà giáo, Điều 11 là những việc không được làm, Điều 7 là hoạt động nghề nghiệp của nhà giáo."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Khoản 2 Điều 9 Luật Nhà giáo 2025 nêu bao nhiêu nghĩa vụ riêng của nhà giáo?",
+   "pa": [
+    "Bảy nghĩa vụ",
+    "Sáu nghĩa vụ",
+    "Bốn nghĩa vụ",
+    "Năm nghĩa vụ"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 2 Điều 9 có sáu điểm a, b, c, d, đ, e: giảng dạy đúng mục tiêu, nguyên lý; giữ gìn phẩm chất, đạo đức; phát huy năng lực người học; tôn trọng, bảo vệ người học; nghiên cứu khoa học; xây dựng môi trường giáo dục."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo giảng dạy, giáo dục đúng những gì?",
+   "pa": [
+    "Mục tiêu, nội dung giáo dục",
+    "Chương trình, kế hoạch giáo dục",
+    "Mục tiêu, nguyên lý giáo dục",
+    "Nguyên lý, phương pháp giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "Nhiệm vụ chung do Luật Giáo dục 2019 quy định. Hai điều lệ năm 2020 quy định nhiệm vụ cụ thể hơn cho từng cấp học; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
+   "giaiThich": "Điểm a khoản 2 Điều 9: giảng dạy, giáo dục đúng mục tiêu, nguyên lý giáo dục. \"Chương trình\" là vế sau (thực hiện đầy đủ và có chất lượng chương trình); \"nội dung\", \"phương pháp\" không có trong điểm này."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, danh sách nhiệm vụ chung của giáo viên gồm bao nhiêu nhiệm vụ?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo phải thực hiện chương trình giáo dục như thế nào?",
    "pa": [
-    "Ba nhiệm vụ",
-    "Năm nhiệm vụ",
-    "Sáu nhiệm vụ",
-    "Bốn nhiệm vụ"
-   ],
-   "dung": 1,
-   "giaiThich": "Luật Giáo dục 2019 liệt kê năm nhiệm vụ, nhiệm vụ thứ năm là \"các nhiệm vụ khác theo quy định của pháp luật\". Con số bốn dễ nhầm với bốn nghĩa vụ cốt lõi trong phần ý chính cần nhớ."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, giáo viên giáo dục, giảng dạy theo những căn cứ nào?",
-   "pa": [
-    "Chương trình, kế hoạch giáo dục",
-    "Mục tiêu, nguyên lí giáo dục",
-    "Mục tiêu, nội dung giáo dục",
-    "Nguyên lí, phương pháp giáo dục"
-   ],
-   "dung": 1,
-   "giaiThich": "Nhiệm vụ thứ nhất: giáo dục, giảng dạy theo mục tiêu, nguyên lí giáo dục. Các phương án còn lại thay một hoặc cả hai từ khóa bằng \"nội dung\", \"phương pháp\", \"chương trình, kế hoạch\"."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, giáo viên phải thực hiện chương trình giáo dục như thế nào?",
-   "pa": [
-    "Sáng tạo và có chất lượng",
-    "Đầy đủ và có chất lượng",
     "Linh hoạt và có hiệu quả",
-    "Đầy đủ và đúng tiến độ"
+    "Đầy đủ và có chất lượng",
+    "Đầy đủ và đúng tiến độ",
+    "Sáng tạo và có chất lượng"
    ],
    "dung": 1,
-   "giaiThich": "Luật ghi: thực hiện đầy đủ và có chất lượng chương trình giáo dục. \"Đúng tiến độ\", \"linh hoạt, có hiệu quả\", \"sáng tạo\" đều là từ khóa bị thay, không có trong nhiệm vụ này."
+   "giaiThich": "Điểm a khoản 2 Điều 9: thực hiện đầy đủ và có chất lượng chương trình giáo dục. Các phương án còn lại thay một vế bằng từ gần nghĩa nhưng không có trong luật."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, giáo viên phải gương mẫu thực hiện những gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo phải mẫu mực, nêu gương ở những phương diện nào?",
    "pa": [
-    "Nghĩa vụ nhà giáo, pháp luật, điều lệ nhà trường",
-    "Nghĩa vụ công dân, pháp luật, điều lệ nhà trường",
-    "Nghĩa vụ công dân, pháp luật, nội quy lớp học",
-    "Nghĩa vụ công dân, pháp luật, chuẩn nghề nghiệp"
+    "Hoạt động chuyên môn và ứng xử với người học",
+    "Hoạt động nghề nghiệp và sinh hoạt tại cộng đồng",
+    "Hoạt động nghề nghiệp và ứng xử trong quan hệ xã hội",
+    "Giảng dạy trên lớp và ứng xử với đồng nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b khoản 2 Điều 9: mẫu mực, nêu gương trong hoạt động nghề nghiệp và ứng xử trong quan hệ xã hội. Các phương án khác thu hẹp hoặc đổi phạm vi (cộng đồng, đồng nghiệp, người học)."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo phải giữ gìn những gì?",
+   "pa": [
+    "Tư tưởng, uy tín, danh dự, nhân phẩm, đạo đức nhà giáo",
+    "Phẩm chất, uy tín, danh dự, nhân phẩm, đạo đức nhà giáo",
+    "Phẩm chất, uy tín, danh dự, phong cách, đạo đức nhà giáo",
+    "Phẩm chất, lối sống, danh dự, nhân phẩm, đạo đức nhà giáo"
    ],
    "dung": 1,
-   "giaiThich": "Nhiệm vụ thứ hai: gương mẫu thực hiện nghĩa vụ công dân, các quy định của pháp luật và điều lệ nhà trường. \"Chuẩn nghề nghiệp\" thuộc Thông tư 20/2018; \"nội quy lớp học\" và \"nghĩa vụ nhà giáo\" là từ khóa bị thay."
+   "giaiThich": "Điểm b khoản 2 Điều 9 liệt kê: phẩm chất, uy tín, danh dự, nhân phẩm, đạo đức nhà giáo. \"Lối sống\", \"phong cách\", \"tư tưởng\" là từ thay thế, không có trong điểm này."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, giáo viên phải giữ gìn những gì của nhà giáo?",
+   "hoi": "Nghĩa vụ nào đối với người học được quy định tại Điều 9 Luật Nhà giáo 2025?",
    "pa": [
-    "Đạo đức, phong cách, danh dự",
-    "Phẩm chất, lối sống, uy tín",
-    "Phẩm chất, uy tín, nhân phẩm",
-    "Phẩm chất, uy tín, danh dự"
+    "Quản lý học sinh trong các hoạt động giáo dục",
+    "Tôn trọng, đối xử công bằng với người học",
+    "Xây dựng quan hệ thân thiện, dân chủ với học sinh",
+    "Tư vấn tâm lý, hướng nghiệp, khởi nghiệp cho học sinh"
    ],
-   "dung": 3,
-   "giaiThich": "Nhiệm vụ thứ ba: giữ gìn phẩm chất, uy tín, danh dự của nhà giáo. \"Đạo đức, phong cách\" là nội dung Tiêu chuẩn 1 của Chuẩn nghề nghiệp; \"nhân phẩm\" thuộc quyền được bảo vệ nhân phẩm, danh dự; \"lối sống\" không có trong nhiệm vụ này."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Thông hiểu",
-   "hoi": "Nhiệm vụ nào đối với người học được quy định trong Luật Giáo dục 2019?",
-   "pa": [
-    "Xây dựng quan hệ thân thiện, dân chủ",
-    "Quản lý học sinh trong hoạt động giáo dục",
-    "Tư vấn và hỗ trợ học sinh",
-    "Tôn trọng nhân cách, đối xử công bằng"
-   ],
-   "dung": 3,
-   "giaiThich": "Luật Giáo dục 2019 yêu cầu tôn trọng nhân cách người học, đối xử công bằng. \"Quản lý học sinh trong hoạt động giáo dục\" thuộc Điều lệ THCS, THPT 2020; \"quan hệ thân thiện, dân chủ\" thuộc Điều lệ tiểu học 2020; \"tư vấn và hỗ trợ học sinh\" thuộc Tiêu chuẩn 2 của Chuẩn nghề nghiệp."
+   "dung": 1,
+   "giaiThich": "Điểm d khoản 2 Điều 9: tôn trọng, đối xử công bằng, bảo vệ quyền, lợi ích của người học. \"Quản lý học sinh\" và \"tư vấn tâm lý, hướng nghiệp, khởi nghiệp\" là nhiệm vụ giáo viên THPT hạng III theo Thông tư 30/2026; \"quan hệ thân thiện, dân chủ\" không thuộc Điều 9."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, giáo viên có nhiệm vụ bảo vệ gì của người học?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có nghĩa vụ bảo vệ gì của người học?",
    "pa": [
-    "Quyền, lợi ích chính đáng",
-    "Quyền, nghĩa vụ học tập",
     "An toàn, sức khỏe",
+    "Quyền, nghĩa vụ học tập",
+    "Quyền, lợi ích hợp pháp, chính đáng",
     "Nhân phẩm, danh dự"
    ],
-   "dung": 0,
-   "giaiThich": "Nhiệm vụ thứ ba có ý bảo vệ quyền, lợi ích chính đáng của người học. \"Nhân phẩm, danh dự\" là thứ nhà giáo được bảo vệ (quyền của giáo viên); hai phương án còn lại không có trong nhiệm vụ này."
+   "dung": 2,
+   "giaiThich": "Điểm d khoản 2 Điều 9: bảo vệ quyền, lợi ích hợp pháp, chính đáng của người học. Các phương án còn lại không phải là nội dung của điểm này."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, giáo viên không ngừng học tập, rèn luyện để nâng cao những gì?",
+   "hoi": "Cùng với giữ gìn phẩm chất, uy tín, Luật Nhà giáo 2025 yêu cầu nhà giáo bảo đảm điều gì?",
    "pa": [
-    "Phẩm chất đạo đức, trình độ chuyên môn, nghiệp vụ",
-    "Năng lực thích ứng, trình độ chuyên môn, nghiệp vụ",
-    "Phẩm chất chính trị, trình độ chuyên môn, lý luận",
-    "Phẩm chất đạo đức, trình độ ngoại ngữ, tin học"
-   ],
-   "dung": 0,
-   "giaiThich": "Nhiệm vụ thứ tư: nâng cao phẩm chất đạo đức, trình độ chuyên môn, nghiệp vụ. \"Ngoại ngữ, tin học\" gần với Tiêu chuẩn 5 của Chuẩn nghề nghiệp; \"năng lực thích ứng\" thuộc nhóm năng lực tự học, tự bồi dưỡng; \"phẩm chất chính trị, lý luận\" không có trong nhiệm vụ này."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Thông hiểu",
-   "hoi": "Bên cạnh nâng cao phẩm chất và trình độ, nhiệm vụ học tập, rèn luyện còn hướng tới điều gì?",
-   "pa": [
-    "Đổi mới mục tiêu giáo dục",
-    "Đổi mới hình thức kiểm tra",
-    "Đổi mới phương pháp giảng dạy",
-    "Đổi mới chương trình giáo dục"
+    "Quyền tự chủ chuyên môn",
+    "Trách nhiệm giải trình",
+    "Liêm chính học thuật",
+    "Bình đẳng giới"
    ],
    "dung": 2,
-   "giaiThich": "Nhiệm vụ thứ tư kết thúc bằng ý đổi mới phương pháp giảng dạy. Chương trình, hình thức kiểm tra, mục tiêu giáo dục là từ khóa bị thay, không có trong nhiệm vụ này."
+   "giaiThich": "Điểm b khoản 2 Điều 9 kết thúc bằng \"bảo đảm liêm chính học thuật\". Bình đẳng giới, tự chủ chuyên môn, trách nhiệm giải trình là các nguyên tắc quản lý và phát triển nhà giáo ở Điều 5."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Nhiệm vụ cuối cùng trong danh sách nhiệm vụ chung theo Luật Giáo dục 2019 là gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, ngoài phát huy phẩm chất, năng lực người học, nhà giáo còn có nghĩa vụ gì?",
    "pa": [
-    "Các nhiệm vụ khác theo điều lệ nhà trường",
-    "Các nhiệm vụ khác theo quy định của pháp luật",
-    "Các nhiệm vụ khác do hiệu trưởng phân công",
-    "Các nhiệm vụ khác theo kế hoạch năm học"
+    "Tư vấn, hỗ trợ tâm lý cho người học",
+    "Phát hiện, bồi dưỡng năng khiếu của người học",
+    "Phụ đạo người học được đánh giá chưa đạt",
+    "Hướng nghiệp, khởi nghiệp cho người học"
    ],
    "dung": 1,
-   "giaiThich": "Nhiệm vụ thứ năm là các nhiệm vụ khác theo quy định của pháp luật. \"Do hiệu trưởng phân công\" là nhiệm vụ trong Điều lệ THCS, THPT 2020; \"điều lệ nhà trường\" xuất hiện ở nhiệm vụ thứ hai (gương mẫu thực hiện); \"kế hoạch năm học\" không có trong tài liệu."
+   "giaiThich": "Điểm c khoản 2 Điều 9: phát huy phẩm chất, năng lực và phát hiện, bồi dưỡng năng khiếu của người học. Phụ đạo học sinh chưa đạt, tư vấn tâm lý, hướng nghiệp là nhiệm vụ theo hạng trong Thông tư 30/2026."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo tham gia xây dựng môi trường giáo dục như thế nào?",
+   "pa": [
+    "An toàn, thân thiện, hạnh phúc",
+    "An toàn, lành mạnh, dân chủ",
+    "An toàn, dân chủ, đổi mới, sáng tạo",
+    "Thân thiện, dân chủ và an toàn"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm e khoản 2 Điều 9: môi trường giáo dục an toàn, dân chủ, đổi mới, sáng tạo. \"Thân thiện, dân chủ và an toàn\" là tiêu chuẩn năng lực giáo viên hạng II trong Thông tư 30/2026; \"an toàn, lành mạnh, dân chủ\" là cách diễn đạt của chuẩn cũ (Thông tư 20/2018)."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Phủ định",
-   "hoi": "Nội dung nào KHÔNG thuộc nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019?",
+   "hoi": "Nội dung nào KHÔNG thuộc nghĩa vụ của nhà giáo tại khoản 2 Điều 9 Luật Nhà giáo 2025?",
    "pa": [
-    "Học tập, rèn luyện để đổi mới phương pháp giảng dạy",
-    "Đối xử công bằng, tôn trọng nhân cách người học",
-    "Ứng dụng công nghệ thông tin trong dạy học",
-    "Gương mẫu thực hiện nghĩa vụ công dân, pháp luật"
+    "Thực hiện nhiệm vụ nghiên cứu khoa học",
+    "Quản lý học sinh trong các hoạt động giáo dục",
+    "Tôn trọng, đối xử công bằng với người học",
+    "Bảo đảm liêm chính học thuật"
    ],
-   "dung": 2,
-   "giaiThich": "Ứng dụng công nghệ thông tin là nhiệm vụ trong Điều lệ trường tiểu học 2020, không nằm trong danh sách của Luật Giáo dục 2019. Đối xử công bằng (nhiệm vụ 3), gương mẫu thực hiện nghĩa vụ công dân (nhiệm vụ 2) và đổi mới phương pháp giảng dạy (nhiệm vụ 4) đều thuộc Luật."
+   "dung": 1,
+   "giaiThich": "Nghiên cứu khoa học (điểm đ), tôn trọng, đối xử công bằng (điểm d), liêm chính học thuật (điểm b) đều thuộc khoản 2 Điều 9. Quản lý học sinh trong hoạt động giáo dục là nhiệm vụ giáo viên theo Thông tư 30/2026."
   },
   {
    "muc": "1.1.3",
@@ -292,15 +292,15 @@
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Điều lệ trường tiểu học và Điều lệ trường THCS, THPT nêu trong tài liệu được ban hành năm nào?",
+   "hoi": "Điều lệ hiện hành dùng chung cho trường tiểu học, THCS, THPT và trường nhiều cấp học ban hành kèm văn bản nào?",
    "pa": [
-    "Cùng năm 2018",
-    "Cùng năm 2020",
-    "Lần lượt năm 2019 và 2020",
-    "Cùng năm 2019"
+    "Thông tư 30/2026/TT-BGDĐT",
+    "Thông tư 15/2026/TT-BGDĐT",
+    "Thông tư 32/2020/TT-BGDĐT",
+    "Thông tư 28/2020/TT-BGDĐT"
    ],
    "dung": 1,
-   "giaiThich": "Cả hai điều lệ đều ghi năm 2020. Năm 2019 là năm của Luật Giáo dục; năm 2018 là năm của Thông tư 20/2018/TT-BGDĐT về Chuẩn nghề nghiệp."
+   "giaiThich": "Thông tư 15/2026/TT-BGDĐT (hiệu lực 10/5/2026) ban hành Điều lệ chung, thay Thông tư 28/2020 (Điều lệ trường tiểu học) và Thông tư 32/2020 (Điều lệ trường THCS, THPT). Thông tư 30/2026 là Chuẩn nghề nghiệp giáo viên."
   },
   {
    "muc": "1.1.3",
@@ -487,93 +487,93 @@
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Các quyền chính của nhà giáo, như được giảng dạy đúng chuyên ngành, do văn bản nào quy định?",
+   "hoi": "Các quyền riêng của nhà giáo (ngoài quyền viên chức, người lao động) được quy định tại đâu?",
    "pa": [
-    "Điều lệ trường THCS, THPT 2020",
-    "Luật Giáo dục 2019",
-    "Thông tư 20/2018/TT-BGDĐT",
-    "Điều lệ trường tiểu học 2020"
+    "Điều 13 Luật Nhà giáo 2025",
+    "Điều 8 Luật Nhà giáo 2025",
+    "Điều 9 Luật Nhà giáo 2025",
+    "Điều 6 Luật Nhà giáo 2025"
    ],
    "dung": 1,
-   "giaiThich": "Các quyền chính do Luật Giáo dục 2019 quy định. Điều lệ từng cấp chỉ bổ sung thêm một số quyền; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp, không quy định quyền."
+   "giaiThich": "Điều 8 Luật Nhà giáo 2025 quy định quyền của nhà giáo. Điều 9 là nghĩa vụ, Điều 13 là chuẩn nghề nghiệp, Điều 6 là chính sách của Nhà nước về đội ngũ nhà giáo."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, nhà giáo được giảng dạy như thế nào?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo được giảng dạy, giáo dục như thế nào?",
    "pa": [
-    "Đúng hạng chức danh nghề nghiệp",
     "Đúng nguyện vọng cá nhân",
-    "Đúng chuyên ngành đào tạo",
-    "Đúng cấp học đã đăng kí"
+    "Đúng cấp học đã đăng kí",
+    "Phù hợp chuyên môn đào tạo",
+    "Đúng hạng chức danh được bổ nhiệm"
    ],
    "dung": 2,
-   "giaiThich": "Quyền trong Luật là được giảng dạy đúng chuyên ngành đào tạo. \"Hạng chức danh nghề nghiệp\" gắn với quyền được thay đổi hạng do điều lệ bổ sung; hai phương án còn lại không có trong tài liệu."
+   "giaiThich": "Điểm a khoản 2 Điều 8: được giảng dạy, giáo dục phù hợp chuyên môn đào tạo. Các phương án khác không có trong quy định về quyền."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, cùng với đào tạo nâng cao trình độ, nhà giáo còn được gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, quyền của nhà giáo về học tập nâng cao là gì?",
    "pa": [
-    "Bồi dưỡng chuyên môn, nghiệp vụ",
-    "Bồi dưỡng lý luận chính trị",
-    "Cấp chứng chỉ nghiệp vụ sư phạm",
-    "Thay đổi hạng chức danh"
+    "Được đào tạo, bồi dưỡng nâng cao trình độ",
+    "Được thay đổi hạng chức danh",
+    "Được cấp chứng chỉ nghiệp vụ sư phạm",
+    "Được bồi dưỡng lý luận chính trị"
    ],
    "dung": 0,
-   "giaiThich": "Luật ghi: được đào tạo nâng cao trình độ, bồi dưỡng chuyên môn, nghiệp vụ. \"Thay đổi hạng chức danh\" là quyền do điều lệ bổ sung; \"chứng chỉ nghiệp vụ sư phạm\" thuộc yêu cầu trình độ đào tạo trong Chuẩn nghề nghiệp; \"lý luận chính trị\" không có trong tài liệu."
+   "giaiThich": "Điểm đ khoản 2 Điều 8: được đào tạo, bồi dưỡng nâng cao trình độ. Các phương án còn lại không được nêu là quyền tại Điều 8."
   },
   {
    "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, quyền nào được nêu cùng một ý với quyền hợp đồng thỉnh giảng?",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo tham gia giảng dạy, nghiên cứu ở đơn vị khác theo căn cứ nào?",
    "pa": [
-    "Bồi dưỡng chuyên môn, nghiệp vụ",
-    "Thay đổi hạng chức danh",
-    "Tự chủ thực hiện chuyên môn",
-    "Nghiên cứu khoa học"
-   ],
-   "dung": 3,
-   "giaiThich": "Luật ghi: được hợp đồng thỉnh giảng và nghiên cứu khoa học. \"Bồi dưỡng chuyên môn, nghiệp vụ\" cũng thuộc Luật nhưng đi cùng ý đào tạo nâng cao trình độ; \"tự chủ thực hiện chuyên môn\" và \"thay đổi hạng chức danh\" là quyền do điều lệ bổ sung."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, nhà giáo được bảo vệ những gì?",
-   "pa": [
-    "Quyền, lợi ích chính đáng",
-    "Uy tín, danh dự",
-    "Nhân phẩm, danh dự",
-    "Phẩm chất, uy tín"
+    "Sự đồng ý bằng văn bản của hiệu trưởng nơi công tác",
+    "Kế hoạch của cơ quan quản lý giáo dục cấp trên",
+    "Pháp luật và quy chế tổ chức, hoạt động của cơ sở giáo dục",
+    "Hợp đồng thỉnh giảng được tổ chuyên môn thông qua"
    ],
    "dung": 2,
-   "giaiThich": "Nhà giáo có quyền được bảo vệ nhân phẩm, danh dự. \"Uy tín, danh dự\" và \"phẩm chất, uy tín\" là những thứ giáo viên có nhiệm vụ giữ gìn; \"quyền, lợi ích chính đáng\" là của người học mà giáo viên có nhiệm vụ bảo vệ."
+   "giaiThich": "Điểm e khoản 2 Điều 8: được tham gia giảng dạy, nghiên cứu khoa học tại cơ quan, tổ chức, đơn vị khác theo quy định của pháp luật, quy chế tổ chức và hoạt động của cơ sở giáo dục. Các phương án khác là điều kiện không có trong luật."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, nhà giáo được nghỉ những dịp nào?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo được tôn trọng, bảo vệ những gì?",
    "pa": [
-    "Nghỉ hè, nghỉ học kì, nghỉ phép",
-    "Nghỉ hè, nghỉ Tết, nghỉ học kì",
-    "Nghỉ Tết, nghỉ lễ, nghỉ học kì",
-    "Nghỉ hè, nghỉ Tết, nghỉ lễ"
+    "Nhân phẩm, danh dự, thân thể",
+    "Uy tín, danh dự, quyền lợi",
+    "Nhân phẩm, danh dự, sức khỏe",
+    "Uy tín, danh dự, nhân phẩm"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm c khoản 2 Điều 8: được tôn trọng, bảo vệ uy tín, danh dự, nhân phẩm. \"Thân thể\", \"sức khỏe\" là cách liệt kê của các Điều lệ năm 2020."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo được nghỉ những dịp nào?",
+   "pa": [
+    "Nghỉ hè, nghỉ Tết âm lịch và nghỉ lễ theo quy định",
+    "Nghỉ hè và các ngày nghỉ khác theo quy định của pháp luật",
+    "Nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định",
+    "Nghỉ hè, nghỉ học kì và nghỉ phép theo quy định"
    ],
    "dung": 1,
-   "giaiThich": "Luật ghi: được nghỉ hè, nghỉ Tết và nghỉ học kì theo quy định. Các phương án còn lại thay một dịp bằng \"nghỉ lễ\" hoặc \"nghỉ phép\", không có trong tài liệu."
+   "giaiThich": "Điểm d khoản 2 Điều 8: được nghỉ hè và các ngày nghỉ khác theo quy định của pháp luật. \"Nghỉ Tết âm lịch, nghỉ học kì\" là cách liệt kê của Luật Giáo dục 2019 trước đây."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Phủ định",
-   "hoi": "Quyền nào KHÔNG thuộc các quyền chính do Luật Giáo dục 2019 quy định?",
+   "hoi": "Quyền nào KHÔNG được nêu tại khoản 2 Điều 8 Luật Nhà giáo 2025?",
    "pa": [
-    "Được bảo vệ nhân phẩm, danh dự",
+    "Được nghiên cứu khoa học, chuyển giao sản phẩm nghiên cứu",
     "Được thay đổi hạng chức danh nghề nghiệp",
-    "Được hợp đồng thỉnh giảng và nghiên cứu",
-    "Được giảng dạy đúng chuyên ngành đào tạo"
+    "Được đối xử bình đẳng trong phát triển nghề nghiệp",
+    "Được chủ động phân phối thời lượng theo chương trình"
    ],
    "dung": 1,
-   "giaiThich": "Được thay đổi hạng chức danh nghề nghiệp là quyền do điều lệ từng cấp bổ sung. Giảng dạy đúng chuyên ngành, được bảo vệ nhân phẩm, danh dự và hợp đồng thỉnh giảng, nghiên cứu khoa học đều là quyền chính trong Luật Giáo dục 2019."
+   "giaiThich": "Đối xử bình đẳng (điểm c), nghiên cứu và chuyển giao sản phẩm (điểm b), chủ động phân phối thời lượng (điểm a) đều thuộc khoản 2 Điều 8. Quyền thay đổi hạng chức danh không có trong điều này."
   },
   {
    "muc": "1.1.3",
@@ -617,15 +617,15 @@
   {
    "muc": "1.1.3",
    "mucDo": "Tình huống",
-   "hoi": "Thầy Nam tốt nghiệp sư phạm Toán nhưng bị xếp dạy Ngữ văn. Quyền nào theo Luật Giáo dục 2019 chưa được bảo đảm?",
+   "hoi": "Thầy Nam tốt nghiệp sư phạm Toán nhưng bị xếp dạy Ngữ văn. Quyền nào theo Luật Nhà giáo 2025 chưa được bảo đảm?",
    "pa": [
-    "Được hợp đồng thỉnh giảng",
-    "Được bồi dưỡng chuyên môn, nghiệp vụ",
-    "Được giảng dạy đúng chuyên ngành đào tạo",
-    "Được thay đổi hạng chức danh nghề nghiệp"
+    "Được giảng dạy, giáo dục phù hợp chuyên môn đào tạo",
+    "Được tham gia giảng dạy tại cơ quan, tổ chức khác",
+    "Được đào tạo, bồi dưỡng nâng cao trình độ",
+    "Được đối xử bình đẳng trong phát triển nghề nghiệp"
    ],
-   "dung": 2,
-   "giaiThich": "Bị xếp dạy môn khác chuyên ngành là chưa bảo đảm quyền được giảng dạy đúng chuyên ngành đào tạo. Bồi dưỡng chuyên môn và hợp đồng thỉnh giảng là quyền khác trong Luật, không liên quan tình huống; thay đổi hạng chức danh là quyền do điều lệ bổ sung."
+   "dung": 0,
+   "giaiThich": "Điểm a khoản 2 Điều 8 trao quyền được giảng dạy, giáo dục phù hợp chuyên môn đào tạo; xếp dạy trái chuyên môn là không bảo đảm quyền này. Các quyền khác không liên quan trực tiếp đến tình huống."
   },
   {
    "muc": "1.1.3",
@@ -642,16 +642,16 @@
   },
   {
    "muc": "1.1.3",
-   "mucDo": "Phủ định",
-   "hoi": "Đâu KHÔNG PHẢI là nhiệm vụ của nhà giáo được quy định trong Luật Giáo dục (2019)?",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo trong cơ sở giáo dục ngoài công lập thực hiện nghĩa vụ chung theo pháp luật nào?",
    "pa": [
-    "Giảng dạy, giáo dục theo mục tiêu, nguyên lí giáo dục, thực hiện đầy đủ và có chất lượng chương trình giáo dục",
-    "Tôn trọng, đối xử công bằng với người học",
-    "Gương mẫu thực hiện nghĩa vụ pháp lý, điều lệ nhà trường, quy tắc ứng xử của nhà giáo",
-    "Giữ gìn phẩm chất, uy tín, danh dự của nhà giáo"
+    "Pháp luật về cán bộ, công chức",
+    "Pháp luật về viên chức",
+    "Pháp luật về doanh nghiệp",
+    "Pháp luật về lao động"
    ],
-   "dung": 2,
-   "giaiThich": "Theo đề ôn, phương án về “nghĩa vụ pháp lý” là phương án bị thay từ khóa (nhiệm vụ nêu nghĩa vụ công dân); ba nhiệm vụ còn lại đúng theo Luật Giáo dục 2019."
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 9: nhà giáo công lập theo pháp luật về viên chức; nhà giáo ngoài công lập theo pháp luật về lao động, cộng thêm các nghĩa vụ riêng ở khoản 2."
   },
   {
    "muc": "1.1.3",
@@ -825,41 +825,41 @@
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục (2019), nhà giáo được nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định của ai?",
+   "hoi": "Theo Luật Nhà giáo 2025, thời gian nghỉ hè hằng năm của nhà giáo được bố trí theo quy định của ai?",
    "pa": [
+    "Bộ trưởng Bộ Giáo dục và Đào tạo",
+    "Chủ tịch Ủy ban nhân dân tỉnh",
     "Hiệu trưởng nhà trường",
-    "Thủ tướng Chính phủ",
-    "Chủ tịch Uỷ ban nhân dân tỉnh",
-    "Bộ trưởng Bộ Giáo dục và Đào tạo"
+    "Chính phủ"
    ],
    "dung": 3,
-   "giaiThich": "Luật Giáo dục (2019) quy định nghỉ hè, nghỉ Tết âm lịch, nghỉ học kì theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo, và các ngày nghỉ khác theo Bộ luật Lao động."
+   "giaiThich": "Khoản 3 Điều 16: thời gian nghỉ hè hằng năm và các ngày nghỉ khác được bố trí theo quy định của Chính phủ. Bộ trưởng Bộ GDĐT quy định chi tiết chế độ làm việc (khoản 4), không phải thời gian nghỉ hè."
   },
   {
    "muc": "1.1.3",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục (2019), các ngày nghỉ khác của nhà giáo được thực hiện theo quy định của văn bản nào?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo được chủ động làm gì theo chương trình giáo dục?",
    "pa": [
-    "Luật Viên chức",
-    "Bộ luật Lao động",
-    "Điều lệ nhà trường",
-    "Luật Cán bộ, công chức"
+    "Lựa chọn, thay thế sách giáo khoa",
+    "Điều chỉnh mục tiêu, yêu cầu cần đạt",
+    "Phân phối thời lượng, sắp xếp nội dung",
+    "Bổ sung, cắt giảm nội dung chương trình"
    ],
-   "dung": 1,
-   "giaiThich": "Luật Giáo dục (2019): nghỉ hè, Tết, học kì theo Bộ trưởng Bộ Giáo dục và Đào tạo và các ngày nghỉ khác theo Bộ luật Lao động."
+   "dung": 2,
+   "giaiThich": "Điểm a khoản 2 Điều 8: chủ động phân phối thời lượng, sắp xếp nội dung theo chương trình giáo dục; lựa chọn, sử dụng tài liệu, học liệu. Luật không cho nhà giáo điều chỉnh mục tiêu hay cắt giảm chương trình."
   },
   {
    "muc": "1.1.3",
-   "mucDo": "Thông hiểu",
-   "hoi": "Theo Luật Giáo dục (2019), nhà giáo được hợp đồng thỉnh giảng và nghiên cứu khoa học với điều kiện nào?",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, ngoài nhận xét, đánh giá, nhà giáo được tham gia việc gì đối với người học?",
    "pa": [
-    "Được hiệu trưởng đồng ý bằng văn bản",
-    "Hoàn thành nhiệm vụ nơi mình công tác",
-    "Bảo đảm thực hiện đầy đủ nhiệm vụ nơi mình công tác",
-    "Được cơ quan quản lí giáo dục cấp trên đồng ý"
+    "Khen thưởng, xử lý kỷ luật người học",
+    "Tuyển sinh, xét lên lớp người học",
+    "Xếp lớp, phân nhóm người học",
+    "Cấp văn bằng, chứng chỉ người học"
    ],
-   "dung": 2,
-   "giaiThich": "Luật Giáo dục (2019): với điều kiện bảo đảm thực hiện đầy đủ nhiệm vụ nơi mình công tác. Điều kiện \"hoàn thành nhiệm vụ và được hiệu trưởng đồng ý bằng văn bản\" là quy định của Điều lệ trường THCS, THPT."
+   "dung": 0,
+   "giaiThich": "Điểm a khoản 2 Điều 8: nhận xét, đánh giá, tham gia khen thưởng, xử lý kỷ luật người học theo quy định. Các phương án khác không có trong điều này."
   },
   {
    "muc": "1.1.3",
@@ -964,6 +964,123 @@
    ],
    "dung": 1,
    "giaiThich": "Điều lệ trường THCS, THPT nêu: được nghỉ hè và các ngày nghỉ khác theo quy định của pháp luật. Việc liệt kê nghỉ Tết âm lịch, nghỉ học kì theo Bộ trưởng là của Luật Giáo dục (2019)."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, hoạt động nghề nghiệp của nhà giáo giúp người học phát triển toàn diện qua những con đường nào?",
+   "pa": [
+    "Giáo dục, đánh giá và nêu gương",
+    "Giảng dạy, nghiên cứu và phục vụ",
+    "Giảng dạy, tư vấn và hỗ trợ",
+    "Giảng dạy, giáo dục và nêu gương"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 7: hoạt động nghề nghiệp có tính chuyên nghiệp, đổi mới, sáng tạo, giúp người học phát triển toàn diện phẩm chất, năng lực thông qua giảng dạy, giáo dục và nêu gương cho người học."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nội dung hoạt động nghề nghiệp của nhà giáo gồm bao nhiêu nhóm?",
+   "pa": [
+    "Bốn nhóm",
+    "Ba nhóm",
+    "Năm nhóm",
+    "Sáu nhóm"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 2 Điều 7 gồm năm nhóm: chuẩn bị và tổ chức giảng dạy, giáo dục, đánh giá; học tập, bồi dưỡng; nghiên cứu khoa học; phục vụ cộng đồng; hoạt động chuyên môn khác."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Luật Nhà giáo 2025, những nội dung hoạt động nghề nghiệp nào được thực hiện theo năm học hoặc khóa học?",
+   "pa": [
+    "Nghiên cứu khoa học và phục vụ cộng đồng",
+    "Học tập, bồi dưỡng và nghiên cứu khoa học",
+    "Giảng dạy, giáo dục, đánh giá và học tập, bồi dưỡng",
+    "Giảng dạy, giáo dục và hoạt động chuyên môn khác"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 3 Điều 7: hoạt động tại điểm a (chuẩn bị, tổ chức giảng dạy, giáo dục, đánh giá) và điểm b (học tập, bồi dưỡng) khoản 2 được thực hiện theo năm học hoặc khóa học."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo KHÔNG được ép buộc người học làm việc gì dưới mọi hình thức?",
+   "pa": [
+    "Tham gia hoạt động ngoại khóa",
+    "Tham gia hoạt động thiện nguyện",
+    "Mua tài liệu tham khảo",
+    "Tham gia học thêm"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm c khoản 2 Điều 11: không được ép buộc người học tham gia học thêm dưới mọi hình thức. Các phương án khác không được liệt kê tại Điều 11."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Phủ định",
+   "hoi": "Việc nào KHÔNG thuộc những việc nhà giáo không được làm tại khoản 2 Điều 11 Luật Nhà giáo 2025?",
+   "pa": [
+    "Từ chối giảng dạy trái chuyên môn đào tạo",
+    "Gian lận kết quả tuyển sinh, đánh giá người học",
+    "Ép buộc người học nộp tiền ngoài quy định",
+    "Phân biệt đối xử giữa những người học"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 2 Điều 11 cấm: phân biệt đối xử người học; gian lận, làm sai lệch kết quả tuyển sinh, đánh giá; ép học thêm; ép nộp tiền, hiện vật ngoài quy định; lợi dụng chức danh để vi phạm pháp luật. Không có quy định cấm \"từ chối dạy trái chuyên môn\"."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, tổ chức, cá nhân không được đăng tải thông tin quy kết trách nhiệm nhà giáo khi nào?",
+   "pa": [
+    "Khi chưa có sự đồng ý của nhà giáo liên quan",
+    "Khi chưa có kết luận của cơ quan có thẩm quyền",
+    "Khi chưa có ý kiến của hiệu trưởng nhà trường",
+    "Khi chưa có kết luận của hội đồng kỷ luật"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm b khoản 3 Điều 11: không được đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng III tổ chức tư vấn tâm lý, hướng nghiệp, khởi nghiệp cho ai?",
+   "pa": [
+    "Học sinh và cha mẹ học sinh của lớp được phân công",
+    "Học sinh của lớp được phân công chủ nhiệm",
+    "Học sinh toàn trường và cộng đồng địa phương",
+    "Học sinh và đồng nghiệp trong tổ chuyên môn"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm d khoản 1 Điều 5 Thông tư 30/2026: tổ chức các hoạt động tư vấn tâm lý, hướng nghiệp, khởi nghiệp cho học sinh và cha mẹ học sinh của lớp được phân công."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng II phải thực hiện những nhiệm vụ nào?",
+   "pa": [
+    "Chỉ các nhiệm vụ riêng được quy định cho hạng II",
+    "Nhiệm vụ của hạng I và các nhiệm vụ riêng của hạng II",
+    "Nhiệm vụ do tổ trưởng chuyên môn giao cho hạng II",
+    "Nhiệm vụ của hạng III và các nhiệm vụ riêng của hạng II"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 2 Điều 5: giáo viên THPT hạng II thực hiện nhiệm vụ của khoản 1 (hạng III) và các nhiệm vụ riêng của hạng II. Hạng I thì thực hiện nhiệm vụ của hạng II cộng thêm nhiệm vụ riêng."
+  },
+  {
+   "muc": "1.1.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, hiệu trưởng được giao giáo viên làm nhiệm vụ của hạng cao hơn khi nào?",
+   "pa": [
+    "Giáo viên đủ thời gian giữ hạng",
+    "Giáo viên có chứng chỉ hạng cao hơn",
+    "Giáo viên có khả năng thực hiện",
+    "Tổ chuyên môn có văn bản đề nghị"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 1 Điều 18 Thông tư 30/2026: hiệu trưởng có thể phân công giáo viên thực hiện nhiệm vụ của hạng cao hơn nếu giáo viên có khả năng thực hiện."
   }
  ]
 }

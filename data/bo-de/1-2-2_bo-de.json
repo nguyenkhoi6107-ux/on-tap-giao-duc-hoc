@@ -1,423 +1,423 @@
 {
  "id": "1-2-2_bo-de",
  "ten": "Chuẩn nghề nghiệp của giáo viên cơ sở giáo dục phổ thông",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Giáo viên tiểu học có bằng cử nhân chuyên ngành phù hợp (không phải ngành đào tạo giáo viên tiểu học) cần có thêm",
+   "hoi": "Theo Luật Nhà giáo 2025, giáo viên tiểu học có cử nhân chuyên ngành phù hợp (không thuộc ngành đào tạo giáo viên) cần thêm gì để đạt trình độ chuẩn?",
    "pa": [
-    "chứng chỉ bồi dưỡng nghiệp vụ sư phạm",
-    "chứng chỉ chức danh nghề nghiệp giáo viên",
-    "chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học",
-    "bằng thạc sĩ ngành giáo dục tiểu học"
-   ],
-   "dung": 0,
-   "giaiThich": "Tài liệu nêu giáo viên tiểu học cần bằng cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm. \"Chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học\" là yêu cầu với giáo viên THCS, THPT; \"chức danh nghề nghiệp\" gắn với quyền được thay đổi hạng chức danh; \"bằng thạc sĩ\" không có trong tài liệu."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Yêu cầu \"chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học\" áp dụng cho giáo viên cấp học nào?",
-   "pa": [
-    "THCS và THPT",
-    "Tiểu học và THCS",
-    "Chỉ riêng trung học phổ thông",
-    "Tiểu học, THCS và THPT"
-   ],
-   "dung": 0,
-   "giaiThich": "Tài liệu ghi: giáo viên THCS, THPT cần bằng cử nhân tương ứng và chứng chỉ bồi dưỡng nghiệp vụ sư phạm trung học. Giáo viên tiểu học cần chứng chỉ bồi dưỡng nghiệp vụ sư phạm (không có chữ \"trung học\"); \"chỉ riêng THPT\" bỏ sót THCS."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông được ban hành theo văn bản nào?",
-   "pa": [
-    "Thông tư 02/2018/TT-BGDĐT",
-    "Thông tư 18/2020/TT-BGDĐT",
-    "Thông tư 20/2019/TT-BGDĐT",
-    "Thông tư 20/2018/TT-BGDĐT"
-   ],
-   "dung": 3,
-   "giaiThich": "Tài liệu ghi chuẩn nghề nghiệp theo Thông tư 20/2018/TT-BGDĐT. Các phương án còn lại sai số hiệu hoặc năm (2019 là năm của Luật Giáo dục, 2020 là năm của các Điều lệ trường)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn \"Phẩm chất nhà giáo\" trong chuẩn nghề nghiệp gồm những nội dung nào?",
-   "pa": [
-    "Đạo đức nhà giáo và chuyên môn bản thân",
-    "Đạo đức nhà giáo và phong cách nhà giáo",
-    "Đạo đức nhà giáo và tư vấn, hỗ trợ học sinh",
-    "Phong cách nhà giáo và văn hóa nhà trường"
-   ],
-   "dung": 1,
-   "giaiThich": "Tiêu chuẩn 1 - Phẩm chất nhà giáo gồm đạo đức nhà giáo và phong cách nhà giáo. \"Chuyên môn bản thân\" và \"tư vấn, hỗ trợ học sinh\" thuộc Tiêu chuẩn 2 (Phát triển chuyên môn, nghiệp vụ); \"văn hóa nhà trường\" thuộc Tiêu chuẩn 3 (Xây dựng môi trường giáo dục)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Trong chuẩn nghề nghiệp, nội dung \"tư vấn và hỗ trợ học sinh\" thuộc tiêu chuẩn nào?",
-   "pa": [
-    "Phát triển chuyên môn, nghiệp vụ",
-    "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
-    "Phẩm chất nhà giáo",
-    "Xây dựng môi trường giáo dục"
-   ],
-   "dung": 0,
-   "giaiThich": "Tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" gồm: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. Dễ nhầm với \"Xây dựng môi trường giáo dục\" (an toàn, lành mạnh, dân chủ, văn hóa nhà trường) hoặc với nhóm năng lực Hoạt động xã hội (có ý tư vấn, hỗ trợ)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Trong chuẩn nghề nghiệp, nội dung \"phòng chống bạo lực học đường\" thuộc tiêu chuẩn nào?",
-   "pa": [
-    "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội",
-    "Xây dựng môi trường giáo dục",
-    "Phát triển chuyên môn, nghiệp vụ",
-    "Phẩm chất nhà giáo"
-   ],
-   "dung": 1,
-   "giaiThich": "Tiêu chuẩn \"Xây dựng môi trường giáo dục\" gồm: môi trường an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường; xây dựng văn hóa nhà trường. \"Phẩm chất nhà giáo\" là đạo đức, phong cách nhà giáo; \"Phát triển chuyên môn, nghiệp vụ\" là chuyên môn, kế hoạch, phương pháp, kiểm tra đánh giá, tư vấn; tiêu chuẩn về quan hệ nhà trường - gia đình - xã hội không chứa ý này."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Phủ định",
-   "hoi": "Nội dung nào KHÔNG thuộc tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" trong chuẩn nghề nghiệp?",
-   "pa": [
-    "Xây dựng văn hóa nhà trường",
-    "Sử dụng phương pháp dạy học",
-    "Xây dựng kế hoạch dạy học và giáo dục",
-    "Kiểm tra, đánh giá"
-   ],
-   "dung": 0,
-   "giaiThich": "Tiêu chuẩn \"Phát triển chuyên môn, nghiệp vụ\" gồm: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. \"Xây dựng văn hóa nhà trường\" thuộc tiêu chuẩn \"Xây dựng môi trường giáo dục\"."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có tên là gì?",
-   "pa": [
-    "Phát triển quan hệ giữa giáo viên, học sinh và cộng đồng",
-    "Xây dựng quan hệ thân thiện, dân chủ với cha mẹ học sinh",
-    "Phối hợp các lực lượng giáo dục trong và ngoài nhà trường",
-    "Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội"
-   ],
-   "dung": 3,
-   "giaiThich": "Tiêu chuẩn 4 là \"Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội\". \"Phối hợp các lực lượng giáo dục\" là một ý của nhóm năng lực Hoạt động xã hội; \"quan hệ thân thiện, dân chủ với cha mẹ học sinh\" là nhiệm vụ giáo viên tiểu học theo Điều lệ 2020; phương án còn lại đổi các vế của tên tiêu chuẩn."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
-   "pa": [
-    "Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin",
-    "Tự học, tự bồi dưỡng, sử dụng ngoại ngữ và công nghệ thông tin",
-    "Ứng dụng công nghệ thông tin, đổi mới phương pháp dạy học",
-    "Sử dụng ngoại ngữ và tin học, khai thác học liệu số trong dạy học"
-   ],
-   "dung": 0,
-   "giaiThich": "Tiêu chuẩn 5 là sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin trong dạy học, giáo dục. \"Học liệu số\" thuộc hình thức phát triển nghề nghiệp bằng CNTT (mục 1.2.3); \"đổi mới phương pháp giảng dạy\" là nhiệm vụ chung theo Luật Giáo dục 2019; \"tự học, tự bồi dưỡng\" là tên nhóm năng lực nghề nghiệp."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn \"Xây dựng môi trường giáo dục\" là tiêu chuẩn thứ mấy trong chuẩn nghề nghiệp?",
-   "pa": [
-    "Tiêu chuẩn 3",
-    "Tiêu chuẩn 5",
-    "Tiêu chuẩn 4",
-    "Tiêu chuẩn 2"
-   ],
-   "dung": 0,
-   "giaiThich": "Thứ tự trong chuẩn nghề nghiệp: 1 - Phẩm chất nhà giáo; 2 - Phát triển chuyên môn, nghiệp vụ; 3 - Xây dựng môi trường giáo dục; 4 - Phát triển mối quan hệ giữa nhà trường, gia đình và xã hội; 5 - Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng CNTT."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Tiêu chuẩn 3 của chuẩn nghề nghiệp, giáo viên xây dựng môi trường giáo dục",
-   "pa": [
-    "an toàn, thân thiện, sáng tạo",
-    "lành mạnh, kỷ luật, khoa học",
-    "an toàn, lành mạnh, dân chủ",
-    "thân thiện, dân chủ, công bằng"
+    "Chứng chỉ chức danh nghề nghiệp",
+    "Bằng thạc sĩ ngành giáo dục tiểu học",
+    "Chứng chỉ nghiệp vụ sư phạm",
+    "Bằng cao đẳng sư phạm tiểu học"
    ],
    "dung": 2,
-   "giaiThich": "Tiêu chuẩn 3 nêu môi trường an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường. \"Thân thiện, dân chủ\" là mối quan hệ giáo viên tiểu học xây dựng theo Điều lệ 2020; \"kỷ luật, khoa học\" là các phẩm chất khác trong phẩm chất nghề nghiệp; \"sáng tạo\" không có trong ý này."
+   "giaiThich": "Điểm b khoản 1 Điều 28: cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ nghiệp vụ sư phạm đối với giáo viên tiểu học, THCS, THPT."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Nội dung được nêu đầu tiên trong Tiêu chuẩn 2 của chuẩn nghề nghiệp là gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, Chính phủ quy định lộ trình thực hiện trình độ chuẩn được đào tạo cho giáo viên những cấp nào?",
    "pa": [
-    "Đạo đức nhà giáo",
-    "Chuyên môn bản thân",
-    "Xây dựng kế hoạch dạy học và giáo dục",
-    "Sử dụng phương pháp dạy học"
-   ],
-   "dung": 1,
-   "giaiThich": "Tiêu chuẩn 2 - Phát triển chuyên môn, nghiệp vụ liệt kê theo thứ tự: chuyên môn bản thân; xây dựng kế hoạch dạy học và giáo dục; sử dụng phương pháp dạy học; kiểm tra, đánh giá; tư vấn và hỗ trợ học sinh. \"Đạo đức nhà giáo\" thuộc Tiêu chuẩn 1."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 2 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có tên là gì?",
-   "pa": [
-    "Phát triển chuyên môn, nghiệp vụ",
-    "Năng lực chuyên môn, nghiệp vụ",
-    "Bồi dưỡng chuyên môn, nghiệp vụ",
-    "Phát triển năng lực dạy học, giáo dục"
+    "Mầm non, tiểu học, trung học cơ sở",
+    "Mầm non và tiểu học",
+    "Tiểu học, trung học cơ sở, trung học phổ thông",
+    "Tiểu học và trung học cơ sở"
    ],
    "dung": 0,
-   "giaiThich": "Tên chính xác của Tiêu chuẩn 2 là \"Phát triển chuyên môn, nghiệp vụ\". \"Bồi dưỡng chuyên môn, nghiệp vụ\" gắn với quyền và nhiệm vụ tự học, tự bồi dưỡng; \"năng lực dạy học, giáo dục\" là cách tài liệu định nghĩa năng lực nghề nghiệp ở mục 1.2.1."
+   "giaiThich": "Khoản 3 Điều 28: Chính phủ quy định lộ trình thực hiện trình độ chuẩn được đào tạo của giáo viên mầm non, tiểu học, trung học cơ sở."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường tiểu học (2020), trình độ chuẩn được đào tạo của giáo viên tiểu học là gì?",
+   "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông hiện hành được quy định tại văn bản nào?",
    "pa": [
-    "Cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
-    "Cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
-    "Cao đẳng ngành đào tạo giáo viên tiểu học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
-    "Cử nhân ngành đào tạo giáo viên tiểu học, hoặc cử nhân bất kì ngành nào và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học"
-   ],
-   "dung": 1,
-   "giaiThich": "Điều lệ trường tiểu học (2020) quy định trình độ chuẩn là cử nhân ngành đào tạo giáo viên tiểu học hoặc cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học. Nhiễu bị đổi cấp học, bậc trình độ hoặc bỏ điều kiện \"chuyên ngành phù hợp\"."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường THCS, THPT (2020), trình độ chuẩn được đào tạo của giáo viên trung học là gì?",
-   "pa": [
-    "Cử nhân ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục tiểu học",
-    "Thạc sĩ ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
-    "Cử nhân ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học",
-    "Cử nhân ngành đào tạo giáo viên trung học, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục phổ thông"
-   ],
-   "dung": 2,
-   "giaiThich": "Điều lệ trường THCS, THPT (2020): cử nhân ngành đào tạo giáo viên trung học hoặc cử nhân chuyên ngành phù hợp và chứng chỉ bồi dưỡng nghiệp vụ sư phạm giáo dục trung học."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 1 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm những tiêu chí nào?",
-   "pa": [
-    "Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Phong cách nhà giáo",
-    "Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Phát triển chuyên môn bản thân",
-    "Tiêu chí 1. Phong cách nhà giáo; Tiêu chí 2. Xây dựng văn hóa nhà trường",
-    "Tiêu chí 1. Đạo đức nhà giáo; Tiêu chí 2. Tư vấn và hỗ trợ học sinh"
-   ],
-   "dung": 0,
-   "giaiThich": "Tiêu chuẩn 1 (Phẩm chất nhà giáo) gồm Tiêu chí 1. Đạo đức nhà giáo và Tiêu chí 2. Phong cách nhà giáo."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 2 \"Phát triển chuyên môn, nghiệp vụ\" gồm bao nhiêu tiêu chí và từ tiêu chí số mấy đến số mấy?",
-   "pa": [
-    "Năm tiêu chí, từ Tiêu chí 2 đến Tiêu chí 6",
-    "Bốn tiêu chí, từ Tiêu chí 3 đến Tiêu chí 6",
-    "Ba tiêu chí, từ Tiêu chí 8 đến Tiêu chí 10",
-    "Năm tiêu chí, từ Tiêu chí 3 đến Tiêu chí 7"
+    "Thông tư 20/2018/TT-BGDĐT",
+    "Thông tư 15/2026/TT-BGDĐT",
+    "Thông tư 30/2020/TT-BGDĐT",
+    "Thông tư 30/2026/TT-BGDĐT"
    ],
    "dung": 3,
-   "giaiThich": "Tiêu chuẩn 2 gồm Tiêu chí 3 (Phát triển chuyên môn bản thân), 4 (Xây dựng kế hoạch dạy học và giáo dục), 5 (Sử dụng phương pháp dạy học và giáo dục), 6 (Kiểm tra, đánh giá), 7 (Tư vấn và hỗ trợ học sinh)."
+   "giaiThich": "Thông tư 30/2026/TT-BGDĐT (14/4/2026) quy định chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông, bãi bỏ Thông tư 20/2018. Thông tư 15/2026 ban hành Điều lệ trường."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo là gì?",
    "pa": [
-    "Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Phát triển chuyên môn bản thân theo hướng phát triển phẩm chất, năng lực học sinh"
+    "Hệ thống các tiêu chuẩn theo từng cấp học, trình độ đào tạo",
+    "Hệ thống các tiêu chuẩn theo từng chức danh nhà giáo",
+    "Hệ thống các tiêu chí theo từng hạng chức danh nghề nghiệp",
+    "Hệ thống các tiêu chuẩn theo từng vị trí việc làm"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 13: chuẩn nghề nghiệp nhà giáo là hệ thống các tiêu chuẩn theo từng chức danh nhà giáo. \"Cấp học, trình độ đào tạo\" là căn cứ xác định chức danh (Điều 12)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo gồm những tiêu chuẩn nào?",
+   "pa": [
+    "Đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ",
+    "Phẩm chất nhà giáo; phát triển chuyên môn, nghiệp vụ; môi trường giáo dục",
+    "Đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực ngoại ngữ, tin học",
+    "Đạo đức nhà giáo; trình độ lý luận chính trị; năng lực chuyên môn, nghiệp vụ"
    ],
    "dung": 0,
-   "giaiThich": "Tiêu chí 4: Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh; Tiêu chí 5 là sử dụng phương pháp; Tiêu chí 6 là kiểm tra, đánh giá."
+   "giaiThich": "Khoản 1 Điều 13 Luật Nhà giáo và các Điều 6–15 Thông tư 30/2026 dùng ba tiêu chuẩn: đạo đức; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ. \"Phẩm chất nhà giáo; phát triển chuyên môn, nghiệp vụ; môi trường giáo dục\" là tên tiêu chuẩn trong chuẩn cũ (Thông tư 20/2018)."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chuẩn nghề nghiệp giáo viên mỗi cấp học gồm bao nhiêu tiêu chuẩn?",
    "pa": [
-    "Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Tư vấn và hỗ trợ học sinh theo hướng phát triển phẩm chất, năng lực học sinh"
+    "Bốn tiêu chuẩn",
+    "Ba tiêu chuẩn",
+    "Hai tiêu chuẩn",
+    "Năm tiêu chuẩn"
+   ],
+   "dung": 1,
+   "giaiThich": "Mỗi cấp có ba tiêu chuẩn (ví dụ THPT: Điều 13 đạo đức, Điều 14 trình độ đào tạo, bồi dưỡng, Điều 15 năng lực chuyên môn, nghiệp vụ). Năm tiêu chuẩn, mười lăm tiêu chí là cấu trúc của Thông tư 20/2018 đã bị bãi bỏ."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo được áp dụng thế nào?",
+   "pa": [
+    "Thống nhất cho nhà giáo và cán bộ quản lý giáo dục",
+    "Chỉ cho nhà giáo trong cơ sở giáo dục công lập",
+    "Thống nhất cho cơ sở giáo dục công lập và ngoài công lập",
+    "Riêng cho từng loại hình cơ sở giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "Tiêu chí 5 là sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh."
+   "giaiThich": "Khoản 2 Điều 13: chuẩn nghề nghiệp nhà giáo được áp dụng thống nhất đối với nhà giáo trong cơ sở giáo dục công lập, ngoài công lập."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 6 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, ai quy định chi tiết chuẩn nghề nghiệp nhà giáo (trừ ngành Công an, Quốc phòng)?",
    "pa": [
-    "Xây dựng kế hoạch dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Sử dụng phương pháp dạy học và giáo dục theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Thực hiện quyền dân chủ trong nhà trường theo hướng phát triển phẩm chất, năng lực học sinh",
-    "Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh"
+    "Bộ trưởng Bộ Nội vụ",
+    "Chính phủ",
+    "Thủ tướng Chính phủ",
+    "Bộ trưởng Bộ Giáo dục và Đào tạo"
    ],
    "dung": 3,
-   "giaiThich": "Tiêu chí 6: Kiểm tra, đánh giá theo hướng phát triển phẩm chất, năng lực học sinh."
+   "giaiThich": "Khoản 5 Điều 13: Bộ trưởng Bộ GDĐT quy định chi tiết chuẩn nghề nghiệp nhà giáo; khoản 6 dành cho Bộ trưởng Bộ Công an, Bộ Quốc phòng."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 7 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
+   "hoi": "Theo Luật Nhà giáo 2025, cơ quan quản lý giáo dục, cơ sở giáo dục sử dụng chuẩn nghề nghiệp vào việc gì?",
    "pa": [
-    "Xây dựng văn hóa nhà trường",
-    "Tư vấn và hỗ trợ học sinh",
-    "Thực hiện quyền dân chủ trong nhà trường",
-    "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh"
+    "Tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo",
+    "Bổ nhiệm, điều động, biệt phái, thuyên chuyển nhà giáo",
+    "Tuyển sinh, đánh giá, xếp loại, khen thưởng học sinh",
+    "Tuyển dụng, xếp lương, khen thưởng, kỷ luật nhà giáo"
    ],
-   "dung": 1,
-   "giaiThich": "Tiêu chí 7 là tư vấn và hỗ trợ học sinh, thuộc Tiêu chuẩn 2."
+   "dung": 0,
+   "giaiThich": "Khoản 3 Điều 13: sử dụng chuẩn nghề nghiệp trong tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo; xây dựng và thực hiện chính sách phát triển đội ngũ."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 3 \"Xây dựng môi trường giáo dục\" gồm các tiêu chí nào?",
+   "hoi": "Theo Luật Nhà giáo 2025, nhà giáo sử dụng chuẩn nghề nghiệp để làm gì?",
    "pa": [
-    "Tiêu chí 7, 8, 9",
-    "Tiêu chí 8, 9, 10, 11",
-    "Tiêu chí 9, 10, 11",
-    "Tiêu chí 8, 9, 10"
+    "Tự đánh giá; làm căn cứ đề nghị nâng lương, phụ cấp ưu đãi",
+    "Đánh giá đồng nghiệp; lập kế hoạch rèn luyện, phát triển nghề nghiệp",
+    "Tự đánh giá; làm hồ sơ đề nghị xét thăng hạng chức danh nghề nghiệp",
+    "Tự đánh giá; lập và thực hiện kế hoạch rèn luyện, phát triển nghề nghiệp liên tục"
    ],
    "dung": 3,
-   "giaiThich": "Tiêu chuẩn 3 gồm Tiêu chí 8 (Xây dựng văn hóa nhà trường), 9 (Thực hiện quyền dân chủ trong nhà trường), 10 (Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 9 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
-   "pa": [
-    "Xây dựng văn hóa nhà trường",
-    "Thực hiện quyền dân chủ trong nhà trường",
-    "Thực hiện và xây dựng trường học an toàn",
-    "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh"
-   ],
-   "dung": 1,
-   "giaiThich": "Tiêu chí 9: Thực hiện quyền dân chủ trong nhà trường; Tiêu chí 8 là xây dựng văn hóa nhà trường; Tiêu chí 10 là trường học an toàn, phòng chống bạo lực học đường."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 4 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm các tiêu chí nào?",
-   "pa": [
-    "Tiêu chí 11, 12, 13",
-    "Tiêu chí 10, 11, 12",
-    "Tiêu chí 11, 12, 13, 14",
-    "Tiêu chí 12, 13, 14"
-   ],
-   "dung": 0,
-   "giaiThich": "Tiêu chuẩn 4 gồm Tiêu chí 11 (Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ và các bên liên quan), 12 (Phối hợp ... thực hiện hoạt động dạy học), 13 (Phối hợp ... thực hiện giáo dục đạo đức, lối sống)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 11 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
-   "pa": [
-    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh",
-    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh",
-    "Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan",
-    "Tạo dựng mối quan hệ hợp tác với nhà trường và cộng đồng nơi học sinh sinh sống"
-   ],
-   "dung": 2,
-   "giaiThich": "Tiêu chí 11: tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh và các bên liên quan; Tiêu chí 12 và 13 là hai tiêu chí phối hợp."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 13 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
-   "pa": [
-    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện hoạt động dạy học cho học sinh",
-    "Phối hợp giữa nhà trường, gia đình, xã hội để thực hiện giáo dục đạo đức, lối sống cho học sinh",
-    "Tạo dựng mối quan hệ hợp tác với cha mẹ hoặc người giám hộ của học sinh",
-    "Thực hiện và xây dựng trường học an toàn, phòng chống bạo lực học đường"
-   ],
-   "dung": 1,
-   "giaiThich": "Tiêu chí 12 phối hợp để thực hiện hoạt động dạy học; Tiêu chí 13 phối hợp để thực hiện giáo dục đạo đức, lối sống."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chuẩn 5 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm các tiêu chí nào?",
-   "pa": [
-    "Tiêu chí 14, 15",
-    "Tiêu chí 13, 14",
-    "Tiêu chí 14, 15, 16",
-    "Tiêu chí 12, 13, 14"
-   ],
-   "dung": 0,
-   "giaiThich": "Tiêu chuẩn 5 gồm Tiêu chí 14 (Sử dụng ngoại ngữ hoặc tiếng dân tộc) và Tiêu chí 15 (Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Nhận biết",
-   "hoi": "Tiêu chí 14 trong chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông là gì?",
-   "pa": [
-    "Ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ",
-    "Phát triển chuyên môn bản thân",
-    "Sử dụng ngoại ngữ hoặc tiếng dân tộc",
-    "Tạo dựng mối quan hệ hợp tác với cha mẹ học sinh"
-   ],
-   "dung": 2,
-   "giaiThich": "Tiêu chí 14 là sử dụng ngoại ngữ hoặc tiếng dân tộc; Tiêu chí 15 là ứng dụng công nghệ thông tin, khai thác và sử dụng thiết bị công nghệ trong dạy học, giáo dục."
+   "giaiThich": "Khoản 4 Điều 13: nhà giáo sử dụng chuẩn nghề nghiệp để tự đánh giá phẩm chất, năng lực; xây dựng và thực hiện kế hoạch rèn luyện, bồi dưỡng, phát triển nghề nghiệp liên tục."
   },
   {
    "muc": "1.2.2",
    "mucDo": "Thông hiểu",
-   "hoi": "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông gồm bao nhiêu tiêu chuẩn và bao nhiêu tiêu chí?",
+   "hoi": "Trong Thông tư 30/2026/TT-BGDĐT, tiêu chuẩn về đạo đức được quy định như thế nào giữa các cấp học?",
    "pa": [
-    "Năm tiêu chuẩn, mười ba tiêu chí",
-    "Bốn tiêu chuẩn, mười lăm tiêu chí",
-    "Sáu tiêu chuẩn, mười lăm tiêu chí",
-    "Năm tiêu chuẩn, mười lăm tiêu chí"
-   ],
-   "dung": 3,
-   "giaiThich": "Thông tư 20/2018/TT-BGDĐT: 5 tiêu chuẩn (Tiêu chuẩn 1–5) và 15 tiêu chí (Tiêu chí 1–15)."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Thông hiểu",
-   "hoi": "Yêu cầu nào thuộc Tiêu chuẩn 1 \"Phẩm chất nhà giáo\" của chuẩn nghề nghiệp?",
-   "pa": [
-    "Nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ",
-    "Thực hiện xây dựng môi trường giáo dục an toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường",
-    "Tham gia tổ chức, thực hiện hoạt động phát triển mối quan hệ giữa nhà trường, gia đình, xã hội",
-    "Tuân thủ và rèn luyện đạo đức nhà giáo; chia sẻ kinh nghiệm, hỗ trợ đồng nghiệp trong rèn luyện đạo đức, tạo dựng phong cách nhà giáo"
-   ],
-   "dung": 3,
-   "giaiThich": "Tiêu chuẩn 1 yêu cầu tuân thủ các quy định và rèn luyện đạo đức nhà giáo; chia sẻ kinh nghiệm, hỗ trợ đồng nghiệp trong rèn luyện đạo đức và tạo dựng phong cách nhà giáo. Các phương án còn lại lần lượt là yêu cầu của Tiêu chuẩn 2, 3, 4."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Thông hiểu",
-   "hoi": "Yêu cầu \"nắm vững chuyên môn và thành thạo nghiệp vụ; thường xuyên cập nhật, nâng cao năng lực\" thuộc tiêu chuẩn nào?",
-   "pa": [
-    "Tiêu chuẩn 1. Phẩm chất nhà giáo",
-    "Tiêu chuẩn 3. Xây dựng môi trường giáo dục",
-    "Tiêu chuẩn 2. Phát triển chuyên môn, nghiệp vụ",
-    "Tiêu chuẩn 5. Sử dụng ngoại ngữ hoặc tiếng dân tộc, ứng dụng công nghệ thông tin"
-   ],
-   "dung": 2,
-   "giaiThich": "Đó là yêu cầu của Tiêu chuẩn 2, nhằm đáp ứng yêu cầu đổi mới giáo dục."
-  },
-  {
-   "muc": "1.2.2",
-   "mucDo": "Thông hiểu",
-   "hoi": "Tiêu chuẩn 4 yêu cầu giáo viên tham gia tổ chức, thực hiện hoạt động phát triển mối quan hệ nhà trường, gia đình, xã hội trong lĩnh vực nào?",
-   "pa": [
-    "Dạy học, kiểm tra đánh giá, tư vấn hỗ trợ học sinh",
-    "Dạy học, giáo dục đạo đức, lối sống cho học sinh",
-    "Xây dựng văn hoá nhà trường, phòng chống bạo lực học đường",
-    "Giáo dục đạo đức, lối sống và phát triển cộng đồng địa phương"
+    "Quy định riêng cho từng hạng chức danh",
+    "Dùng chung cho giáo viên tiểu học, THCS, THPT",
+    "Dùng chung cho tiểu học, THCS; riêng THPT",
+    "Quy định riêng cho từng cấp học"
    ],
    "dung": 1,
-   "giaiThich": "Tiêu chuẩn 4: tham gia tổ chức và thực hiện các hoạt động phát triển mối quan hệ giữa nhà trường, gia đình, xã hội trong dạy học, giáo dục đạo đức, lối sống cho học sinh."
+   "giaiThich": "Điều 6 quy định tiêu chuẩn đạo đức chung; Điều 7 (tiểu học), Điều 10 (THCS), Điều 13 (THPT) đều dẫn chiếu Điều 6. Tiêu chuẩn trình độ và năng lực mới được quy định riêng theo cấp và hạng."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chức danh giáo viên mỗi cấp học được chia thành những hạng nào?",
+   "pa": [
+    "Hạng II, hạng III, hạng IV",
+    "Hạng I và hạng II",
+    "Hạng I, hạng II, hạng III",
+    "Hạng I, hạng II, hạng III, hạng IV"
+   ],
+   "dung": 2,
+   "giaiThich": "Các Điều 3, 4, 5 quy định nhiệm vụ và các Điều 8–15 quy định tiêu chuẩn theo ba hạng: hạng III, hạng II, hạng I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, nhiệm vụ của giáo viên được quy định theo những căn cứ nào?",
+   "pa": [
+    "Theo cấp học và theo môn học",
+    "Theo hạng chức danh và theo thâm niên",
+    "Theo cấp học và theo hạng chức danh",
+    "Theo môn học và theo vị trí việc làm"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 3, 4, 5 lần lượt quy định nhiệm vụ của giáo viên tiểu học, THCS, THPT; trong mỗi điều chia theo hạng III, II, I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THCS dạy môn Khoa học tự nhiên đạt chuẩn khi có cử nhân đào tạo giáo viên ngành nào?",
+   "pa": [
+    "Khoa học tự nhiên, Vật lý, Hóa học hoặc Địa lý",
+    "Khoa học tự nhiên, Vật lý, Hóa học hoặc Sinh học",
+    "Khoa học tự nhiên, Sinh học hoặc Kỹ thuật nông nghiệp",
+    "Vật lý, Hóa học, Sinh học hoặc Công nghệ"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm b khoản 2 Điều 17: giáo viên dạy Khoa học tự nhiên có cử nhân ngành đào tạo giáo viên về Khoa học tự nhiên hoặc Vật lý hoặc Hóa học hoặc Sinh học (hoặc chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên dạy Giáo dục kinh tế và pháp luật (THPT) đạt chuẩn khi có cử nhân đào tạo giáo viên ngành nào?",
+   "pa": [
+    "Giáo dục Công dân hoặc Luật học",
+    "Giáo dục Công dân hoặc Lịch sử",
+    "Giáo dục Chính trị hoặc Kinh tế học",
+    "Giáo dục Công dân hoặc Giáo dục Chính trị"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm b khoản 3 Điều 17: cử nhân ngành đào tạo giáo viên về Giáo dục Công dân hoặc Giáo dục Chính trị (hoặc chuyên ngành phù hợp kèm chứng chỉ bồi dưỡng nghiệp vụ sư phạm)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, tiêu chuẩn trình độ đào tạo chung của giáo viên THPT hạng III là gì?",
+   "pa": [
+    "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
+    "Cao đẳng sư phạm phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
+    "Thạc sĩ ngành đào tạo giáo viên phù hợp, hoặc thạc sĩ chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
+    "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ chức danh nghề nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm a khoản 1 Điều 14: cử nhân trở lên ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ nghiệp vụ sư phạm. Thạc sĩ là yêu cầu của hạng I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng I phải có trình độ đào tạo tối thiểu nào?",
+   "pa": [
+    "Bằng cao đẳng sư phạm",
+    "Bằng thạc sĩ",
+    "Bằng tiến sĩ",
+    "Bằng cử nhân"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm a khoản 3 Điều 14: giáo viên THPT hạng I có bằng thạc sĩ trở lên (ngành đào tạo giáo viên phù hợp, hoặc chuyên ngành phù hợp kèm chứng chỉ nghiệp vụ sư phạm). Hạng II, III chỉ cần cử nhân."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chứng chỉ nào giáo viên THPT ở cả ba hạng đều phải có?",
+   "pa": [
+    "Chứng chỉ bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp",
+    "Chứng chỉ bồi dưỡng thường xuyên giáo viên THPT",
+    "Chứng chỉ ngoại ngữ, tin học theo vị trí việc làm",
+    "Chứng chỉ bồi dưỡng chuẩn nghề nghiệp giáo viên THPT"
+   ],
+   "dung": 3,
+   "giaiThich": "Điều 14 yêu cầu cả hạng III, II, I có chứng chỉ bồi dưỡng chuẩn nghề nghiệp giáo viên THPT. Chứng chỉ bồi dưỡng theo tiêu chuẩn chức danh là loại cũ, chỉ được coi là tương đương theo Điều 16."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, chứng chỉ bồi dưỡng chức danh nghề nghiệp cấp trước ngày nào được coi là tương đương chứng chỉ chuẩn nghề nghiệp?",
+   "pa": [
+    "31/12/2026",
+    "30/6/2026",
+    "14/4/2026",
+    "10/5/2026"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 1 Điều 16: chứng chỉ bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp cấp trước ngày 31/12/2026 được xác định tương đương chứng chỉ bồi dưỡng chuẩn nghề nghiệp. 14/4/2026 là ngày Thông tư có hiệu lực."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, người được tuyển dụng sau khi Thông tư có hiệu lực mà chưa có chứng chỉ phải bổ sung trong thời hạn nào?",
+   "pa": [
+    "12 tháng kể từ ngày được tuyển dụng, tiếp nhận",
+    "24 tháng kể từ ngày chương trình bồi dưỡng chuẩn có hiệu lực",
+    "12 tháng kể từ ngày chương trình bồi dưỡng chuẩn có hiệu lực",
+    "6 tháng kể từ ngày được tuyển dụng, tiếp nhận"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b khoản 3 Điều 16: phải có chứng chỉ bồi dưỡng chuẩn nghề nghiệp trong thời hạn 12 tháng kể từ ngày chương trình bồi dưỡng chuẩn nghề nghiệp có hiệu lực thi hành."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên được tuyển dụng trước ngày Thông tư có hiệu lực thì sao?",
+   "pa": [
+    "Phải có chứng chỉ bồi dưỡng chuẩn trước 31/12/2026",
+    "Không yêu cầu có chứng chỉ bồi dưỡng chuẩn nghề nghiệp",
+    "Phải có chứng chỉ bồi dưỡng chuẩn trong 12 tháng",
+    "Phải có chứng chỉ bồi dưỡng chuẩn khi xét thăng hạng"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 2 Điều 16: giáo viên được tuyển dụng, tiếp nhận trước ngày Thông tư có hiệu lực thì không yêu cầu đáp ứng tiêu chuẩn có chứng chỉ bồi dưỡng chuẩn nghề nghiệp."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Thông tư 30/2026/TT-BGDĐT về chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông có hiệu lực từ ngày nào?",
+   "pa": [
+    "07/9/2026",
+    "10/5/2026",
+    "01/01/2026",
+    "14/4/2026"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 20: hiệu lực từ 14/4/2026. 10/5/2026 là ngày Điều lệ trường (Thông tư 15/2026) có hiệu lực; 01/01/2026 là ngày Luật Nhà giáo có hiệu lực; 07/9/2026 là ngày Khung cơ cấu hệ thống giáo dục quốc dân mới có hiệu lực."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, việc đánh giá giáo viên theo Thông tư 20/2018 được tiếp tục đến khi nào?",
+   "pa": [
+    "Hết năm 2026",
+    "Ngày 14/4/2026",
+    "Hết năm học 2025–2026",
+    "Hết năm học 2026–2027"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 2 Điều 20: đánh giá giáo viên theo Thông tư 20/2018 (và hiệu trưởng theo Thông tư 14/2018) tiếp tục thực hiện cho đến hết năm học 2025–2026."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng III xây dựng được môi trường lớp học như thế nào?",
+   "pa": [
+    "Thân thiện, an toàn, khuyến khích học sinh chia sẻ, thể hiện cảm xúc",
+    "Dân chủ, đổi mới, sáng tạo, khuyến khích học sinh tự học",
+    "An toàn, lành mạnh, dân chủ, phòng chống bạo lực học đường",
+    "Thân thiện, dân chủ, an toàn vì sự phát triển của học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm e khoản 1 Điều 15 (hạng III): môi trường lớp học thân thiện, an toàn, khuyến khích học sinh chia sẻ và thể hiện cảm xúc. \"Thân thiện, dân chủ và an toàn\" là của hạng II; \"an toàn, lành mạnh, dân chủ\" là cách diễn đạt của chuẩn cũ."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng III có biện pháp giáo dục nào phù hợp với học sinh?",
+   "pa": [
+    "Kỷ luật nghiêm minh",
+    "Khen thưởng tích cực",
+    "Kỷ luật tích cực",
+    "Tự quản tích cực"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm e khoản 1 Điều 15: có biện pháp giáo dục kỷ luật tích cực phù hợp với học sinh."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng III tạo dựng mối quan hệ thế nào với cha mẹ học sinh?",
+   "pa": [
+    "Thân thiện, dân chủ",
+    "Cởi mở, chia sẻ",
+    "Chặt chẽ, hợp tác",
+    "Lành mạnh, tin tưởng"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm g khoản 1 Điều 15: tạo dựng mối quan hệ lành mạnh, tin tưởng với cha mẹ hoặc người giám hộ của học sinh. \"Chặt chẽ\" là yêu cầu của hạng II (quan hệ nhà trường, gia đình, xã hội)."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, yêu cầu ngoại ngữ, công nghệ đối với giáo viên THPT hạng III là gì?",
+   "pa": [
+    "Ứng dụng chuyển đổi số; khai thác học liệu số trong giảng dạy, sinh hoạt chuyên môn",
+    "Ứng dụng CNTT, công nghệ số; dùng ngoại ngữ hoặc tiếng dân tộc theo vị trí việc làm",
+    "Ứng dụng CNTT, công nghệ số; dùng ngoại ngữ hoặc tiếng dân tộc theo hạng chức danh",
+    "Hỗ trợ đồng nghiệp ứng dụng chuyển đổi số và khai thác học liệu số"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm h khoản 1 Điều 15: ứng dụng được CNTT, công nghệ số; sử dụng được ngoại ngữ hoặc tiếng dân tộc thiểu số theo yêu cầu vị trí việc làm. \"Ứng dụng chuyển đổi số, khai thác học liệu số\" là nhiệm vụ hạng II; \"hỗ trợ đồng nghiệp\" là nhiệm vụ hạng I."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng II cần thành tích thi đua, danh hiệu ở cấp nào trở lên?",
+   "pa": [
+    "Cấp cơ sở hoặc cấp trường",
+    "Cấp tỉnh",
+    "Cấp huyện",
+    "Cấp bộ, ngành"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm i khoản 2 Điều 15: chiến sĩ thi đua cơ sở, hoặc bằng khen, giấy khen từ cấp cơ sở, hoặc giáo viên dạy giỏi, chủ nhiệm lớp giỏi từ cấp trường trở lên. Hạng I yêu cầu từ cấp tỉnh."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng I làm báo cáo viên, dạy minh họa ở lớp tập huấn từ cấp nào trở lên?",
+   "pa": [
+    "Cấp xã",
+    "Cấp trường",
+    "Cấp tỉnh",
+    "Cấp quốc gia"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b khoản 3 Điều 5: hạng I làm báo cáo viên, chia sẻ kinh nghiệm hoặc dạy minh họa ở các lớp tập huấn từ cấp tỉnh trở lên hoặc dạy học trên truyền hình. Hạng II làm việc này từ cấp trường."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, giáo viên THPT hạng II tham gia ban giám khảo hội thi giáo viên giỏi từ cấp nào?",
+   "pa": [
+    "Cấp trường trở lên",
+    "Cấp tỉnh trở lên",
+    "Cấp quốc gia",
+    "Cấp huyện trở lên"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm d khoản 2 Điều 5: tham gia ban giám khảo hội thi giáo viên dạy giỏi hoặc giáo viên chủ nhiệm lớp giỏi cấp trường trở lên."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, nhiệm vụ theo hạng được giáo viên thực hiện từ khi nào?",
+   "pa": [
+    "Sau khi đủ thời gian giữ hạng thấp hơn liền kề",
+    "Sau khi được đánh giá đạt chuẩn cuối năm học",
+    "Sau khi có chứng chỉ bồi dưỡng chuẩn nghề nghiệp",
+    "Sau khi được bổ nhiệm chức danh ở hạng tương ứng"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 18: nhiệm vụ theo từng hạng là công việc giáo viên thực hiện sau khi được bổ nhiệm chức danh ở hạng tương ứng và trong suốt thời gian giữ hạng nếu được hiệu trưởng phân công."
+  },
+  {
+   "muc": "1.2.2",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026, người đứng đầu cơ sở giáo dục phổ thông căn cứ chuẩn nghề nghiệp để làm gì?",
+   "pa": [
+    "Xếp lương, nâng ngạch và đề nghị khen thưởng giáo viên",
+    "Phân công, giao nhiệm vụ và đánh giá mức độ hoàn thành nhiệm vụ",
+    "Tuyển dụng, điều động và biệt phái giáo viên",
+    "Bổ nhiệm, miễn nhiệm tổ trưởng chuyên môn"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm a khoản 2 Điều 19: bố trí, phân công, giao nhiệm vụ và đánh giá mức độ hoàn thành nhiệm vụ theo vị trí việc làm; điểm b, c là kế hoạch đào tạo, bồi dưỡng và tham mưu phát triển đội ngũ."
   }
  ]
 }

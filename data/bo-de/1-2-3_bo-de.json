@@ -1,7 +1,7 @@
 {
  "id": "1-2-3_bo-de",
  "ten": "Phát triển nghề nghiệp giáo viên phổ thông",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "1.2.3",
@@ -109,16 +109,16 @@
   },
   {
    "muc": "1.2.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Trong phát triển nghề nghiệp, giáo viên cần đảm bảo phát triển đầy đủ những gì?",
+   "mucDo": "Thông hiểu",
+   "hoi": "Trong phát triển nghề nghiệp, giáo viên cần bảo đảm phát triển đầy đủ những gì?",
    "pa": [
-    "Nhiệm vụ và quyền hạn nhà giáo theo Luật Giáo dục 2019",
-    "Các nhiệm vụ của giáo viên theo Điều lệ trường năm 2020",
-    "Kỹ năng cập nhật và sức khỏe theo Điều 67 Luật Giáo dục",
-    "Phẩm chất, năng lực, các tiêu chí trong Chuẩn nghề nghiệp"
+    "Các nhiệm vụ của giáo viên theo Điều lệ trường",
+    "Phẩm chất, năng lực, các tiêu chuẩn trong Chuẩn nghề nghiệp",
+    "Trình độ chuẩn được đào tạo theo Luật Nhà giáo",
+    "Nghĩa vụ và quyền của nhà giáo theo Luật Nhà giáo"
    ],
-   "dung": 3,
-   "giaiThich": "Tài liệu ghi: giáo viên cần đảm bảo phát triển đầy đủ phẩm chất, năng lực và các tiêu chí trong Chuẩn nghề nghiệp. \"Nhiệm vụ, quyền hạn\" là nội dung của Luật Giáo dục 2019 và Điều lệ trường; \"kỹ năng cập nhật, sức khỏe\" là yêu cầu của Điều 67 Luật Giáo dục 2019 (mục 1.2.1)."
+   "dung": 1,
+   "giaiThich": "Phát triển nghề nghiệp hướng tới phát triển đầy đủ phẩm chất, năng lực theo các tiêu chuẩn trong Chuẩn nghề nghiệp giáo viên. Các phương án khác là quy định về nghĩa vụ, nhiệm vụ hay trình độ, không phải đích của phát triển nghề nghiệp."
   },
   {
    "muc": "1.2.3",
@@ -177,13 +177,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Phát triển nghề nghiệp giáo viên phổ thông hiện nay cần đáp ứng yêu cầu nào?",
    "pa": [
-    "Phát triển đầy đủ các tiêu chuẩn, tiêu chí về phẩm chất, năng lực trong Chuẩn nghề nghiệp giáo viên",
-    "Phát triển đầy đủ các tiêu chuẩn, tiêu chí về chuyên môn trong Chuẩn nghề nghiệp giáo viên",
+    "Phát triển đầy đủ các tiêu chuẩn về phẩm chất, năng lực trong Chuẩn nghề nghiệp giáo viên",
+    "Phát triển đầy đủ các tiêu chuẩn về chuyên môn trong Chuẩn nghề nghiệp giáo viên",
     "Phát triển một số phẩm chất, năng lực trọng tâm trong nhân cách giáo viên",
     "Phát triển năng lực dạy học và giáo dục theo yêu cầu của từng cấp học"
    ],
    "dung": 0,
-   "giaiThich": "Có hai yêu cầu: đảm bảo phát triển đầy đủ phẩm chất, năng lực của giáo viên, và đảm bảo phát triển đầy đủ các tiêu chuẩn, tiêu chí về phẩm chất, năng lực trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
+   "giaiThich": "Có hai yêu cầu: đảm bảo phát triển đầy đủ phẩm chất, năng lực của giáo viên, và đảm bảo phát triển đầy đủ các tiêu chuẩn về phẩm chất, năng lực trong Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông."
   },
   {
    "muc": "1.2.3",
@@ -379,6 +379,58 @@
    ],
    "dung": 3,
    "giaiThich": "Đó là sử dụng các thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là mạng Internet) hỗ trợ các hoạt động học tập, tập huấn nhằm đổi mới nội dung, phương pháp, hình thức tổ chức tập huấn."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, chương trình đào tạo, bồi dưỡng nhà giáo KHÔNG gồm loại nào?",
+   "pa": [
+    "Đào tạo đáp ứng trình độ chuẩn",
+    "Bồi dưỡng theo nguyện vọng cá nhân",
+    "Bồi dưỡng thường xuyên",
+    "Bồi dưỡng theo chuẩn nghề nghiệp"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 29 gồm: đào tạo đáp ứng trình độ chuẩn, nâng cao trình độ; bồi dưỡng theo chuẩn nghề nghiệp; bồi dưỡng theo tiêu chuẩn, chức danh, chức vụ lãnh đạo, quản lý; bồi dưỡng thường xuyên."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, khi tham gia đào tạo, bồi dưỡng, nhà giáo có trách nhiệm ý thức về điều gì?",
+   "pa": [
+    "Tự học, học tập suốt đời, phát triển nghề nghiệp liên tục",
+    "Tự học, nghiên cứu khoa học, chuyển giao công nghệ",
+    "Tự học, tự bồi dưỡng, đổi mới phương pháp dạy học",
+    "Học tập suốt đời, nâng cao trình độ lý luận chính trị"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm c khoản 1 Điều 30: có ý thức tự học, học tập suốt đời, phát triển nghề nghiệp liên tục."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, thời gian tham gia đào tạo, bồi dưỡng theo chương trình quy định được tính thế nào?",
+   "pa": [
+    "Tính vào thời gian nghỉ hè hằng năm",
+    "Tính vào thời gian giữ hạng chức danh",
+    "Không tính vào thời gian công tác",
+    "Tính vào thời gian công tác liên tục"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm a khoản 2 Điều 30: thời gian tham gia đào tạo, bồi dưỡng theo chương trình tại khoản 1 Điều 29 được tính vào thời gian công tác liên tục của nhà giáo."
+  },
+  {
+   "muc": "1.2.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Nhà giáo 2025, nội dung đánh giá định kỳ đối với nhà giáo dựa trên cơ sở nào?",
+   "pa": [
+    "Kết quả học tập của học sinh lớp nhà giáo phụ trách",
+    "Chuẩn nghề nghiệp nhà giáo và quy định pháp luật liên quan",
+    "Ý kiến nhận xét của tổ chuyên môn và cha mẹ học sinh",
+    "Số tiết dạy và số giờ bồi dưỡng thường xuyên"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 2 Điều 22: nội dung đánh giá đối với nhà giáo theo chuẩn nghề nghiệp nhà giáo và quy định khác của pháp luật có liên quan; khoản 1: đánh giá định kỳ theo năm hoặc năm học."
   }
  ]
 }

@@ -1,33 +1,33 @@
 {
  "id": "1-2-1_bo-de",
  "ten": "Yêu cầu đối với nhân cách giáo viên",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "1.2.1",
    "mucDo": "Nhận biết",
-   "hoi": "Yêu cầu nhà giáo phải có phẩm chất, tư tưởng, đạo đức tốt, đáp ứng chuẩn nghề nghiệp được quy định tại đâu?",
+   "hoi": "Theo Luật Nhà giáo 2025, quy định về đạo đức nhà giáo gồm những gì?",
    "pa": [
-    "Điều 57 Luật Giáo dục 2019",
-    "Thông tư 20/2018/TT-BGDĐT",
-    "Điều lệ trường trung học 2020",
-    "Điều 67 Luật Giáo dục 2019"
+    "Quy tắc ứng xử với người học, đồng nghiệp, cán bộ quản lý, cộng đồng",
+    "Quy tắc ứng xử với người học, đồng nghiệp, gia đình người học, nhà trường",
+    "Quy tắc ứng xử với người học, đồng nghiệp, gia đình người học, cộng đồng",
+    "Chuẩn mực đạo đức với người học, đồng nghiệp, gia đình người học, xã hội"
    ],
-   "dung": 3,
-   "giaiThich": "Tài liệu ghi rõ: Điều 67 Luật Giáo dục 2019 quy định nhà giáo phải có phẩm chất, tư tưởng, đạo đức tốt, đáp ứng chuẩn nghề nghiệp, có kỹ năng cập nhật và bảo đảm sức khỏe. \"Thông tư 20/2018/TT-BGDĐT\" là văn bản ban hành chuẩn nghề nghiệp (mục 1.2.2); \"Điều lệ trường trung học 2020\" quy định nhiệm vụ cụ thể của giáo viên THCS, THPT (mục nhiệm vụ, quyền hạn); \"Điều 57\" sai số điều."
+   "dung": 2,
+   "giaiThich": "Khoản 1 Điều 10: quy định về đạo đức nhà giáo gồm các quy tắc ứng xử của nhà giáo trong mối quan hệ với người học, đồng nghiệp, gia đình người học và cộng đồng."
   },
   {
    "muc": "1.2.1",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Điều 67 Luật Giáo dục 2019, ngoài phẩm chất, tư tưởng, đạo đức tốt và đáp ứng chuẩn nghề nghiệp, nhà giáo còn phải",
+   "hoi": "Theo Luật Nhà giáo 2025, ai ban hành quy tắc ứng xử của nhà giáo?",
    "pa": [
-    "sử dụng ngoại ngữ và ứng dụng công nghệ thông tin",
-    "có bằng cử nhân và chứng chỉ nghiệp vụ sư phạm",
-    "có kỹ năng cập nhật và bảo đảm sức khỏe",
-    "không ngừng học tập, đổi mới phương pháp giảng dạy"
+    "Bộ trưởng Bộ Giáo dục và Đào tạo",
+    "Chính phủ",
+    "Hiệu trưởng cơ sở giáo dục",
+    "Thủ tướng Chính phủ"
    ],
-   "dung": 2,
-   "giaiThich": "Điều 67 Luật Giáo dục 2019 liệt kê: phẩm chất, tư tưởng, đạo đức tốt; đáp ứng chuẩn nghề nghiệp; có kỹ năng cập nhật; bảo đảm sức khỏe. \"Bằng cử nhân và chứng chỉ nghiệp vụ sư phạm\" là yêu cầu về trình độ đào tạo (mục 1.2.2); \"không ngừng học tập, đổi mới phương pháp giảng dạy\" là nhiệm vụ chung của giáo viên theo Luật Giáo dục 2019; \"ngoại ngữ, công nghệ thông tin\" thuộc Tiêu chuẩn 5 của chuẩn nghề nghiệp."
+   "dung": 0,
+   "giaiThich": "Khoản 2 Điều 10: Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy tắc ứng xử của nhà giáo."
   },
   {
    "muc": "1.2.1",
@@ -344,41 +344,41 @@
   {
    "muc": "1.2.1",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Điều 67 Luật Giáo dục 2019, nhà giáo phải bảo đảm điều gì theo yêu cầu nghề nghiệp?",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, cùng với đánh giá đúng thực chất năng lực học sinh, giáo viên phải chống điều gì?",
    "pa": [
-    "Trình độ ngoại ngữ",
-    "Sức khoẻ",
-    "Kĩ năng sống",
-    "Năng lực nghiên cứu"
-   ],
-   "dung": 1,
-   "giaiThich": "Điều 67 Luật Giáo dục 2019 nêu tiêu chuẩn: phẩm chất, tư tưởng, đạo đức tốt; đáp ứng chuẩn nghề nghiệp theo vị trí việc làm; có kĩ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ; bảo đảm sức khoẻ theo yêu cầu nghề nghiệp."
-  },
-  {
-   "muc": "1.2.1",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Điều 67 Luật Giáo dục 2019, chuẩn nghề nghiệp mà nhà giáo phải đáp ứng được xác định theo căn cứ nào?",
-   "pa": [
-    "Vị trí việc làm",
-    "Cấp học giảng dạy",
-    "Hạng chức danh nghề nghiệp",
-    "Trình độ đào tạo"
-   ],
-   "dung": 0,
-   "giaiThich": "Điều 67 Luật Giáo dục 2019: đáp ứng chuẩn nghề nghiệp theo vị trí việc làm."
-  },
-  {
-   "muc": "1.2.1",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Điều 67 Luật Giáo dục 2019, nhà giáo phải có kĩ năng gì?",
-   "pa": [
-    "Cập nhật, nâng cao phẩm chất đạo đức, chính trị",
-    "Nghiên cứu, nâng cao năng lực chuyên môn, nghiệp vụ",
-    "Cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ",
-    "Cập nhật, đổi mới phương pháp giảng dạy, giáo dục"
+    "Gian lận thi cử",
+    "Bạo lực học đường",
+    "Bệnh thành tích",
+    "Dạy thêm tràn lan"
    ],
    "dung": 2,
-   "giaiThich": "Điều 67 nêu \"có kĩ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ\"."
+   "giaiThich": "Khoản 2 Điều 6 Thông tư 30/2026: công bằng trong giảng dạy và giáo dục, đánh giá đúng thực chất năng lực của học sinh, chống bệnh thành tích."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tiêu chuẩn đạo đức trong Thông tư 30/2026/TT-BGDĐT, giáo viên cần có lòng gì đối với học sinh?",
+   "pa": [
+    "Yêu thương, bao dung, nghiêm khắc",
+    "Nhân ái, bao dung, độ lượng",
+    "Nhân ái, bao dung, thấu cảm",
+    "Nhân ái, kiên nhẫn, độ lượng"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 6: có lòng nhân ái, bao dung, độ lượng, tôn trọng và đối xử công bằng, đúng mực đối với học sinh."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên thường xuyên trau dồi đạo đức và nêu cao điều gì?",
+   "pa": [
+    "Tinh thần trách nhiệm",
+    "Tinh thần đoàn kết",
+    "Tinh thần sáng tạo",
+    "Tinh thần tự học"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 3 Điều 6: thường xuyên trau dồi đạo đức, nêu cao tinh thần trách nhiệm; gương mẫu trước học sinh."
   },
   {
    "muc": "1.2.1",
@@ -548,6 +548,45 @@
    ],
    "dung": 2,
    "giaiThich": "Thiết kế kế hoạch dạy học và giáo dục học sinh thuộc nhóm năng lực tổ chức dạy học và giáo dục; ba ý còn lại thuộc nhóm nghiên cứu khoa học sư phạm ứng dụng."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, thái độ của giáo viên với nghề và công việc được yêu cầu thế nào?",
+   "pa": [
+    "Tâm huyết với nghề, kỷ luật trong công việc",
+    "Gắn bó với nghề, sáng tạo trong công việc",
+    "Tâm huyết với nghề, tận tụy với công việc",
+    "Yêu nghề, mến trẻ, tận tâm với công việc"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 2 Điều 6 Thông tư 30/2026: tâm huyết với nghề, tận tụy với công việc."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Tiêu chuẩn đạo đức tại Điều 6 Thông tư 30/2026/TT-BGDĐT áp dụng cho ai?",
+   "pa": [
+    "Riêng cho từng cấp tiểu học, THCS, THPT",
+    "Chung cho tiểu học, THCS; riêng cho THPT",
+    "Riêng cho từng hạng I, hạng II, hạng III",
+    "Chung cho giáo viên tiểu học, THCS và THPT"
+   ],
+   "dung": 3,
+   "giaiThich": "Điều 6 quy định chung tiêu chuẩn đạo đức cho giáo viên tiểu học, THCS, THPT; các Điều 7, 10, 13 chỉ dẫn chiếu lại Điều 6."
+  },
+  {
+   "muc": "1.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên thực hiện quy tắc ứng xử của nhà giáo và tuân thủ gì?",
+   "pa": [
+    "Nội quy, quy chế của cơ sở giáo dục phổ thông",
+    "Điều lệ của tổ chức công đoàn nhà trường",
+    "Quy định của cơ quan quản lý giáo dục cấp trên",
+    "Kế hoạch giáo dục của tổ chuyên môn"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 4 Điều 6: thực hiện quy tắc ứng xử của nhà giáo và tuân thủ nội quy, quy chế của cơ sở giáo dục phổ thông và các tiêu chuẩn đạo đức nghề nghiệp khác."
   }
  ]
 }
