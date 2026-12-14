@@ -58,7 +58,7 @@
   {
    "muc": "3.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Giai đoạn giáo dục cơ bản gồm các lớp nào và thực hiện nội dung giáo dục gì?",
+   "hoi": "Điền vào chỗ trống: \"Giai đoạn giáo dục cơ bản gồm (1)……; thực hiện (2)……\"",
    "pa": [
     "Từ lớp 1 đến lớp 9; nội dung giáo dục phân hoá",
     "Từ lớp 1 đến lớp 12; nội dung giáo dục toàn diện và tích hợp",
@@ -71,7 +71,7 @@
   {
    "muc": "3.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Giai đoạn giáo dục định hướng nghề nghiệp gồm các lớp nào và thực hiện nội dung giáo dục gì?",
+   "hoi": "Điền vào chỗ trống: \"Giai đoạn giáo dục định hướng nghề nghiệp gồm (1)……; thực hiện (2)……\"",
    "pa": [
     "Từ lớp 10 đến lớp 12; nội dung giáo dục toàn diện và tích hợp",
     "Từ lớp 10 đến lớp 12; nội dung giáo dục phân hoá",

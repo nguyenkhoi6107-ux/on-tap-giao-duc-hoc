@@ -526,7 +526,7 @@
   {
    "muc": "3.2.3",
    "mucDo": "Nhận biết",
-   "hoi": "Phương pháp tổ chức dự án tiến hành theo mấy giai đoạn và là những giai đoạn nào?",
+   "hoi": "Điền vào chỗ trống: \"Phương pháp tổ chức dự án tiến hành theo (1)…… giai đoạn, gồm: (2)……\"",
    "pa": [
     "Ba giai đoạn: chuẩn bị dự án; thực hiện dự án; báo cáo và đánh giá dự án",
     "Ba giai đoạn: lập kế hoạch dự án; thực hiện dự án; báo cáo và đánh giá dự án",
