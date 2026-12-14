@@ -110,7 +110,7 @@
   {
    "muc": "3.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Ở cấp tiểu học, môn Ngoại ngữ 1 là môn bắt buộc từ lớp nào?",
+   "hoi": "Theo Chương trình GDPT 2018 (Thông tư 32/2018/TT-BGDĐT), ở cấp tiểu học, Ngoại ngữ 1 là môn bắt buộc từ lớp nào?",
    "pa": [
     "Lớp 1",
     "Lớp 2",
@@ -118,7 +118,7 @@
     "Lớp 3"
    ],
    "dung": 3,
-   "giaiThich": "Ngoại ngữ 1 là môn bắt buộc ở lớp 3, 4, 5; ở lớp 1, 2 là môn học tự chọn."
+   "giaiThich": "Ngoại ngữ 1 là môn bắt buộc ở lớp 3, 4, 5; ở lớp 1, 2 là môn học tự chọn. Lưu ý điểm mới: Thông tư 101/2026/TT-BGDĐT (hiệu lực 15/01/2027) sửa CT GDPT 2018: lớp chọn tiếng Anh làm Ngoại ngữ 1 thì học bắt buộc từ lớp 1; lớp chọn ngoại ngữ khác vẫn bắt buộc từ lớp 3, tự chọn ở lớp 1, 2."
   },
   {
    "muc": "3.2.2",
@@ -175,7 +175,7 @@
   {
    "muc": "3.2.2",
    "mucDo": "Nhận biết",
-   "hoi": "Các môn học tự chọn của cấp tiểu học 2018 là gì?",
+   "hoi": "Theo Chương trình GDPT 2018 (Thông tư 32/2018/TT-BGDĐT), các môn học tự chọn của cấp tiểu học là gì?",
    "pa": [
     "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Ngoại ngữ 1 (lớp 1, 2)",
     "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Ngoại ngữ 2 (lớp 1, 2)",
@@ -183,7 +183,7 @@
     "Ngoại ngữ 1 (lớp 3, 4, 5) và Tin học (lớp 1, 2)"
    ],
    "dung": 0,
-   "giaiThich": "Tự chọn ở tiểu học (nơi đủ điều kiện và phụ huynh có nguyện vọng): Tiếng dân tộc thiểu số (lớp 1–5) và Ngoại ngữ 1 (lớp 1, 2)."
+   "giaiThich": "Tự chọn ở tiểu học (nơi đủ điều kiện và phụ huynh có nguyện vọng): Tiếng dân tộc thiểu số (lớp 1–5) và Ngoại ngữ 1 (lớp 1, 2). Lưu ý điểm mới: Thông tư 101/2026/TT-BGDĐT (hiệu lực 15/01/2027) sửa CT GDPT 2018: lớp chọn tiếng Anh làm Ngoại ngữ 1 thì học bắt buộc từ lớp 1; lớp chọn ngoại ngữ khác vẫn bắt buộc từ lớp 3, tự chọn ở lớp 1, 2."
   },
   {
    "muc": "3.2.2",
