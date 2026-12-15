@@ -191,12 +191,12 @@
    "hoi": "Chất lượng nguồn nhân lực gắn với “sản phẩm thặng dư” là trình độ được giáo dục về những mặt nào?",
    "pa": [
     "Thể lực, trí lực, tâm lực",
-    "Trí lực, tâm lực, tay nghề",
-    "Thể lực, trí lực, kĩ năng",
-    "Đạo đức, trí tuệ, thể chất"
+    "Thể lực, tay nghề, kĩ năng",
+    "Đạo đức, trí lực, kĩ năng",
+    "Đạo đức, tay nghề, tâm lực"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu: chất lượng nguồn nhân lực là “trình độ được giáo dục về thể lực, trí lực, tâm lực”. “Đạo đức, trí tuệ, thể chất” là các mặt trong mục tiêu giáo dục phổ thông."
+   "giaiThich": "Tài liệu: chất lượng nguồn nhân lực là “trình độ được giáo dục về thể lực, trí lực, tâm lực”. Các phương án nhiễu thay một số ý: “Đạo đức” thay cho “Thể lực” (thuộc các mặt trong mục tiêu giáo dục phổ thông); “tay nghề” thay cho “trí lực”; “kĩ năng” thay cho “tâm lực”."
   },
   {
    "muc": "2.2.1",
@@ -269,12 +269,12 @@
    "hoi": "Theo Luật Giáo dục 2019, nền giáo dục xã hội chủ nghĩa Việt Nam có những tính chất nào?",
    "pa": [
     "Tính nhân dân, dân tộc, khoa học, hiện đại",
-    "Tính dân tộc, khoa học, đại chúng, hiện đại",
-    "Tính nhân văn, dân tộc, khoa học, hiện đại",
-    "Tính nhân dân, dân chủ, khoa học, hiện đại"
+    "Tính nhân dân, dân chủ, đại chúng, hiện đại",
+    "Tính nhân văn, dân tộc, đại chúng, tiên tiến",
+    "Tính nhân văn, dân chủ, khoa học, tiên tiến"
    ],
    "dung": 0,
-   "giaiThich": "Điều 3 Luật Giáo dục 2019: “có tính nhân dân, dân tộc, khoa học, hiện đại”. Các phương án khác thay một tính chất bằng dân chủ, nhân văn, đại chúng."
+   "giaiThich": "Điều 3 Luật Giáo dục 2019: “có tính nhân dân, dân tộc, khoa học, hiện đại”. Các phương án nhiễu thay một số ý: “nhân văn” thay cho “nhân dân”; “dân chủ” thay cho “dân tộc”; “đại chúng” thay cho “khoa học”; “tiên tiến” thay cho “hiện đại”."
   },
   {
    "muc": "2.2.1",
@@ -282,12 +282,12 @@
    "hoi": "Trong chức năng văn hoá – xã hội, tài liệu xác định một quốc gia giàu mạnh có những gì?",
    "pa": [
     "Kinh tế vững mạnh, quốc phòng vững chắc, chính trị ổn định, dân trí cao",
-    "Nguồn nhân lực dồi dào, tài nguyên phong phú, chính trị bền vững",
+    "Nguồn nhân lực dồi dào, khoa học công nghệ tiên tiến, chính trị ổn định, văn hoá đậm đà bản sắc dân tộc",
     "Kinh tế vững mạnh, khoa học công nghệ tiên tiến, chính trị bền vững, dân trí cao",
-    "Kinh tế vững mạnh, khoa học tiên tiến, văn hoá đậm đà bản sắc dân tộc"
+    "Nguồn nhân lực dồi dào, quốc phòng vững chắc, chính trị bền vững, văn hoá đậm đà bản sắc dân tộc"
    ],
    "dung": 2,
-   "giaiThich": "Tài liệu: quốc gia giàu mạnh là quốc gia có nền kinh tế vững mạnh, khoa học công nghệ tiên tiến, chính trị bền vững và trình độ dân trí cao. Các phương án khác thay yếu tố."
+   "giaiThich": "Tài liệu: quốc gia giàu mạnh là quốc gia có nền kinh tế vững mạnh, khoa học công nghệ tiên tiến, chính trị bền vững và trình độ dân trí cao. Các phương án nhiễu thay một số ý: “Nguồn nhân lực dồi dào” thay cho “Kinh tế vững mạnh”; “quốc phòng vững chắc” thay cho “khoa học công nghệ tiên tiến”; “chính trị ổn định” thay cho “chính trị bền vững”; “văn hoá đậm đà bản sắc dân tộc” thay cho “dân trí cao”."
   },
   {
    "muc": "2.2.1",

@@ -412,12 +412,12 @@
    "hoi": "Theo Luật Giáo dục 2019, ngoài đạo đức, tri thức…, con người Việt Nam cần có những gì?",
    "pa": [
     "Phẩm chất, năng lực và ý thức công dân",
-    "Năng lực, kĩ năng và ý thức công dân",
-    "Phẩm chất, kĩ năng sống và ý thức pháp luật",
-    "Phẩm chất, năng lực và trách nhiệm công dân"
+    "Phẩm chất, bản lĩnh và trách nhiệm công dân",
+    "Kĩ năng sống, năng lực và trách nhiệm công dân",
+    "Kĩ năng sống, bản lĩnh và ý thức công dân"
    ],
    "dung": 0,
-   "giaiThich": "Luật Giáo dục 2019: “có phẩm chất, năng lực và ý thức công dân”. “Trách nhiệm công dân” xuất hiện trong mục tiêu giáo dục phổ thông."
+   "giaiThich": "Luật Giáo dục 2019: “có phẩm chất, năng lực và ý thức công dân”. Các phương án nhiễu thay một số ý: “Kĩ năng sống” thay cho “Phẩm chất”; “bản lĩnh” thay cho “năng lực”; “trách nhiệm” thay cho “ý thức” (“trách nhiệm công dân” xuất hiện trong mục tiêu giáo dục phổ thông)."
   },
   {
    "muc": "2.3.1",
@@ -450,13 +450,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo CT GDPT 2018 (Bộ GD&ĐT), các phẩm chất chủ yếu cần hình thành cho học sinh gồm những gì?",
    "pa": [
-    "Yêu nước, đoàn kết, chăm chỉ, trung thực và trách nhiệm",
-    "Yêu nước, nhân ái, tự chủ, trung thực và trách nhiệm",
-    "Yêu nước, nhân ái, chăm chỉ, trung thực và kỉ luật",
+    "Yêu nước, nhân ái, tự chủ, khiêm tốn và trách nhiệm",
+    "Yêu nước, đoàn kết, chăm chỉ, khiêm tốn và kỉ luật",
+    "Yêu nước, đoàn kết, tự chủ, trung thực và kỉ luật",
     "Yêu nước, nhân ái, chăm chỉ, trung thực và trách nhiệm"
    ],
    "dung": 3,
-   "giaiThich": "CT GDPT 2018: các phẩm chất chủ yếu là yêu nước, nhân ái, chăm chỉ, trung thực và trách nhiệm. “Tự chủ” thuộc năng lực tự chủ và tự học."
+   "giaiThich": "CT GDPT 2018: các phẩm chất chủ yếu là yêu nước, nhân ái, chăm chỉ, trung thực và trách nhiệm. Các phương án nhiễu thay một số ý: “đoàn kết” thay cho “nhân ái”; “tự chủ” thay cho “chăm chỉ” (thuộc năng lực tự chủ và tự học); “khiêm tốn” thay cho “trung thực”; “kỉ luật” thay cho “trách nhiệm”."
   },
   {
    "muc": "2.3.1",
@@ -529,12 +529,12 @@
    "hoi": "Theo CT GDPT 2018, các năng lực chung cốt lõi cho học sinh gồm những gì?",
    "pa": [
     "Tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học, giao tiếp và ngôn ngữ, tư duy và sáng tạo",
     "Tự chủ và trách nhiệm, giao tiếp và hợp tác, tư duy và sáng tạo",
-    "Tự chủ và tự học, giao tiếp và hợp tác, tính toán và công nghệ",
-    "Tự học và tự chủ, giao tiếp và ngôn ngữ, giải quyết vấn đề và sáng tạo"
+    "Tự chủ và trách nhiệm, giao tiếp và ngôn ngữ, giải quyết vấn đề và sáng tạo"
    ],
    "dung": 0,
-   "giaiThich": "CT GDPT 2018: năng lực chung cốt lõi gồm tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo. Các phương án khác thay một vế."
+   "giaiThich": "CT GDPT 2018: năng lực chung cốt lõi gồm tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo. Các phương án nhiễu thay một số ý: “trách nhiệm” thay cho “tự học”; “ngôn ngữ” thay cho “hợp tác”; “tư duy” thay cho “giải quyết vấn đề”."
   },
   {
    "muc": "2.3.1",

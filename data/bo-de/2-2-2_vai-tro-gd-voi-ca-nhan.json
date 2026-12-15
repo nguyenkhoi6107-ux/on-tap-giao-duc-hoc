@@ -86,13 +86,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Vai trò định hướng thể hiện ở việc nhà giáo dục phải xác định mục đích, mục tiêu ở những cấp nào?",
    "pa": [
-    "Hệ thống GD quốc dân, từng địa phương, từng cơ sở và từng lớp học",
-    "Hệ thống GD quốc dân, từng cấp quản lí giáo dục và từng trường học",
+    "Hệ thống GD quốc dân, từng địa phương, cơ sở, môn học và từng hoạt động",
+    "Từng cấp quản lí giáo dục, từng bậc học, cấp học, môn học và từng tiết học",
     "Hệ thống GD quốc dân, từng bậc học, cấp học, trường học và từng hoạt động",
-    "Từng bậc học, cấp học, từng môn học, từng bài học và từng tiết học"
+    "Từng cấp quản lí giáo dục, từng địa phương, cơ sở, trường học và từng tiết học"
    ],
    "dung": 2,
-   "giaiThich": "Tài liệu: mục đích, mục tiêu bao gồm mục đích giáo dục của hệ thống giáo dục quốc dân, mục tiêu của từng bậc học, cấp học, trường học và từng hoạt động giáo dục cụ thể. Các phương án khác thay hoặc bỏ cấp."
+   "giaiThich": "Tài liệu: mục đích, mục tiêu bao gồm mục đích giáo dục của hệ thống giáo dục quốc dân, mục tiêu của từng bậc học, cấp học, trường học và từng hoạt động giáo dục cụ thể. Các phương án nhiễu thay một số ý: “Từng cấp quản lí giáo dục” thay cho “Hệ thống GD quốc dân”; “địa phương, cơ sở” thay cho “bậc học, cấp học”; “môn học” thay cho “trường học”; “tiết học” thay cho “hoạt động”."
   },
   {
    "muc": "2.2.2",
@@ -190,13 +190,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo tài liệu, công tác giáo dục xã hội hướng tới xây dựng gia đình là một mái ấm như thế nào?",
    "pa": [
-    "No ấm, dân chủ, bình đẳng, văn minh",
+    "No ấm, dân chủ, văn minh, hạnh phúc",
     "No ấm, bình đẳng, tiến bộ, hạnh phúc",
-    "Ấm no, hạnh phúc, văn minh, tiến bộ",
-    "Hoà thuận, hạnh phúc, tiến bộ, văn hoá"
+    "Hoà thuận, bình đẳng, văn minh, văn hoá",
+    "Hoà thuận, dân chủ, tiến bộ, văn hoá"
    ],
    "dung": 1,
-   "giaiThich": "Tài liệu: gia đình là một mái ấm “no ấm, bình đẳng, tiến bộ, hạnh phúc”."
+   "giaiThich": "Tài liệu: gia đình là một mái ấm “no ấm, bình đẳng, tiến bộ, hạnh phúc”. Các phương án nhiễu thay một số ý: “Hoà thuận” thay cho “No ấm”; “dân chủ” thay cho “bình đẳng”; “văn minh” thay cho “tiến bộ”; “văn hoá” thay cho “hạnh phúc”."
   },
   {
    "muc": "2.2.2",

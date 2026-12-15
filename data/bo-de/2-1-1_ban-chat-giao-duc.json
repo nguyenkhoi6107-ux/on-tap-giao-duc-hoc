@@ -9,12 +9,12 @@
    "hoi": "Theo tài liệu, lúc ban đầu giáo dục xuất hiện dưới dạng nào?",
    "pa": [
     "Hiện tượng tự phát, qua quan sát, bắt chước ngay trong lao động",
-    "Hiện tượng tự phát, qua ca dao, tục ngữ, truyền thuyết, truyện kể",
-    "Hoạt động tổ chức chuyên biệt, có chương trình, kế hoạch khoa học",
-    "Hoạt động tự giác, có tổ chức, có mục đích, nội dung, phương pháp"
+    "Hiện tượng tự phát, qua truyền miệng, rèn luyện ngay trong lao động",
+    "Hoạt động tự giác, qua quan sát, rèn luyện ngay trong lao động",
+    "Hoạt động tự giác, qua truyền miệng, bắt chước ngay trong lao động"
    ],
    "dung": 0,
-   "giaiThich": "Ban đầu giáo dục là hiện tượng tự phát, theo lối quan sát, bắt chước trong lao động. “Hoạt động tự giác, có tổ chức…” là giai đoạn về sau; “tổ chức chuyên biệt, có chương trình, kế hoạch” là khi xã hội ngày càng biến đổi; ca dao, tục ngữ là nơi ghi lại kinh nghiệm giáo dục (mục hình thành Giáo dục học), không phải dạng xuất hiện ban đầu."
+   "giaiThich": "Ban đầu giáo dục là hiện tượng tự phát, theo lối quan sát, bắt chước trong lao động. Các phương án nhiễu thay một số ý: “Hoạt động tự giác” thay cho “Hiện tượng tự phát” (giai đoạn về sau); “truyền miệng” thay cho “quan sát”; “rèn luyện” thay cho “bắt chước”."
   },
   {
    "muc": "2.1.1",
@@ -47,13 +47,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Hoạt động giáo dục được tổ chức chuyên biệt có những dấu hiệu nào?",
    "pa": [
-    "Chương trình, kế hoạch, đội ngũ giáo viên, trường lớp",
-    "Mục đích, nội dung, phương pháp, kiểm tra đánh giá",
+    "Chương trình, tổ chức, hình thức, phương pháp khoa học",
+    "Mục đích, kế hoạch, hình thức, phương tiện khoa học",
     "Chương trình, kế hoạch, nội dung, phương pháp khoa học",
-    "Mục đích, chương trình, hình thức, phương tiện dạy học"
+    "Mục đích, tổ chức, nội dung, phương tiện khoa học"
    ],
    "dung": 2,
-   "giaiThich": "Tài liệu ghi giáo dục chuyên biệt “có chương trình, kế hoạch, có nội dung, phương pháp khoa học”. Bộ “có tổ chức, có mục đích, nội dung và phương pháp” là dấu hiệu của giai đoạn hoạt động tự giác trước đó; các bộ còn lại thêm yếu tố không có trong tài liệu."
+   "giaiThich": "Tài liệu ghi giáo dục chuyên biệt “có chương trình, kế hoạch, có nội dung, phương pháp khoa học”. Các phương án nhiễu thay một số ý: “Mục đích” thay cho “Chương trình” (dấu hiệu của giai đoạn hoạt động tự giác trước đó); “tổ chức” thay cho “kế hoạch”; “hình thức” thay cho “nội dung”; “phương tiện” thay cho “phương pháp”."
   },
   {
    "muc": "2.1.1",
@@ -86,13 +86,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Kinh nghiệm xã hội mà thế hệ sau lĩnh hội, kế thừa được tài liệu liệt kê gồm những gì?",
    "pa": [
-    "Hiểu biết, kĩ năng, thói quen, giá trị xã hội",
+    "Tri thức, tình cảm, thói quen, giá trị xã hội",
     "Tri thức, kĩ năng, kĩ xảo, giá trị xã hội",
-    "Tri thức, kĩ năng, thái độ, chuẩn mực đạo đức",
-    "Tri thức, tình cảm, niềm tin, giá trị văn hoá"
+    "Hiểu biết, kĩ năng, thói quen, chuẩn mực đạo đức",
+    "Hiểu biết, tình cảm, kĩ xảo, chuẩn mực đạo đức"
    ],
    "dung": 1,
-   "giaiThich": "Tài liệu ghi kinh nghiệm xã hội gồm “tri thức, kĩ năng, kĩ xảo, giá trị xã hội…”. Các phương án còn lại thay “kĩ xảo” hoặc “giá trị xã hội” bằng thái độ, thói quen, niềm tin – không đúng danh sách."
+   "giaiThich": "Tài liệu ghi kinh nghiệm xã hội gồm “tri thức, kĩ năng, kĩ xảo, giá trị xã hội…”. Các phương án nhiễu thay một số ý: “Hiểu biết” thay cho “Tri thức”; “tình cảm” thay cho “kĩ năng”; “thói quen” thay cho “kĩ xảo”; “chuẩn mực đạo đức” thay cho “giá trị xã hội”."
   },
   {
    "muc": "2.1.1",
@@ -360,12 +360,12 @@
    "hoi": "Điền vào chỗ trống: \"Giá trị nhân văn là những giá trị vì (1)……; vì (2)……\"",
    "pa": [
     "Vì con người, cho con người; vì sự sống hôm nay và ngày mai",
-    "Vì cộng đồng, cho cộng đồng; vì tương lai của nhân loại",
     "Vì con người, cho con người; vì sự phát triển của xã hội",
-    "Vì dân tộc, cho dân tộc; vì sự sống hôm nay và ngày mai"
+    "Vì cộng đồng, cho cộng đồng; vì sự sống hôm nay và ngày mai",
+    "Vì cộng đồng, cho cộng đồng; vì sự phát triển của xã hội"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu: giá trị nhân văn là “những giá trị vì con người, cho con người, những giá trị vì sự sống hôm nay và ngày mai”. Các phương án khác thay một vế bằng “dân tộc”, “cộng đồng” hoặc “sự phát triển của xã hội”."
+   "giaiThich": "Tài liệu: giá trị nhân văn là “những giá trị vì con người, cho con người, những giá trị vì sự sống hôm nay và ngày mai”. Các phương án nhiễu thay một số ý: “cộng đồng” thay cho “con người”; “sự phát triển của xã hội” thay cho “sự sống hôm nay và ngày mai”."
   },
   {
    "muc": "2.1.1",
@@ -385,13 +385,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo tính nhân văn, giáo dục luôn hướng con người đến điều gì?",
    "pa": [
-    "Cái đúng, cái tốt, cái đẹp",
     "Cái hay, cái mới, cái tiến bộ",
-    "Cái chân, cái thiện, cái mĩ",
+    "Cái đúng, cái đẹp, cái tiến bộ",
+    "Cái đúng, cái mới, cái tốt",
     "Cái hay, cái đẹp, cái tốt"
    ],
    "dung": 3,
-   "giaiThich": "Tài liệu: “giáo dục luôn hướng con người đến những cái hay, cái đẹp, cái tốt, phát huy những yếu tố tích cực”. Các bộ ba khác nghe quen nhưng không phải từ ngữ của tài liệu."
+   "giaiThich": "Tài liệu: “giáo dục luôn hướng con người đến những cái hay, cái đẹp, cái tốt, phát huy những yếu tố tích cực”. Các phương án nhiễu thay một số ý: “đúng” thay cho “hay”; “mới” thay cho “đẹp”; “tiến bộ” thay cho “tốt”."
   },
   {
    "muc": "2.1.1",
@@ -412,12 +412,12 @@
    "hoi": "Vì giáo dục nảy sinh trên cơ sở kinh tế – xã hội nhất định, những gì của giáo dục chịu sự quy định của xã hội?",
    "pa": [
     "Tính chất, mục đích, nhiệm vụ và nội dung",
-    "Mục đích, nhiệm vụ, phương pháp và đánh giá",
-    "Tính chất, mục tiêu, chương trình và kế hoạch",
-    "Mục đích, nội dung, phương pháp và hình thức"
+    "Tính chất, mục tiêu, chương trình và nội dung",
+    "Phương pháp, mục đích, chương trình và hình thức",
+    "Phương pháp, mục tiêu, nhiệm vụ và hình thức"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu: “tính chất, mục đích, nhiệm vụ và nội dung của một nền giáo dục bao giờ cũng chịu sự quy định của xã hội”. Các phương án khác thay một hoặc hai yếu tố bằng phương pháp, hình thức, chương trình, đánh giá."
+   "giaiThich": "Tài liệu: “tính chất, mục đích, nhiệm vụ và nội dung của một nền giáo dục bao giờ cũng chịu sự quy định của xã hội”. Các phương án nhiễu thay một số ý: “Phương pháp” thay cho “Tính chất”; “mục tiêu” thay cho “mục đích”; “chương trình” thay cho “nhiệm vụ”; “hình thức” thay cho “nội dung”."
   },
   {
    "muc": "2.1.1",
@@ -529,38 +529,38 @@
    "hoi": "Theo tài liệu, nền giáo dục trong xã hội có giai cấp đối kháng mang những tính chất nào?",
    "pa": [
     "Bất bình đẳng, phân chia rõ rệt, phát triển phiến diện",
-    "Dân chủ hạn chế, phân hoá giàu nghèo, phát triển phiến diện",
-    "Bất bình đẳng, độc quyền tri thức, phát triển không đều",
-    "Bất bình đẳng, phân chia đẳng cấp, phát triển toàn diện"
+    "Bất bình đẳng, độc quyền tri thức, phát triển toàn diện",
+    "Dân chủ hạn chế, phân chia rõ rệt, phát triển toàn diện",
+    "Dân chủ hạn chế, độc quyền tri thức, phát triển phiến diện"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu: nền giáo dục trong xã hội có giai cấp đối kháng mang “tính chất bất bình đẳng, phân chia rõ rệt và tính chất phát triển phiến diện”. “Phát triển toàn diện” là đặc điểm của giáo dục XHCN; các cụm khác thay từ khoá."
+   "giaiThich": "Tài liệu: nền giáo dục trong xã hội có giai cấp đối kháng mang “tính chất bất bình đẳng, phân chia rõ rệt và tính chất phát triển phiến diện”. Các phương án nhiễu thay một số ý: “Dân chủ hạn chế” thay cho “Bất bình đẳng”; “độc quyền tri thức” thay cho “phân chia rõ rệt”; “toàn diện” thay cho “phiến diện” (đặc điểm của giáo dục XHCN)."
   },
   {
    "muc": "2.1.1",
    "mucDo": "Nhận biết",
    "hoi": "Khi bàn về tính giai cấp, tài liệu nêu nền giáo dục XHCN Việt Nam mang tính chất gì?",
    "pa": [
-    "Giai cấp, nhân đạo sâu sắc, hướng vào phục vụ riêng giai cấp công nhân",
+    "Dân chủ, nhân văn sâu sắc, hướng vào phát triển năng lực riêng của cá nhân",
     "Dân chủ, nhân đạo sâu sắc, hướng vào phát triển toàn diện, hài hoà nhân cách",
-    "Bình đẳng, dân tộc sâu sắc, hướng vào nâng cao dân trí cho toàn dân",
-    "Dân chủ, nhân văn sâu sắc, hướng vào phát triển năng lực riêng của cá nhân"
+    "Bình đẳng, nhân đạo sâu sắc, hướng vào phát triển năng lực riêng của cá nhân",
+    "Bình đẳng, nhân văn sâu sắc, hướng vào phát triển toàn diện, hài hoà nhân cách"
    ],
    "dung": 1,
-   "giaiThich": "Tài liệu: nền giáo dục XHCN Việt Nam “mang tính dân chủ, tính nhân đạo sâu sắc, hướng vào việc phát triển toàn diện và hài hoà nhân cách của mọi thành viên”. Các phương án khác đổi “nhân đạo” thành “nhân văn”, đổi đích hướng tới hoặc thêm ý không có trong tài liệu."
+   "giaiThich": "Tài liệu: nền giáo dục XHCN Việt Nam “mang tính dân chủ, tính nhân đạo sâu sắc, hướng vào việc phát triển toàn diện và hài hoà nhân cách của mọi thành viên”. Các phương án nhiễu thay một số ý: “Bình đẳng” thay cho “Dân chủ”; “nhân văn” thay cho “nhân đạo”; “phát triển năng lực riêng của cá nhân” thay cho “phát triển toàn diện, hài hoà nhân cách”."
   },
   {
    "muc": "2.1.1",
    "mucDo": "Nhận biết",
    "hoi": "Khi bàn về tính giai cấp, tài liệu nêu nhiệm vụ chung của giáo dục trong nhà trường XHCN Việt Nam là gì?",
    "pa": [
-    "Phát triển toàn diện, đào tạo nhân lực, phát hiện nhân tài",
-    "Nâng cao dân trí, phát triển nguồn nhân lực, hội nhập quốc tế",
+    "Nâng cao dân trí, phát triển nguồn nhân lực, phát hiện nhân tài",
+    "Truyền bá hệ tư tưởng, đào tạo nhân lực, phát hiện nhân tài",
     "Nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài",
-    "Truyền bá hệ tư tưởng, đào tạo nhân lực, bồi dưỡng nhân tài"
+    "Truyền bá hệ tư tưởng, phát triển nguồn nhân lực, bồi dưỡng nhân tài"
    ],
    "dung": 2,
-   "giaiThich": "Tài liệu: “nhiệm vụ chung của giáo dục là nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài cho đất nước”. Các phương án khác thay một vế bằng “hội nhập quốc tế”, “truyền bá hệ tư tưởng”, “phát hiện nhân tài”."
+   "giaiThich": "Tài liệu: “nhiệm vụ chung của giáo dục là nâng cao dân trí, đào tạo nhân lực, bồi dưỡng nhân tài cho đất nước”. Các phương án nhiễu thay một số ý: “Truyền bá hệ tư tưởng” thay cho “Nâng cao dân trí”; “phát triển nguồn nhân lực” thay cho “đào tạo nhân lực”; “phát hiện nhân tài” thay cho “bồi dưỡng nhân tài”."
   },
   {
    "muc": "2.1.1",
