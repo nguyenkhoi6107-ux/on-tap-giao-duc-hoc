@@ -164,13 +164,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo Luật Giáo dục 2019, mục đích giáo dục phổ thông nhằm phát triển toàn diện cho học sinh về những mặt nào?",
    "pa": [
-    "Đạo đức, tri thức, văn hoá, sức khoẻ, thẩm mỹ",
+    "Đạo đức, trí tuệ, sức khoẻ, văn hoá, kĩ năng cơ bản",
     "Đạo đức, trí tuệ, thể chất, thẩm mỹ, kĩ năng cơ bản",
-    "Đạo đức, trí tuệ, thể chất, thẩm mỹ, nghề nghiệp",
-    "Đạo đức, trí tuệ, thể chất, văn hoá, kĩ năng cơ bản"
+    "Đạo đức, tri thức, thể chất, văn hoá, nghề nghiệp",
+    "Đạo đức, tri thức, sức khoẻ, thẩm mỹ, nghề nghiệp"
    ],
    "dung": 1,
-   "giaiThich": "Mục đích giáo dục phổ thông: phát triển toàn diện cho học sinh về đạo đức, trí tuệ, thể chất, thẩm mỹ, kĩ năng cơ bản, phát triển năng lực cá nhân, tính năng động và sáng tạo; hình thành nhân cách con người Việt Nam xã hội chủ nghĩa và trách nhiệm công dân."
+   "giaiThich": "Mục đích giáo dục phổ thông: phát triển toàn diện cho học sinh về đạo đức, trí tuệ, thể chất, thẩm mỹ, kĩ năng cơ bản, phát triển năng lực cá nhân, tính năng động và sáng tạo; hình thành nhân cách con người Việt Nam xã hội chủ nghĩa và trách nhiệm công dân. Các phương án nhiễu thay một số ý: “tri thức” thay cho “trí tuệ”; “sức khoẻ” thay cho “thể chất”; “văn hoá” thay cho “thẩm mỹ”; “nghề nghiệp” thay cho “kĩ năng cơ bản”."
   },
   {
    "muc": "3.1.3",
@@ -268,13 +268,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Ba lực lượng giáo dục không thể thiếu đối với sự hình thành, phát triển nhân cách học sinh là gì?",
    "pa": [
-    "Nhà trường, giáo viên, gia đình",
+    "Nhà trường, gia đình, cộng đồng",
     "Nhà trường, tập thể, xã hội",
     "Nhà trường, gia đình, xã hội",
-    "Gia đình, cộng đồng, tổ chức Đoàn, Đội"
+    "Nhà trường, tập thể, cộng đồng"
    ],
    "dung": 2,
-   "giaiThich": "Nhà trường, gia đình, xã hội là ba lực lượng giáo dục không thể thiếu; sự thống nhất của ba lực lượng tạo nên sức mạnh tổng hợp."
+   "giaiThich": "Nhà trường, gia đình, xã hội là ba lực lượng giáo dục không thể thiếu; sự thống nhất của ba lực lượng tạo nên sức mạnh tổng hợp. Các phương án nhiễu thay một số ý: “tập thể” thay cho “gia đình”; “cộng đồng” thay cho “xã hội”."
   },
   {
    "muc": "3.1.3",
@@ -320,13 +320,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Các nét đặc trưng của tập thể lớp học được tài liệu nêu là gì?",
    "pa": [
-    "Tính thống nhất về mục tiêu, tính tổ chức, tính dân chủ và tự chủ của mỗi cá nhân",
-    "Tính thống nhất về lợi ích, tính tổ chức, tính phục tùng và tự giác của mỗi cá nhân",
+    "Tính thống nhất về mục tiêu, tính kỉ luật, tính dân chủ và tự giác của mỗi cá nhân",
+    "Tính thống nhất về lợi ích, tính tổ chức, tính dân chủ và tự chủ của mỗi cá nhân",
     "Tính thống nhất về mục tiêu, tính tổ chức, tính phục tùng và tự giác của mỗi cá nhân",
-    "Tính thống nhất về mục tiêu, tính kỉ luật, tính đoàn kết và tự giác của mỗi cá nhân"
+    "Tính thống nhất về lợi ích, tính kỉ luật, tính phục tùng và tự chủ của mỗi cá nhân"
    ],
    "dung": 2,
-   "giaiThich": "Tập thể lớp học có các nét đặc trưng: tính thống nhất về mục tiêu, tính tổ chức trong quá trình thực hiện công việc, tính phục tùng và tự giác của mỗi cá nhân trong thực hiện nhiệm vụ được phân công; có vai trò tích cực đặc biệt trong giáo dục đạo đức."
+   "giaiThich": "Tập thể lớp học có các nét đặc trưng: tính thống nhất về mục tiêu, tính tổ chức trong quá trình thực hiện công việc, tính phục tùng và tự giác của mỗi cá nhân trong thực hiện nhiệm vụ được phân công; có vai trò tích cực đặc biệt trong giáo dục đạo đức. Các phương án nhiễu thay một số ý: “lợi ích” thay cho “mục tiêu”; “kỉ luật” thay cho “tổ chức”; “dân chủ” thay cho “phục tùng”; “tự chủ” thay cho “tự giác”."
   },
   {
    "muc": "3.1.3",
@@ -359,13 +359,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Các mối quan hệ lành mạnh trong tập thể mà nhà giáo dục xây dựng gồm những quan hệ nào?",
    "pa": [
-    "Quan hệ trách nhiệm – học tập, quan hệ thầy trò và các quan hệ gia đình",
-    "Quan hệ lãnh đạo – phục tùng, quan hệ nhân ái và các quan hệ riêng tư",
-    "Quan hệ trách nhiệm – kỉ luật, quan hệ bạn bè và các quan hệ xã hội",
+    "Quan hệ trách nhiệm – học tập, quan hệ thầy trò và các quan hệ xã hội",
+    "Quan hệ lãnh đạo – phục tùng, quan hệ nhân ái và các quan hệ xã hội",
+    "Quan hệ lãnh đạo – phục tùng, quan hệ thầy trò và các quan hệ riêng tư",
     "Quan hệ trách nhiệm – học tập, quan hệ nhân ái và các quan hệ riêng tư"
    ],
    "dung": 3,
-   "giaiThich": "Tài liệu nêu quan hệ trách nhiệm – học tập; quan hệ nhân ái và các quan hệ riêng tư."
+   "giaiThich": "Tài liệu nêu quan hệ trách nhiệm – học tập; quan hệ nhân ái và các quan hệ riêng tư. Các phương án nhiễu thay một số ý: “lãnh đạo – phục tùng” thay cho “trách nhiệm – học tập”; “thầy trò” thay cho “nhân ái”; “xã hội” thay cho “riêng tư”."
   },
   {
    "muc": "3.1.3",
@@ -411,13 +411,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Yêu cầu hợp lí đối với học sinh phải có những đặc điểm nào?",
    "pa": [
-    "Đáp ứng mục tiêu giáo dục, vừa sức, kích thích tính tự giác tích cực, nghiêm khắc, mang lại hiệu quả mong muốn",
+    "Đáp ứng mục tiêu giáo dục, cao hơn sức, kích thích tính tự giác tích cực, nghiêm khắc, mang lại hiệu quả mong muốn",
     "Đáp ứng mục tiêu giáo dục, vừa sức, kích thích tính tự giác tích cực, khả thi, mang lại hiệu quả mong muốn",
-    "Đáp ứng mục tiêu giáo dục, cao hơn sức, kích thích tính tự giác tích cực, khả thi, mang lại hiệu quả mong muốn",
-    "Đáp ứng nhu cầu của học sinh, vừa sức, kích thích tính tự giác tích cực, khả thi, mang lại hiệu quả mong muốn"
+    "Đáp ứng nhu cầu của học sinh, vừa sức, kích thích tính tự giác tích cực, nghiêm khắc, mang lại hiệu quả mong muốn",
+    "Đáp ứng nhu cầu của học sinh, cao hơn sức, kích thích tính tự giác tích cực, khả thi, mang lại hiệu quả mong muốn"
    ],
    "dung": 1,
-   "giaiThich": "Yêu cầu hợp lí: đáp ứng yêu cầu của mục tiêu giáo dục; vừa sức đối với học sinh; kích thích học sinh tự giác, tích cực, chủ động; có tính khả thi; có khả năng mang lại hiệu quả mong muốn."
+   "giaiThich": "Yêu cầu hợp lí: đáp ứng yêu cầu của mục tiêu giáo dục; vừa sức đối với học sinh; kích thích học sinh tự giác, tích cực, chủ động; có tính khả thi; có khả năng mang lại hiệu quả mong muốn. Các phương án nhiễu thay một số ý: “nhu cầu của học sinh” thay cho “mục tiêu giáo dục”; “cao hơn sức” thay cho “vừa sức”; “nghiêm khắc” thay cho “khả thi”."
   },
   {
    "muc": "3.1.3",
@@ -425,25 +425,25 @@
    "hoi": "Nhà giáo dục cần tránh những thái độ nào khi đề ra yêu cầu đối với học sinh?",
    "pa": [
     "Thô bạo, khắt khe, thiếu tin tưởng; đồng thời không dễ dãi, nuông chiều quá mức",
-    "Thô bạo, khắt khe, thiếu tin tưởng; đồng thời không thờ ơ, thiếu quan tâm",
-    "Thô bạo, khắt khe, thiếu tin tưởng; đồng thời không động viên, khen thưởng quá mức",
+    "Thô bạo, rập khuôn, thiếu tin tưởng; đồng thời không thờ ơ, thiếu quan tâm",
+    "Cứng nhắc, khắt khe, thiếu tin tưởng; đồng thời không thờ ơ, thiếu quan tâm",
     "Cứng nhắc, rập khuôn, thiếu tin tưởng; đồng thời không dễ dãi, nuông chiều quá mức"
    ],
    "dung": 0,
-   "giaiThich": "Nhà giáo dục phải là tấm gương sáng về đạo đức, lối sống, có nghệ thuật sư phạm; cần tránh tình trạng thô bạo, khắt khe, thiếu tin tưởng học sinh, đồng thời cũng không dễ dãi, nuông chiều quá mức."
+   "giaiThich": "Nhà giáo dục phải là tấm gương sáng về đạo đức, lối sống, có nghệ thuật sư phạm; cần tránh tình trạng thô bạo, khắt khe, thiếu tin tưởng học sinh, đồng thời cũng không dễ dãi, nuông chiều quá mức. Các phương án nhiễu thay một số ý: “Cứng nhắc” thay cho “Thô bạo”; “rập khuôn” thay cho “khắt khe”; “thờ ơ, thiếu quan tâm” thay cho “dễ dãi, nuông chiều quá mức”."
   },
   {
    "muc": "3.1.3",
    "mucDo": "Thông hiểu",
    "hoi": "Với ưu điểm và nhược điểm của học sinh, nhà giáo dục cần làm gì để thể hiện tôn trọng đúng mức?",
    "pa": [
-    "Kịp thời phát huy ưu điểm, động viên; khoan dung và bỏ qua với nhược điểm, sai lầm",
-    "Nhẹ nhàng nhắc nhở ưu điểm; nghiêm khắc và kiên quyết với mọi nhược điểm, sai lầm",
+    "Kịp thời phát huy ưu điểm, động viên; khoan dung và kiên quyết với học sinh có sai lầm",
+    "Kịp thời phát huy ưu điểm, khen thưởng; nghiêm khắc và kiên quyết với học sinh có sai lầm",
     "Kịp thời phát huy ưu điểm, động viên; nghiêm khắc và kiên quyết với nhược điểm, sai lầm",
-    "Kịp thời phát huy ưu điểm, khen thưởng; nghiêm khắc và kiên quyết xử lí với học sinh có sai lầm"
+    "Kịp thời phát huy ưu điểm, khen thưởng; khoan dung và kiên quyết với nhược điểm, sai lầm"
    ],
    "dung": 2,
-   "giaiThich": "Kịp thời phát huy ưu điểm, động viên, kích thích học sinh phấn đấu vươn lên, đồng thời nghiêm khắc và kiên quyết với những nhược điểm, sai lầm, giúp họ phấn đấu trở thành người tốt."
+   "giaiThich": "Kịp thời phát huy ưu điểm, động viên, kích thích học sinh phấn đấu vươn lên, đồng thời nghiêm khắc và kiên quyết với những nhược điểm, sai lầm, giúp họ phấn đấu trở thành người tốt. Các phương án nhiễu thay một số ý: “khen thưởng” thay cho “động viên”; “khoan dung” thay cho “nghiêm khắc”; “học sinh có sai lầm” thay cho “nhược điểm, sai lầm”."
   },
   {
    "muc": "3.1.3",
@@ -463,13 +463,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Theo nguyên tắc phù hợp đặc điểm lứa tuổi và cá nhân, nhà giáo dục cần đảm bảo phối hợp mật thiết giữa những điều nào?",
    "pa": [
-    "Tính vừa sức chung và tính khoa học, giữa tính đại trà và tính hệ thống",
-    "Tính vừa sức riêng và tính liên tục, giữa tính cá biệt và tính mục đích",
     "Tính vừa sức chung và tính vừa sức riêng, giữa tính tập thể và tính cá nhân",
+    "Tính vừa sức chung và tính khoa học, giữa tính đại trà và tính cá nhân",
+    "Tính vừa sức chung và tính khoa học, giữa tính tập thể và tính cá biệt",
     "Tính vừa sức chung và tính vừa sức riêng, giữa tính đại trà và tính cá biệt"
    ],
    "dung": 3,
-   "giaiThich": "Cần đảm bảo phối hợp mật thiết giữa tính vừa sức chung và tính vừa sức riêng, giữa tính đại trà và tính cá biệt."
+   "giaiThich": "Cần đảm bảo phối hợp mật thiết giữa tính vừa sức chung và tính vừa sức riêng, giữa tính đại trà và tính cá biệt. Các phương án nhiễu thay một số ý: “Tính vừa sức chung và tính khoa học” thay cho “Tính vừa sức chung và tính vừa sức riêng”; “tính tập thể” thay cho “tính đại trà”; “tính cá nhân” thay cho “tính cá biệt”."
   },
   {
    "muc": "3.1.3",
@@ -515,13 +515,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Để kết quả giáo dục vững chắc, ổn định, hoạt động giáo dục phải kết hợp những gì?",
    "pa": [
-    "Giáo dục, dạy học, tự học",
-    "Giáo dục, tập thể, tự giáo dục",
-    "Giáo dục, trải nghiệm, tự học",
+    "Giáo dục, tự học, trải nghiệm",
+    "Giáo dục, dạy học, tự giáo dục",
+    "Giáo dục, dạy học, trải nghiệm",
     "Giáo dục, tự học, tự giáo dục"
    ],
    "dung": 3,
-   "giaiThich": "Hoạt động giáo dục phải được tiến hành liên tục và thực thi trong mọi môi trường, hoàn cảnh, trong sự kết hợp giữa giáo dục, tự học, tự giáo dục thì kết quả mới vững chắc và ổn định."
+   "giaiThich": "Hoạt động giáo dục phải được tiến hành liên tục và thực thi trong mọi môi trường, hoàn cảnh, trong sự kết hợp giữa giáo dục, tự học, tự giáo dục thì kết quả mới vững chắc và ổn định. Các phương án nhiễu thay một số ý: “dạy học” thay cho “tự học”; “trải nghiệm” thay cho “tự giáo dục”."
   },
   {
    "muc": "3.1.3",

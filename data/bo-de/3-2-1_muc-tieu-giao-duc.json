@@ -48,25 +48,25 @@
    "hoi": "Theo mục tiêu Chương trình giáo dục phổ thông 2018, học sinh được giúp làm chủ điều gì và biết vận dụng thế nào?",
    "pa": [
     "Làm chủ kiến thức phổ thông, biết vận dụng hiệu quả kiến thức, kĩ năng vào đời sống và tự học suốt đời",
-    "Làm chủ kiến thức nền tảng, biết vận dụng hiệu quả kiến thức, kĩ năng vào học tập và nghề nghiệp",
-    "Làm chủ kiến thức phổ thông, biết ghi nhớ kiến thức, kĩ năng và tự học suốt đời",
-    "Làm chủ kiến thức chuyên sâu, biết vận dụng hiệu quả kiến thức, kĩ năng vào đời sống và nghiên cứu"
+    "Làm chủ kiến thức phổ thông, biết ghi nhớ, tái hiện kiến thức, kĩ năng vào học tập và tự học suốt đời",
+    "Làm chủ kiến thức nền tảng, biết vận dụng hiệu quả kiến thức, kĩ năng vào học tập và nghiên cứu",
+    "Làm chủ kiến thức nền tảng, biết ghi nhớ, tái hiện kiến thức, kĩ năng vào đời sống và nghiên cứu"
    ],
    "dung": 0,
-   "giaiThich": "Mục tiêu: giúp học sinh làm chủ kiến thức phổ thông, biết vận dụng hiệu quả kiến thức, kĩ năng đã học vào đời sống và tự học suốt đời, có định hướng lựa chọn nghề nghiệp phù hợp, biết xây dựng và phát triển hài hoà các mối quan hệ xã hội, có cá tính, nhân cách và đời sống tâm hồn phong phú."
+   "giaiThich": "Mục tiêu: giúp học sinh làm chủ kiến thức phổ thông, biết vận dụng hiệu quả kiến thức, kĩ năng đã học vào đời sống và tự học suốt đời, có định hướng lựa chọn nghề nghiệp phù hợp, biết xây dựng và phát triển hài hoà các mối quan hệ xã hội, có cá tính, nhân cách và đời sống tâm hồn phong phú. Các phương án nhiễu thay một số ý: “nền tảng” thay cho “phổ thông”; “ghi nhớ, tái hiện” thay cho “vận dụng hiệu quả”; “học tập” thay cho “đời sống”; “nghiên cứu” thay cho “tự học suốt đời”."
   },
   {
    "muc": "3.2.1",
    "mucDo": "Thông hiểu",
    "hoi": "Mục tiêu chương trình giáo dục cấp tiểu học định hướng chính vào điều gì?",
    "pa": [
-    "Giáo dục về giá trị bản thân, nghề nghiệp, cộng đồng và những thói quen, nền nếp cần thiết trong học tập, sinh hoạt",
     "Giáo dục về giá trị bản thân, gia đình, xã hội và những kĩ năng, tri thức cần thiết trong học tập, sinh hoạt",
+    "Giáo dục về giá trị bản thân, nghề nghiệp, cộng đồng và những kĩ năng, tri thức cần thiết trong học tập, sinh hoạt",
     "Giáo dục về giá trị bản thân, gia đình, cộng đồng và những thói quen, nền nếp cần thiết trong học tập, sinh hoạt",
-    "Giáo dục về giá trị gia đình, cộng đồng và các chuẩn mực chung của xã hội trong học tập, sinh hoạt"
+    "Giáo dục về giá trị bản thân, nghề nghiệp, xã hội và những thói quen, nền nếp cần thiết trong học tập, sinh hoạt"
    ],
    "dung": 2,
-   "giaiThich": "Cấp tiểu học: giúp học sinh hình thành và phát triển những yếu tố căn bản đặt nền móng cho sự phát triển hài hoà về thể chất và tinh thần, phẩm chất và năng lực; định hướng chính vào giáo dục về giá trị bản thân, gia đình, cộng đồng và những thói quen, nền nếp cần thiết trong học tập và sinh hoạt."
+   "giaiThich": "Cấp tiểu học: giúp học sinh hình thành và phát triển những yếu tố căn bản đặt nền móng cho sự phát triển hài hoà về thể chất và tinh thần, phẩm chất và năng lực; định hướng chính vào giáo dục về giá trị bản thân, gia đình, cộng đồng và những thói quen, nền nếp cần thiết trong học tập và sinh hoạt. Các phương án nhiễu thay một số ý: “nghề nghiệp” thay cho “gia đình”; “xã hội” thay cho “cộng đồng”; “kĩ năng, tri thức” thay cho “thói quen, nền nếp”."
   },
   {
    "muc": "3.2.1",
@@ -100,12 +100,12 @@
    "hoi": "Theo Bảng 3.1, các phẩm chất chủ yếu cần giáo dục cho học sinh phổ thông là gì?",
    "pa": [
     "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
-    "Yêu nước, nhân ái, chăm chỉ, trung thực, đoàn kết",
-    "Yêu nước, nhân ái, kỉ luật, trung thực, trách nhiệm",
-    "Yêu nước, nhân ái, chăm chỉ, tự chủ, trách nhiệm"
+    "Yêu nước, nhân ái, chăm chỉ, tự chủ, đoàn kết",
+    "Yêu nước, nhân ái, kỉ luật, trung thực, đoàn kết",
+    "Yêu nước, nhân ái, kỉ luật, tự chủ, trách nhiệm"
    ],
    "dung": 0,
-   "giaiThich": "Năm phẩm chất chủ yếu: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm."
+   "giaiThich": "Năm phẩm chất chủ yếu: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm. Các phương án nhiễu thay một số ý: “kỉ luật” thay cho “chăm chỉ”; “tự chủ” thay cho “trung thực” (thuộc năng lực tự chủ và tự học); “đoàn kết” thay cho “trách nhiệm”."
   },
   {
    "muc": "3.2.1",
@@ -125,26 +125,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Ba năng lực chung theo Bảng 3.1 là gì?",
    "pa": [
-    "Tự chủ và tự học; giao tiếp và hợp tác; tính toán và sáng tạo",
-    "Tự chủ và tự quản; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học; ngôn ngữ và hợp tác; tính toán và sáng tạo",
+    "Tự chủ và tự quản; giao tiếp và hợp tác; tính toán và sáng tạo",
     "Tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo",
-    "Tự chủ và tự học; ngôn ngữ và giao tiếp; giải quyết vấn đề và hợp tác"
+    "Tự chủ và tự quản; ngôn ngữ và hợp tác; giải quyết vấn đề và sáng tạo"
    ],
    "dung": 2,
-   "giaiThich": "Ba năng lực chung: năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo."
+   "giaiThich": "Ba năng lực chung: năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo. Các phương án nhiễu thay một số ý: “tự quản” thay cho “tự học”; “ngôn ngữ” thay cho “giao tiếp”; “tính toán” thay cho “giải quyết vấn đề”."
   },
   {
    "muc": "3.2.1",
    "mucDo": "Nhận biết",
    "hoi": "Bảy năng lực đặc thù theo Bảng 3.1 gồm những năng lực nào?",
    "pa": [
-    "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, sáng tạo",
-    "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, giao tiếp, thể chất",
-    "Ngôn ngữ, tính toán, tự nhiên, công nghệ, tin học, thẩm mĩ, thể chất",
+    "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, giao tiếp, sáng tạo",
+    "Ngôn ngữ, tính toán, tự nhiên, công nghệ, tin học, thẩm mĩ, sáng tạo",
+    "Ngôn ngữ, tính toán, tự nhiên, công nghệ, tin học, giao tiếp, thể chất",
     "Ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất"
    ],
    "dung": 3,
-   "giaiThich": "Bảy năng lực đặc thù: năng lực ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất."
+   "giaiThich": "Bảy năng lực đặc thù: năng lực ngôn ngữ, tính toán, khoa học, công nghệ, tin học, thẩm mĩ, thể chất. Các phương án nhiễu thay một số ý: “tự nhiên” thay cho “khoa học”; “giao tiếp” thay cho “thẩm mĩ” (thuộc năng lực chung giao tiếp và hợp tác); “sáng tạo” thay cho “thể chất”."
   },
   {
    "muc": "3.2.1",
@@ -177,13 +177,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Các mục tiêu học tập định hướng cho điều gì trong hoạt động dạy học và giáo dục?",
    "pa": [
-    "Tổ chức nội dung, xây dựng chương trình, quy định cách thức tuyển chọn giáo viên và học sinh",
-    "Lựa chọn hình thức, phương pháp, phương tiện, quy định điều kiện cơ sở vật chất của nhà trường",
+    "Tổ chức nội dung, tuyển chọn giáo viên, học sinh, quy định điều kiện cơ sở vật chất của nhà trường",
+    "Xây dựng chương trình, lựa chọn hình thức, phương pháp, phương tiện, quy định điều kiện cơ sở vật chất của nhà trường",
     "Tổ chức nội dung, lựa chọn hình thức, phương pháp, phương tiện, quy định mối quan hệ tương tác giáo viên – học sinh",
-    "Tổ chức nội dung, lựa chọn chương trình, quy định mối quan hệ giữa nhà trường và gia đình"
+    "Xây dựng chương trình, tuyển chọn giáo viên, học sinh, quy định mối quan hệ tương tác giáo viên – học sinh"
    ],
    "dung": 2,
-   "giaiThich": "Các mục tiêu học tập định hướng cho toàn bộ hoạt động dạy học và giáo dục: tổ chức nội dung, lựa chọn và vận dụng hình thức, phương pháp, phương tiện, quy định mối quan hệ tương tác giữa hoạt động của giáo viên và hoạt động của học sinh; đồng thời là tiêu chuẩn kiểm tra, đánh giá."
+   "giaiThich": "Các mục tiêu học tập định hướng cho toàn bộ hoạt động dạy học và giáo dục: tổ chức nội dung, lựa chọn và vận dụng hình thức, phương pháp, phương tiện, quy định mối quan hệ tương tác giữa hoạt động của giáo viên và hoạt động của học sinh; đồng thời là tiêu chuẩn kiểm tra, đánh giá. Các phương án nhiễu thay một số ý: “Xây dựng chương trình” thay cho “Tổ chức nội dung”; “tuyển chọn giáo viên, học sinh” thay cho “lựa chọn hình thức, phương pháp, phương tiện”; “điều kiện cơ sở vật chất của nhà trường” thay cho “mối quan hệ tương tác giáo viên – học sinh”."
   }
  ]
 }

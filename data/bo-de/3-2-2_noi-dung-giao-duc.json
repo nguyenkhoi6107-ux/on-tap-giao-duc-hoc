@@ -178,12 +178,12 @@
    "hoi": "Theo Chương trình GDPT 2018 (Thông tư 32/2018/TT-BGDĐT), các môn học tự chọn của cấp tiểu học là gì?",
    "pa": [
     "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Ngoại ngữ 1 (lớp 1, 2)",
-    "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Ngoại ngữ 2 (lớp 1, 2)",
+    "Tiếng dân tộc thiểu số (lớp 1 đến lớp 5) và Tin học (lớp 1, 2)",
     "Tiếng dân tộc thiểu số (lớp 3 đến lớp 5) và Ngoại ngữ 1 (lớp 1, 2)",
-    "Ngoại ngữ 1 (lớp 3, 4, 5) và Tin học (lớp 1, 2)"
+    "Tiếng dân tộc thiểu số (lớp 3 đến lớp 5) và Tin học (lớp 1, 2)"
    ],
    "dung": 0,
-   "giaiThich": "Tự chọn ở tiểu học (nơi đủ điều kiện và phụ huynh có nguyện vọng): Tiếng dân tộc thiểu số (lớp 1–5) và Ngoại ngữ 1 (lớp 1, 2). Lưu ý điểm mới: Thông tư 101/2026/TT-BGDĐT (hiệu lực 15/01/2027) sửa CT GDPT 2018: lớp chọn tiếng Anh làm Ngoại ngữ 1 thì học bắt buộc từ lớp 1; lớp chọn ngoại ngữ khác vẫn bắt buộc từ lớp 3, tự chọn ở lớp 1, 2."
+   "giaiThich": "Tự chọn ở tiểu học (nơi đủ điều kiện và phụ huynh có nguyện vọng): Tiếng dân tộc thiểu số (lớp 1–5) và Ngoại ngữ 1 (lớp 1, 2). Lưu ý điểm mới: Thông tư 101/2026/TT-BGDĐT (hiệu lực 15/01/2027) sửa CT GDPT 2018: lớp chọn tiếng Anh làm Ngoại ngữ 1 thì học bắt buộc từ lớp 1; lớp chọn ngoại ngữ khác vẫn bắt buộc từ lớp 3, tự chọn ở lớp 1, 2. Các phương án nhiễu thay một số ý: “3 đến lớp 5” thay cho “1 đến lớp 5”; “Tin học” thay cho “Ngoại ngữ 1”."
   },
   {
    "muc": "3.2.2",
@@ -269,12 +269,12 @@
    "hoi": "Các chuyên đề học tập của mỗi môn học nhằm thực hiện yêu cầu gì?",
    "pa": [
     "Phân hoá sâu, tăng cường kiến thức, kĩ năng thực hành, giải quyết vấn đề thực tiễn, định hướng nghề nghiệp",
-    "Tích hợp kiến thức liên môn, tăng cường kiến thức nền tảng, giải quyết vấn đề thực tiễn, hướng nghiệp",
-    "Phân hoá sâu, tăng cường kiến thức lí thuyết, chuẩn bị thi tốt nghiệp, định hướng nghề nghiệp",
-    "Phân hoá sâu, tăng cường kiến thức và kĩ năng thực hành, bổ sung nội dung địa phương"
+    "Phân hoá sâu, tăng cường kiến thức, kĩ năng tự học, chuẩn bị thi tốt nghiệp, định hướng nghề nghiệp",
+    "Tích hợp liên môn, tăng cường kiến thức, kĩ năng thực hành, chuẩn bị thi tốt nghiệp, bổ sung nội dung địa phương",
+    "Tích hợp liên môn, tăng cường kiến thức, kĩ năng tự học, giải quyết vấn đề thực tiễn, bổ sung nội dung địa phương"
    ],
    "dung": 0,
-   "giaiThich": "Cụm chuyên đề học tập nhằm thực hiện yêu cầu phân hoá sâu, giúp học sinh tăng cường kiến thức và kĩ năng thực hành, vận dụng kiến thức, kĩ năng đã học giải quyết những vấn đề của thực tiễn, đáp ứng yêu cầu định hướng nghề nghiệp."
+   "giaiThich": "Cụm chuyên đề học tập nhằm thực hiện yêu cầu phân hoá sâu, giúp học sinh tăng cường kiến thức và kĩ năng thực hành, vận dụng kiến thức, kĩ năng đã học giải quyết những vấn đề của thực tiễn, đáp ứng yêu cầu định hướng nghề nghiệp. Các phương án nhiễu thay một số ý: “Tích hợp liên môn” thay cho “Phân hoá sâu”; “kĩ năng tự học” thay cho “kĩ năng thực hành”; “chuẩn bị thi tốt nghiệp” thay cho “giải quyết vấn đề thực tiễn”; “bổ sung nội dung địa phương” thay cho “định hướng nghề nghiệp”."
   },
   {
    "muc": "3.2.2",

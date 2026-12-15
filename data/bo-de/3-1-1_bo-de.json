@@ -74,12 +74,12 @@
    "hoi": "Theo các điều lệ trường (2020), hoạt động giáo dục được tổ chức ở đâu?",
    "pa": [
     "Trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường",
-    "Trong giờ lên lớp, trong và ngoài khuôn viên nhà trường",
     "Trong và ngoài giờ lên lớp, chỉ trong khuôn viên nhà trường",
-    "Ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường"
+    "Trong giờ lên lớp, trong và ngoài khuôn viên nhà trường",
+    "Trong giờ lên lớp, chỉ trong khuôn viên nhà trường"
    ],
    "dung": 0,
-   "giaiThich": "Các điều lệ trường (2020) quy định hoạt động giáo dục được tổ chức trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường."
+   "giaiThich": "Các điều lệ trường (2020) quy định hoạt động giáo dục được tổ chức trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường. Các phương án nhiễu thay một số ý: “Trong giờ lên lớp” thay cho “Trong và ngoài giờ lên lớp”; “chỉ trong khuôn viên nhà trường” thay cho “trong và ngoài khuôn viên nhà trường”."
   },
   {
    "muc": "3.1.1",
@@ -191,12 +191,12 @@
    "hoi": "Thông qua các hoạt động học tập, tự giáo dục, trải nghiệm và rèn luyện tích cực dưới vai trò chủ đạo của giáo viên, mỗi học sinh sẽ làm gì?",
    "pa": [
     "Tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển phẩm chất, năng lực của nhân cách",
-    "Tiếp thu hệ thống tri thức khoa học, hình thành và phát triển kĩ năng sống và năng lực chuyên môn",
-    "Tích luỹ hệ thống kinh nghiệm cá nhân, hình thành và phát triển phẩm chất, năng lực của nhân cách",
-    "Tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển nhu cầu, động cơ của nhân cách"
+    "Tiếp thu hệ thống tri thức khoa học, hình thành và phát triển nhu cầu, động cơ của nhân cách",
+    "Tích luỹ hệ thống kinh nghiệm xã hội, hình thành và phát triển nhu cầu, động cơ của nhân cách",
+    "Tích luỹ hệ thống tri thức khoa học, hình thành và phát triển phẩm chất, năng lực của nhân cách"
    ],
    "dung": 0,
-   "giaiThich": "Mỗi học sinh sẽ tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển phẩm chất, năng lực của nhân cách, đáp ứng các yêu cầu giáo dục của nhà trường và xã hội."
+   "giaiThich": "Mỗi học sinh sẽ tiếp thu hệ thống kinh nghiệm xã hội, hình thành và phát triển phẩm chất, năng lực của nhân cách, đáp ứng các yêu cầu giáo dục của nhà trường và xã hội. Các phương án nhiễu thay một số ý: “Tích luỹ” thay cho “Tiếp thu”; “tri thức khoa học” thay cho “kinh nghiệm xã hội”; “nhu cầu, động cơ” thay cho “phẩm chất, năng lực”."
   },
   {
    "muc": "3.1.1",
@@ -307,13 +307,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Chuẩn mực mà hoạt động giáo dục hướng học sinh thể hiện bằng kĩ năng, hành vi gồm những lĩnh vực nào?",
    "pa": [
-    "Văn hoá, đạo đức, thẩm mĩ, thể chất và chính trị",
-    "Văn hoá, đạo đức, trí tuệ, thể chất và lao động",
-    "Đạo đức, thẩm mĩ, thể chất, lao động và nghề nghiệp",
+    "Văn hoá, trí tuệ, pháp luật, thể chất và nghề nghiệp",
+    "Chính trị, đạo đức, pháp luật, sức khoẻ và lao động",
+    "Chính trị, trí tuệ, thẩm mĩ, sức khoẻ và nghề nghiệp",
     "Văn hoá, đạo đức, thẩm mĩ, thể chất và lao động"
    ],
    "dung": 3,
-   "giaiThich": "Tài liệu nêu chuẩn mực văn hoá, đạo đức, thẩm mĩ, thể chất và lao động."
+   "giaiThich": "Tài liệu nêu chuẩn mực văn hoá, đạo đức, thẩm mĩ, thể chất và lao động. Các phương án nhiễu thay một số ý: “Chính trị” thay cho “Văn hoá”; “trí tuệ” thay cho “đạo đức”; “pháp luật” thay cho “thẩm mĩ”; “sức khoẻ” thay cho “thể chất”; “nghề nghiệp” thay cho “lao động”."
   },
   {
    "muc": "3.1.1",
@@ -321,25 +321,25 @@
    "hoi": "Hoạt động giáo dục về bản chất là quá trình tác động như thế nào?",
    "pa": [
     "Liên tục, có mục đích, có tổ chức, có chọn lựa nội dung, phương pháp giáo dục và phương pháp đánh giá",
-    "Liên tục, có mục đích, có tổ chức, theo kế hoạch cố định về nội dung và phương pháp",
-    "Thường xuyên, có mục đích, có tổ chức, có chọn lựa nội dung giáo dục và hình thức đánh giá",
-    "Liên tục, có mục đích, tự phát, có chọn lựa nội dung và phương pháp giáo dục"
+    "Liên tục, có mục đích, tự phát, có chọn lựa nội dung, hình thức giáo dục và phương pháp đánh giá",
+    "Thường xuyên, có mục đích, có tổ chức, có chọn lựa nội dung, hình thức giáo dục và hình thức đánh giá",
+    "Thường xuyên, có mục đích, tự phát, có chọn lựa nội dung, phương pháp giáo dục và hình thức đánh giá"
    ],
    "dung": 0,
-   "giaiThich": "Hoạt động giáo dục là quá trình tác động liên tục, có mục đích, có tổ chức, có sự chọn lựa về nội dung và phương pháp giáo dục, phương pháp đánh giá."
+   "giaiThich": "Hoạt động giáo dục là quá trình tác động liên tục, có mục đích, có tổ chức, có sự chọn lựa về nội dung và phương pháp giáo dục, phương pháp đánh giá. Các phương án nhiễu thay một số ý: “Thường xuyên” thay cho “Liên tục”; “tự phát” thay cho “có tổ chức”; “hình thức giáo dục” thay cho “phương pháp giáo dục”; “hình thức đánh giá” thay cho “phương pháp đánh giá”."
   },
   {
    "muc": "3.1.1",
    "mucDo": "Thông hiểu",
    "hoi": "Hoạt động giáo dục là quá trình tổ chức những gì cho học sinh với vai trò chủ đạo của giáo viên?",
    "pa": [
-    "Cuộc sống, hoạt động học tập, rèn luyện và các mối quan hệ gia đình, xã hội phong phú",
-    "Hoạt động học tập, rèn luyện, vui chơi và các mối quan hệ giao lưu đa dạng, phong phú",
+    "Cuộc sống, hoạt động dạy học, rèn luyện và các mối quan hệ gia đình, xã hội đa dạng, phong phú",
+    "Vui chơi, hoạt động học tập, rèn luyện và các mối quan hệ gia đình, xã hội đa dạng, phong phú",
     "Cuộc sống, hoạt động học tập, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú",
-    "Cuộc sống, hoạt động dạy học, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú"
+    "Vui chơi, hoạt động dạy học, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú"
    ],
    "dung": 2,
-   "giaiThich": "Hoạt động giáo dục là quá trình tổ chức cuộc sống, tổ chức hoạt động học tập, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú cho học sinh với vai trò chủ đạo của giáo viên – nhà giáo dục."
+   "giaiThich": "Hoạt động giáo dục là quá trình tổ chức cuộc sống, tổ chức hoạt động học tập, rèn luyện và các mối quan hệ giao lưu đa dạng, phong phú cho học sinh với vai trò chủ đạo của giáo viên – nhà giáo dục. Các phương án nhiễu thay một số ý: “Vui chơi” thay cho “Cuộc sống”; “dạy học” thay cho “học tập”; “gia đình, xã hội” thay cho “giao lưu”."
   },
   {
    "muc": "3.1.1",
@@ -347,12 +347,12 @@
    "hoi": "Trong hoạt động giáo dục, tác động sư phạm của nhà giáo dục diễn ra ở những môi trường nào?",
    "pa": [
     "Nhà trường, gia đình, cộng đồng",
-    "Nhà trường, tổ chức Đoàn – Đội, xã hội",
-    "Nhà trường, lớp học, gia đình",
+    "Nhà trường, lớp học, xã hội",
+    "Nhà trường, lớp học, cộng đồng",
     "Nhà trường, gia đình, xã hội"
    ],
    "dung": 3,
-   "giaiThich": "Hoạt động giáo dục là sự thống nhất biện chứng giữa tác động sư phạm của nhà giáo dục (trong nhà trường – gia đình – xã hội) và hoạt động tự giác, tích cực, chủ động của học sinh."
+   "giaiThich": "Hoạt động giáo dục là sự thống nhất biện chứng giữa tác động sư phạm của nhà giáo dục (trong nhà trường – gia đình – xã hội) và hoạt động tự giác, tích cực, chủ động của học sinh. Các phương án nhiễu thay một số ý: “lớp học” thay cho “gia đình”; “cộng đồng” thay cho “xã hội”."
   },
   {
    "muc": "3.1.1",

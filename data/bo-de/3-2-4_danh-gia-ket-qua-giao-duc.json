@@ -73,26 +73,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Phạm vi đánh giá kết quả giáo dục bao gồm những gì?",
    "pa": [
-    "Môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn, hoạt động ngoại khoá",
-    "Môn học bắt buộc, môn học lựa chọn, hoạt động trải nghiệm và nội dung giáo dục của địa phương",
+    "Môn học và hoạt động giáo dục bắt buộc, môn học và hoạt động ngoại khoá lựa chọn, nội dung giáo dục địa phương",
+    "Môn học và hoạt động trải nghiệm bắt buộc, môn học và chuyên đề học tập lựa chọn, nội dung giáo dục địa phương",
     "Môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn, môn học tự chọn",
-    "Môn học và hoạt động giáo dục bắt buộc, môn học tự chọn, hoạt động phục vụ cộng đồng"
+    "Môn học và hoạt động trải nghiệm bắt buộc, môn học và hoạt động ngoại khoá lựa chọn, môn học tự chọn"
    ],
    "dung": 2,
-   "giaiThich": "Phạm vi đánh giá gồm các môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn và môn học tự chọn."
+   "giaiThich": "Phạm vi đánh giá gồm các môn học và hoạt động giáo dục bắt buộc, môn học và chuyên đề học tập lựa chọn và môn học tự chọn. Các phương án nhiễu thay một số ý: “Môn học và hoạt động trải nghiệm bắt buộc” thay cho “Môn học và hoạt động giáo dục bắt buộc”; “môn học và hoạt động ngoại khoá lựa chọn” thay cho “môn học và chuyên đề học tập lựa chọn”; “nội dung giáo dục địa phương” thay cho “môn học tự chọn”."
   },
   {
    "muc": "3.2.4",
    "mucDo": "Nhận biết",
    "hoi": "Đối tượng đánh giá kết quả giáo dục là gì?",
    "pa": [
-    "Kết quả học tập, rèn luyện của học sinh, so sánh sự tiến bộ giữa các học sinh trong lớp",
-    "Sản phẩm và quá trình dạy học, giáo dục của giáo viên, ghi nhận kết quả thực hiện chương trình",
-    "Sản phẩm học tập của học sinh, ghi nhận mức độ ghi nhớ kiến thức, kĩ năng của học sinh",
+    "Sản phẩm và quá trình học tập, rèn luyện của học sinh, so sánh sự tiến bộ giữa các học sinh",
+    "Kết quả cuối cùng học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh",
+    "Kết quả cuối cùng học tập, rèn luyện của học sinh, so sánh sự tiến bộ giữa các học sinh",
     "Sản phẩm và quá trình học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh"
    ],
    "dung": 3,
-   "giaiThich": "Đối tượng đánh giá là sản phẩm và quá trình học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh."
+   "giaiThich": "Đối tượng đánh giá là sản phẩm và quá trình học tập, rèn luyện của học sinh, ghi nhận, khích lệ sự tiến bộ của học sinh. Các phương án nhiễu thay một số ý: “Kết quả cuối cùng” thay cho “Sản phẩm và quá trình”; “so sánh sự tiến bộ giữa các học sinh” thay cho “ghi nhận, khích lệ sự tiến bộ của học sinh”."
   },
   {
    "muc": "3.2.4",
@@ -127,11 +127,11 @@
    "pa": [
     "Đánh giá định tính và định lượng, thông qua đánh giá đầu vào và đánh giá cuối khoá",
     "Đánh giá định tính và định lượng, thông qua đánh giá thường xuyên và đánh giá định kì",
-    "Đánh giá chẩn đoán và đánh giá tổng kết, thông qua đánh giá thường xuyên và đánh giá định kì",
-    "Đánh giá bằng nhận xét và đánh giá bằng điểm số, thông qua đánh giá của giáo viên và nhà trường"
+    "Đánh giá chẩn đoán và tổng kết, thông qua đánh giá thường xuyên và đánh giá định kì",
+    "Đánh giá chẩn đoán và tổng kết, thông qua đánh giá đầu vào và đánh giá cuối khoá"
    ],
    "dung": 1,
-   "giaiThich": "Đánh giá bằng các hình thức định tính và định lượng thông qua đánh giá thường xuyên và đánh giá định kì ở cơ sở giáo dục, \"kết hợp giữa đánh giá bằng nhận xét và đánh giá bằng điểm số đối với các môn học\"."
+   "giaiThich": "Đánh giá bằng các hình thức định tính và định lượng thông qua đánh giá thường xuyên và đánh giá định kì ở cơ sở giáo dục, \"kết hợp giữa đánh giá bằng nhận xét và đánh giá bằng điểm số đối với các môn học\". Các phương án nhiễu thay một số ý: “chẩn đoán và tổng kết” thay cho “định tính và định lượng”; “đánh giá đầu vào và đánh giá cuối khoá” thay cho “đánh giá thường xuyên và đánh giá định kì”."
   },
   {
    "muc": "3.2.4",
@@ -151,13 +151,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Đối với các môn học kết hợp nhận xét và điểm số, sau mỗi học kì, cả năm học cần làm gì?",
    "pa": [
-    "Nhận xét kết quả học tập môn học; chỉ tính điểm trung bình các môn học, không tính điểm trung bình môn",
-    "Chỉ tính điểm trung bình môn học và điểm trung bình các môn học, không cần nhận xét sự tiến bộ",
-    "Nhận xét sự tiến bộ về thái độ, hành vi; xếp loại các môn học, không tính điểm trung bình các môn học",
+    "Nhận xét sự tiến bộ về thái độ, hành vi, kết quả học tập; tính điểm trung bình môn học, không tính điểm trung bình các môn học",
+    "Nhận xét sự tiến bộ về kết quả học tập môn học; tính điểm trung bình môn học và điểm trung bình các môn học",
+    "Nhận xét sự tiến bộ về kết quả học tập môn học; tính điểm trung bình môn học, không tính điểm trung bình các môn học",
     "Nhận xét sự tiến bộ về thái độ, hành vi, kết quả học tập; tính điểm trung bình môn học và điểm trung bình các môn học"
    ],
    "dung": 3,
-   "giaiThich": "Với môn kết hợp nhận xét và điểm số: nhận xét sự tiến bộ về thái độ, hành vi, kết quả học tập môn học sau mỗi học kì, cả năm học; tính điểm trung bình môn học và tính điểm trung bình các môn học sau mỗi học kì, cả năm học."
+   "giaiThich": "Với môn kết hợp nhận xét và điểm số: nhận xét sự tiến bộ về thái độ, hành vi, kết quả học tập môn học sau mỗi học kì, cả năm học; tính điểm trung bình môn học và tính điểm trung bình các môn học sau mỗi học kì, cả năm học. Các phương án nhiễu thay một số ý: “kết quả học tập môn học” thay cho “thái độ, hành vi, kết quả học tập”; “điểm trung bình môn học, không tính điểm trung bình các môn học” thay cho “điểm trung bình môn học và điểm trung bình các môn học”."
   },
   {
    "muc": "3.2.4",
@@ -165,12 +165,12 @@
    "hoi": "Điền vào chỗ trống: \"Đánh giá thường xuyên do (1)…… tổ chức; kết hợp đánh giá của (2)……; trong đó đánh giá của (3)…… là quan trọng nhất\"",
    "pa": [
     "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của giáo viên quan trọng nhất",
-    "Cơ sở giáo dục tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của giáo viên quan trọng nhất",
-    "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của cha mẹ quan trọng nhất",
-    "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, nhà trường, cha mẹ học sinh; đánh giá của giáo viên quan trọng nhất"
+    "Giáo viên phụ trách môn học tổ chức; kết hợp giáo viên, nhà trường, cha mẹ học sinh; đánh giá của cha mẹ quan trọng nhất",
+    "Cơ sở giáo dục tổ chức; kết hợp giáo viên, cha mẹ, bản thân học sinh, học sinh khác; đánh giá của cha mẹ quan trọng nhất",
+    "Cơ sở giáo dục tổ chức; kết hợp giáo viên, nhà trường, cha mẹ học sinh; đánh giá của giáo viên quan trọng nhất"
    ],
    "dung": 0,
-   "giaiThich": "Đánh giá thường xuyên do giáo viên phụ trách môn học tổ chức, kết hợp đánh giá của giáo viên, của cha mẹ học sinh, của bản thân học sinh được đánh giá và của các học sinh khác, trong đó đánh giá của giáo viên là quan trọng nhất."
+   "giaiThich": "Đánh giá thường xuyên do giáo viên phụ trách môn học tổ chức, kết hợp đánh giá của giáo viên, của cha mẹ học sinh, của bản thân học sinh được đánh giá và của các học sinh khác, trong đó đánh giá của giáo viên là quan trọng nhất. Các phương án nhiễu thay một số ý: “Cơ sở giáo dục” thay cho “Giáo viên phụ trách môn học”; “giáo viên, nhà trường, cha mẹ học sinh” thay cho “giáo viên, cha mẹ, bản thân học sinh, học sinh khác”; “cha mẹ” thay cho “giáo viên”."
   },
   {
    "muc": "3.2.4",
@@ -203,13 +203,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Kĩ thuật, công cụ đánh giá thường xuyên nào được tài liệu nêu?",
    "pa": [
-    "Phiếu quan sát, bảng điểm, sổ theo dõi, hỏi – đáp nhanh, kịch bản phỏng vấn",
-    "Phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, đề thi học kì, kịch bản phỏng vấn",
+    "Phiếu quan sát, bảng điểm, sổ chủ nhiệm, hỏi – đáp nhanh, bài thi cuối năm",
+    "Phiếu đánh giá, bảng kiểm tra, sổ chủ nhiệm, đề thi học kì, kịch bản phỏng vấn",
     "Phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, hỏi – đáp nhanh, kịch bản phỏng vấn",
-    "Phiếu đánh giá, bảng kiểm tra, sổ chủ nhiệm, hỏi – đáp nhanh, bài thi cuối năm"
+    "Phiếu đánh giá, bảng điểm, nhật kí ghi chép, đề thi học kì, bài thi cuối năm"
    ],
    "dung": 2,
-   "giaiThich": "Các kĩ thuật, công cụ gồm phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, hỏi – đáp nhanh, sản phẩm học sinh, bài trắc nghiệm, bài thực hành, dự án học tập, bài báo cáo, trình diễn thực, phiếu hỏi, kịch bản phỏng vấn... tạo cơ hội để học sinh tham gia tích cực vào quá trình đánh giá."
+   "giaiThich": "Các kĩ thuật, công cụ gồm phiếu quan sát, bảng kiểm tra, nhật kí ghi chép, hỏi – đáp nhanh, sản phẩm học sinh, bài trắc nghiệm, bài thực hành, dự án học tập, bài báo cáo, trình diễn thực, phiếu hỏi, kịch bản phỏng vấn... tạo cơ hội để học sinh tham gia tích cực vào quá trình đánh giá. Các phương án nhiễu thay một số ý: “Phiếu đánh giá” thay cho “Phiếu quan sát”; “bảng điểm” thay cho “bảng kiểm tra”; “sổ chủ nhiệm” thay cho “nhật kí ghi chép”; “đề thi học kì” thay cho “hỏi – đáp nhanh”; “bài thi cuối năm” thay cho “kịch bản phỏng vấn”."
   }
  ]
 }

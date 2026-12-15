@@ -47,13 +47,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Hình thức tổ chức giáo dục ở trường phổ thông tuỳ thuộc vào những yếu tố nào?",
    "pa": [
-    "Quan hệ, nội dung, phương pháp, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí",
-    "Quan hệ, phương thức tổ chức, điều khiển, mục tiêu, thời gian, không gian, quy mô tổ chức",
+    "Quan hệ, phương thức tổ chức, điều khiển, mục tiêu, thời gian, kinh phí, quy mô tổ chức, vị trí địa lí",
+    "Quan hệ, nội dung, phương pháp, điều khiển, địa điểm, thời gian, kinh phí, quy mô tổ chức, chương trình",
     "Quan hệ, phương thức tổ chức, điều khiển, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí",
-    "Quan hệ, phương thức tổ chức, điều khiển, địa điểm, thời gian, kinh phí, quy mô tổ chức, chương trình"
+    "Quan hệ, nội dung, phương pháp, điều khiển, mục tiêu, thời gian, không gian, quy mô tổ chức, chương trình"
    ],
    "dung": 2,
-   "giaiThich": "Hình thức giáo dục tuỳ thuộc vào những mối quan hệ, phương thức tổ chức, điều khiển của nhà giáo dục và người được giáo dục, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí..."
+   "giaiThich": "Hình thức giáo dục tuỳ thuộc vào những mối quan hệ, phương thức tổ chức, điều khiển của nhà giáo dục và người được giáo dục, địa điểm, thời gian, không gian, quy mô tổ chức, vị trí địa lí. Các phương án nhiễu thay một số ý: “nội dung, phương pháp” thay cho “phương thức tổ chức”; “mục tiêu” thay cho “địa điểm”; “kinh phí” thay cho “không gian”; “chương trình” thay cho “vị trí địa lí”."
   },
   {
    "muc": "3.2.3",
@@ -113,12 +113,12 @@
    "hoi": "Các hoạt động học tập của học sinh theo Chương trình 2018 bao gồm những hoạt động nào?",
    "pa": [
     "Hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động thực hành",
-    "Hoạt động khám phá vấn đề, hoạt động hợp tác và hoạt động thực hành",
+    "Hoạt động khám phá vấn đề, hoạt động hợp tác và hoạt động trải nghiệm",
     "Hoạt động tìm hiểu vấn đề, hoạt động luyện tập và hoạt động trải nghiệm",
-    "Hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động đánh giá"
+    "Hoạt động tìm hiểu vấn đề, hoạt động hợp tác và hoạt động thực hành"
    ],
    "dung": 0,
-   "giaiThich": "Các hoạt động học tập gồm hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động thực hành (ứng dụng những điều đã học để phát hiện và giải quyết vấn đề có thực trong đời sống)."
+   "giaiThich": "Các hoạt động học tập gồm hoạt động khám phá vấn đề, hoạt động luyện tập và hoạt động thực hành (ứng dụng những điều đã học để phát hiện và giải quyết vấn đề có thực trong đời sống). Các phương án nhiễu thay một số ý: “tìm hiểu” thay cho “khám phá”; “hợp tác” thay cho “luyện tập”; “trải nghiệm” thay cho “thực hành”."
   },
   {
    "muc": "3.2.3",
@@ -307,13 +307,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Nhóm phương pháp khám phá, thực hành, trải nghiệm gồm những phương pháp cụ thể nào?",
    "pa": [
-    "Giải quyết vấn đề; thực hành; thi đua; tổ chức dự án",
-    "Giải quyết vấn đề; đàm thoại; hợp tác trong nhóm; tổ chức dự án",
-    "Thuyết trình; thực hành; hợp tác trong nhóm; tổ chức dự án",
+    "Giải quyết vấn đề; thi đua; đàm thoại; tổ chức dự án",
+    "Thuyết trình; thực hành; đàm thoại; khen thưởng",
+    "Thuyết trình; thi đua; hợp tác trong nhóm; khen thưởng",
     "Giải quyết vấn đề; thực hành; hợp tác trong nhóm; tổ chức dự án"
    ],
    "dung": 3,
-   "giaiThich": "Gồm bốn phương pháp: giải quyết vấn đề; thực hành; hợp tác trong nhóm; tổ chức dự án. Thi đua thuộc nhóm kích thích, điều chỉnh; đàm thoại, thuyết trình thuộc nhóm sử dụng ngôn ngữ."
+   "giaiThich": "Gồm bốn phương pháp: giải quyết vấn đề; thực hành; hợp tác trong nhóm; tổ chức dự án. Các phương án nhiễu thay một số ý: “Thuyết trình” thay cho “Giải quyết vấn đề” (thuộc nhóm sử dụng ngôn ngữ); “thi đua” thay cho “thực hành” (thuộc nhóm kích thích, điều chỉnh); “đàm thoại” thay cho “hợp tác trong nhóm” (thuộc nhóm sử dụng ngôn ngữ); “khen thưởng” thay cho “tổ chức dự án” (thuộc nhóm kích thích, điều chỉnh)."
   },
   {
    "muc": "3.2.3",
@@ -439,11 +439,11 @@
    "pa": [
     "Tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức tổng kết và rút kinh nghiệm",
     "Nhận biết vấn đề; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả",
-    "Chuẩn bị nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; báo cáo và đánh giá nhóm",
+    "Nhận biết vấn đề; tổ chức hoạt động hợp tác trong nhóm; tổ chức tổng kết và rút kinh nghiệm",
     "Tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả"
    ],
    "dung": 3,
-   "giaiThich": "Tiến trình gồm ba bước: tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả của hoạt động hợp tác nhóm."
+   "giaiThich": "Tiến trình gồm ba bước: tổ chức nhóm học tập; tổ chức hoạt động hợp tác trong nhóm; tổ chức trình bày và đánh giá kết quả của hoạt động hợp tác nhóm. Các phương án nhiễu thay một số ý: “Nhận biết vấn đề” thay cho “Tổ chức nhóm học tập” (bước đầu của phương pháp giải quyết vấn đề); “tổ chức tổng kết và rút kinh nghiệm” thay cho “tổ chức trình bày và đánh giá kết quả”."
   },
   {
    "muc": "3.2.3",
@@ -477,12 +477,12 @@
    "hoi": "Phương pháp tổ chức dự án có những đặc điểm nào?",
    "pa": [
     "Định hướng thực tiễn; định hướng học sinh; định hướng sản phẩm",
-    "Định hướng thực tiễn; định hướng học sinh; định hướng mục tiêu",
-    "Định hướng nội dung; định hướng học sinh; định hướng sản phẩm",
-    "Định hướng thực tiễn; định hướng giáo viên; định hướng sản phẩm"
+    "Định hướng thực tiễn; định hướng giáo viên; định hướng mục tiêu",
+    "Định hướng nội dung; định hướng học sinh; định hướng mục tiêu",
+    "Định hướng nội dung; định hướng giáo viên; định hướng sản phẩm"
    ],
    "dung": 0,
-   "giaiThich": "Ba đặc điểm: định hướng thực tiễn, định hướng học sinh, định hướng sản phẩm."
+   "giaiThich": "Ba đặc điểm: định hướng thực tiễn, định hướng học sinh, định hướng sản phẩm. Các phương án nhiễu thay một số ý: “nội dung” thay cho “thực tiễn”; “giáo viên” thay cho “học sinh”; “mục tiêu” thay cho “sản phẩm”."
   },
   {
    "muc": "3.2.3",
@@ -529,25 +529,25 @@
    "hoi": "Điền vào chỗ trống: \"Phương pháp tổ chức dự án tiến hành theo (1)…… giai đoạn, gồm: (2)……\"",
    "pa": [
     "Ba giai đoạn: chuẩn bị dự án; thực hiện dự án; báo cáo và đánh giá dự án",
-    "Ba giai đoạn: lập kế hoạch dự án; thực hiện dự án; báo cáo và đánh giá dự án",
-    "Bốn giai đoạn: chuẩn bị, thực hiện, báo cáo, đánh giá dự án",
-    "Ba giai đoạn: chuẩn bị dự án; thực hiện dự án; tổng kết và rút kinh nghiệm"
+    "Ba giai đoạn: lập kế hoạch dự án; thực hiện dự án; tổng kết và rút kinh nghiệm",
+    "Bốn giai đoạn: chuẩn bị dự án; thực hiện dự án; tổng kết và rút kinh nghiệm",
+    "Bốn giai đoạn: lập kế hoạch dự án; thực hiện dự án; báo cáo và đánh giá dự án"
    ],
    "dung": 0,
-   "giaiThich": "Ba giai đoạn: 1) chuẩn bị dự án; 2) thực hiện dự án; 3) báo cáo và đánh giá dự án."
+   "giaiThich": "Ba giai đoạn: 1) chuẩn bị dự án; 2) thực hiện dự án; 3) báo cáo và đánh giá dự án. Các phương án nhiễu thay một số ý: “Bốn” thay cho “Ba”; “lập kế hoạch dự án” thay cho “chuẩn bị dự án” (là một bước trong giai đoạn chuẩn bị); “tổng kết và rút kinh nghiệm” thay cho “báo cáo và đánh giá dự án”."
   },
   {
    "muc": "3.2.3",
    "mucDo": "Nhận biết",
    "hoi": "Giai đoạn chuẩn bị dự án gồm những công việc nào?",
    "pa": [
-    "Đề xuất ý tưởng và chọn chủ đề; chia nhóm và nhận nhiệm vụ; thu thập tài liệu",
+    "Đề xuất ý tưởng và chọn chủ đề; tiến hành các thí nghiệm; báo cáo sản phẩm",
     "Đề xuất ý tưởng và chọn chủ đề; chia nhóm và nhận nhiệm vụ; lập kế hoạch",
-    "Đề xuất ý tưởng và chọn chủ đề; lập kế hoạch; tiến hành các thí nghiệm",
-    "Chia nhóm và nhận nhiệm vụ; lập kế hoạch; báo cáo sản phẩm"
+    "Thu thập tài liệu; chia nhóm và nhận nhiệm vụ; báo cáo sản phẩm",
+    "Thu thập tài liệu; tiến hành các thí nghiệm; lập kế hoạch"
    ],
    "dung": 1,
-   "giaiThich": "Chuẩn bị dự án gồm đề xuất ý tưởng, chọn chủ đề; chia nhóm và nhận nhiệm vụ; lập kế hoạch. Sản phẩm của giai đoạn này là bản kế hoạch dự án."
+   "giaiThich": "Chuẩn bị dự án gồm đề xuất ý tưởng, chọn chủ đề; chia nhóm và nhận nhiệm vụ; lập kế hoạch. Các phương án nhiễu thay một số ý: “Thu thập tài liệu” thay cho “Đề xuất ý tưởng và chọn chủ đề” (thuộc giai đoạn thực hiện); “tiến hành các thí nghiệm” thay cho “chia nhóm và nhận nhiệm vụ” (thuộc giai đoạn thực hiện); “báo cáo sản phẩm” thay cho “lập kế hoạch” (thuộc giai đoạn báo cáo)."
   },
   {
    "muc": "3.2.3",
@@ -606,13 +606,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Nhóm phương pháp kích thích và điều chỉnh hoạt động của học sinh gồm những phương pháp cụ thể nào?",
    "pa": [
-    "Thi đua; khen thưởng; đàm thoại",
-    "Thi đua; trách phạt; hợp tác trong nhóm",
-    "Khen thưởng; trách phạt; thuyết trình",
+    "Thi đua; hợp tác trong nhóm; thuyết trình",
+    "Đàm thoại; khen thưởng; thuyết trình",
+    "Đàm thoại; hợp tác trong nhóm; trách phạt",
     "Thi đua; khen thưởng; trách phạt"
    ],
    "dung": 3,
-   "giaiThich": "Nhóm kích thích và điều chỉnh hoạt động của học sinh gồm thi đua, khen thưởng, trách phạt."
+   "giaiThich": "Nhóm kích thích và điều chỉnh hoạt động của học sinh gồm thi đua, khen thưởng, trách phạt. Các phương án nhiễu thay một số ý: “Đàm thoại” thay cho “Thi đua” (thuộc nhóm sử dụng ngôn ngữ); “hợp tác trong nhóm” thay cho “khen thưởng” (thuộc nhóm khám phá, thực hành, trải nghiệm); “thuyết trình” thay cho “trách phạt” (thuộc nhóm sử dụng ngôn ngữ)."
   },
   {
    "muc": "3.2.3",
@@ -646,12 +646,12 @@
    "hoi": "Khi sử dụng phương pháp thi đua, nhà giáo dục cần đảm bảo yêu cầu nào?",
    "pa": [
     "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục",
-    "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức trang trọng, nghiêm túc; khách quan, công bằng, có tính cạnh tranh",
-    "Mục đích khái quát, định hướng chung; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục",
-    "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; công bằng, kịp thời, có tính khen thưởng"
+    "Mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức trang trọng, nghiêm túc; công bằng, kịp thời, có ý nghĩa giáo dục",
+    "Mục đích khái quát, định hướng chung; hình thức sinh động, hấp dẫn; công bằng, kịp thời, có tính cạnh tranh",
+    "Mục đích khái quát, định hướng chung; hình thức trang trọng, nghiêm túc; khách quan, trung thực, có tính cạnh tranh"
    ],
    "dung": 0,
-   "giaiThich": "Thi đua cần: tổ chức, động viên học sinh tích cực, tự giác; mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục; uốn nắn, theo dõi, sơ kết, tổng kết, đánh giá kịp thời, công bằng, đúng mực."
+   "giaiThich": "Thi đua cần: tổ chức, động viên học sinh tích cực, tự giác; mục đích cụ thể, rõ ràng, có tính thuyết phục; hình thức sinh động, hấp dẫn; khách quan, trung thực, có ý nghĩa giáo dục; uốn nắn, theo dõi, sơ kết, tổng kết, đánh giá kịp thời, công bằng, đúng mực. Các phương án nhiễu thay một số ý: “khái quát, định hướng chung” thay cho “cụ thể, rõ ràng, có tính thuyết phục”; “trang trọng, nghiêm túc” thay cho “sinh động, hấp dẫn”; “công bằng, kịp thời” thay cho “khách quan, trung thực” (thuộc ý sơ kết, tổng kết, đánh giá); “tính cạnh tranh” thay cho “ý nghĩa giáo dục”."
   },
   {
    "muc": "3.2.3",
@@ -671,26 +671,26 @@
    "mucDo": "Thông hiểu",
    "hoi": "Phương pháp khen thưởng có tác dụng gì đối với tâm lí học sinh?",
    "pa": [
-    "Kích thích cảm giác hối hận, lo lắng, tâm lí thận trọng, niềm tin vào sự công bằng",
-    "Kích thích cảm giác vui sướng, phấn khởi, tâm lí cạnh tranh, niềm tin vào tập thể",
+    "Kích thích cảm giác vui sướng, phấn khởi, tâm lí cạnh tranh, niềm tin vào nhà giáo dục",
     "Kích thích cảm giác tự hào, hưởng ứng, tâm lí tích cực, niềm tin vào nhà giáo dục",
+    "Kích thích cảm giác tự hào, hưởng ứng, tâm lí cạnh tranh, niềm tin vào năng lực của mình",
     "Kích thích cảm giác vui sướng, phấn khởi, tâm lí tích cực, niềm tin vào năng lực của mình"
    ],
    "dung": 3,
-   "giaiThich": "Khen thưởng có tác dụng kích thích cảm giác vui sướng, phấn khởi, tâm lí tích cực, niềm tin vào năng lực của mình để nỗ lực hoạt động, củng cố và phát huy thành tích đã đạt được."
+   "giaiThich": "Khen thưởng có tác dụng kích thích cảm giác vui sướng, phấn khởi, tâm lí tích cực, niềm tin vào năng lực của mình để nỗ lực hoạt động, củng cố và phát huy thành tích đã đạt được. Các phương án nhiễu thay một số ý: “tự hào, hưởng ứng” thay cho “vui sướng, phấn khởi”; “cạnh tranh” thay cho “tích cực”; “nhà giáo dục” thay cho “năng lực của mình”."
   },
   {
    "muc": "3.2.3",
    "mucDo": "Nhận biết",
    "hoi": "Các hình thức khen thưởng gồm những gì?",
    "pa": [
-    "Tỏ thái độ đồng tình, ủng hộ hoặc lời khen; biểu dương, tuyên dương; nhắc nhở, phê bình, khiển trách",
+    "Tỏ thái độ đồng tình, ủng hộ hoặc lời khen; khiển trách, cảnh cáo; trách phạt bằng việc làm",
     "Tỏ thái độ đồng tình, ủng hộ hoặc lời khen; biểu dương, tuyên dương; cấp giấy khen, bằng khen, thưởng tiền hay hiện vật",
-    "Biểu dương, tuyên dương; cấp giấy khen, bằng khen; nhận xét, cảnh cáo, đuổi học",
-    "Tỏ thái độ đồng tình, ủng hộ; cấp giấy khen; trách phạt bằng việc làm và thưởng hiện vật"
+    "Nhắc nhở, phê bình; biểu dương, tuyên dương; trách phạt bằng việc làm",
+    "Nhắc nhở, phê bình; khiển trách, cảnh cáo; cấp giấy khen, bằng khen, thưởng tiền hay hiện vật"
    ],
    "dung": 1,
-   "giaiThich": "Các hình thức khen thưởng: tỏ thái độ đồng tình, ủng hộ hoặc có lời khen trực tiếp hay gián tiếp; biểu dương, tuyên dương; cấp giấy khen, bằng khen, thưởng tiền hay hiện vật... tuỳ sự tiến bộ, thành tích của học sinh."
+   "giaiThich": "Các hình thức khen thưởng: tỏ thái độ đồng tình, ủng hộ hoặc có lời khen trực tiếp hay gián tiếp; biểu dương, tuyên dương; cấp giấy khen, bằng khen, thưởng tiền hay hiện vật... tuỳ sự tiến bộ, thành tích của học sinh. Các phương án nhiễu thay một số ý: “Nhắc nhở, phê bình” thay cho “Tỏ thái độ đồng tình, ủng hộ hoặc lời khen” (hình thức trách phạt); “khiển trách, cảnh cáo” thay cho “biểu dương, tuyên dương” (hình thức trách phạt); “trách phạt bằng việc làm” thay cho “cấp giấy khen, bằng khen, thưởng tiền hay hiện vật” (hình thức trách phạt)."
   },
   {
    "muc": "3.2.3",
@@ -710,13 +710,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Khen thưởng phải đảm bảo yêu cầu nào về cách thực hiện?",
    "pa": [
-    "Công khai, khách quan, thường xuyên, đúng lúc, đúng chỗ",
-    "Công bằng, khách quan, kịp thời, đúng mức, đúng người",
+    "Công bằng, nghiêm túc, thường xuyên, đúng lúc, đúng người",
+    "Công khai, khách quan, thường xuyên, đúng mức, đúng chỗ",
     "Công bằng, khách quan, kịp thời, đúng lúc, đúng chỗ",
-    "Công bằng, nghiêm túc, kịp thời, đúng lúc, đúng quy định"
+    "Công khai, nghiêm túc, kịp thời, đúng mức, đúng người"
    ],
    "dung": 2,
-   "giaiThich": "Khen thưởng phải công bằng, khách quan, kịp thời, đúng lúc, đúng chỗ; chú ý đặc điểm lứa tuổi, tính cách học sinh và tạo tâm thế đúng đắn khi được khen."
+   "giaiThich": "Khen thưởng phải công bằng, khách quan, kịp thời, đúng lúc, đúng chỗ; chú ý đặc điểm lứa tuổi, tính cách học sinh và tạo tâm thế đúng đắn khi được khen. Các phương án nhiễu thay một số ý: “Công khai” thay cho “Công bằng”; “nghiêm túc” thay cho “khách quan”; “thường xuyên” thay cho “kịp thời”; “đúng mức” thay cho “đúng lúc”; “đúng người” thay cho “đúng chỗ”."
   },
   {
    "muc": "3.2.3",
@@ -736,13 +736,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Các hình thức trách phạt được tài liệu nêu gồm những gì?",
    "pa": [
-    "Nhắc nhở; phê bình; hạ hạnh kiểm; đuổi học hay trách phạt bằng việc làm",
+    "Nhắc nhở; hạ hạnh kiểm; phạt tiền; đuổi học hay trách phạt bằng việc làm",
     "Nhắc nhở; phê bình; khiển trách, cảnh cáo; đuổi học hay trách phạt bằng việc làm",
-    "Tỏ thái độ không đồng tình; phê bình; khiển trách; cảnh cáo hay phạt tiền",
-    "Nhắc nhở; phê bình; khiển trách, cảnh cáo; đình chỉ học hay phạt bằng thể chất"
+    "Tỏ thái độ không đồng tình; phê bình; phạt tiền; đình chỉ học hay phạt bằng thể chất",
+    "Tỏ thái độ không đồng tình; hạ hạnh kiểm; khiển trách, cảnh cáo; đình chỉ học hay phạt bằng thể chất"
    ],
    "dung": 1,
-   "giaiThich": "Hình thức trách phạt tuỳ loại hành vi sai lệch, tính chất, phạm vi và mức độ tác hại: nhắc nhở; phê bình; khiển trách, cảnh cáo; đuổi học hay trách phạt bằng việc làm..."
+   "giaiThich": "Hình thức trách phạt tuỳ loại hành vi sai lệch, tính chất, phạm vi và mức độ tác hại: nhắc nhở; phê bình; khiển trách, cảnh cáo; đuổi học hay trách phạt bằng việc làm. Các phương án nhiễu thay một số ý: “Tỏ thái độ không đồng tình” thay cho “Nhắc nhở”; “hạ hạnh kiểm” thay cho “phê bình”; “phạt tiền” thay cho “khiển trách, cảnh cáo”; “đình chỉ học hay phạt bằng thể chất” thay cho “đuổi học hay trách phạt bằng việc làm”."
   },
   {
    "muc": "3.2.3",

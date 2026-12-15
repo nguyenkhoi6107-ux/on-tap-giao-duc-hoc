@@ -21,26 +21,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Một trong những đặc điểm của hoạt động giáo dục là có những tính chất nào ở mức cao?",
    "pa": [
-    "Tính khoa học, tính nhân văn và tính sáng tạo",
-    "Tính khoa học, tính nghệ thuật và tính lịch sử",
-    "Tính tổ chức, tính nghệ thuật và tính sáng tạo",
+    "Tính khoa học, tính nhân văn và tính lịch sử",
+    "Tính tổ chức, tính nghệ thuật và tính lịch sử",
+    "Tính tổ chức, tính nhân văn và tính sáng tạo",
     "Tính khoa học, tính nghệ thuật và tính sáng tạo"
    ],
    "dung": 3,
-   "giaiThich": "Một trong những đặc điểm của hoạt động giáo dục là tính khoa học, tính nghệ thuật và tính sáng tạo cao."
+   "giaiThich": "Một trong những đặc điểm của hoạt động giáo dục là tính khoa học, tính nghệ thuật và tính sáng tạo cao. Các phương án nhiễu thay một số ý: “tổ chức” thay cho “khoa học”; “nhân văn” thay cho “nghệ thuật”; “lịch sử” thay cho “sáng tạo”."
   },
   {
    "muc": "3.2.6",
    "mucDo": "Thông hiểu",
    "hoi": "Người giáo viên phải ứng xử, giải quyết tình huống giáo dục trên cơ sở nào?",
    "pa": [
-    "Khoa học tâm lí và giáo dục, kinh nghiệm giảng dạy, bản lĩnh sư phạm vững vàng, thông minh, nghiêm khắc",
-    "Khoa học quản lí và giáo dục, cái tâm trong sáng, vị tha, bản lĩnh sư phạm vững vàng, thông minh, dũng cảm",
-    "Khoa học tâm lí và giáo dục, cái tâm trong sáng, công bằng, bản lĩnh chính trị vững vàng, thông minh, dũng cảm",
+    "Khoa học tâm lí và giáo dục, kinh nghiệm giảng dạy, bản lĩnh chính trị vững vàng, thông minh, dũng cảm",
+    "Khoa học quản lí và giáo dục, cái tâm trong sáng, vị tha, bản lĩnh chính trị vững vàng, thông minh, nghiêm khắc",
+    "Khoa học quản lí và giáo dục, kinh nghiệm giảng dạy, bản lĩnh sư phạm vững vàng, thông minh, nghiêm khắc",
     "Khoa học tâm lí và giáo dục, cái tâm trong sáng, vị tha, bản lĩnh sư phạm vững vàng, thông minh, dũng cảm"
    ],
    "dung": 3,
-   "giaiThich": "Giáo viên phải ứng xử, giải quyết các tình huống trên cơ sở khoa học tâm lí và giáo dục, xuất phát từ cái tâm trong sáng, vị tha, có bản lĩnh sư phạm vững vàng, thông minh, dũng cảm mới giải quyết thành công."
+   "giaiThich": "Giáo viên phải ứng xử, giải quyết các tình huống trên cơ sở khoa học tâm lí và giáo dục, xuất phát từ cái tâm trong sáng, vị tha, có bản lĩnh sư phạm vững vàng, thông minh, dũng cảm mới giải quyết thành công. Các phương án nhiễu thay một số ý: “quản lí” thay cho “tâm lí”; “kinh nghiệm giảng dạy” thay cho “cái tâm trong sáng, vị tha”; “chính trị” thay cho “sư phạm”; “nghiêm khắc” thay cho “dũng cảm”."
   },
   {
    "muc": "3.2.6",

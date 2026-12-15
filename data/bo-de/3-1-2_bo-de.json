@@ -61,12 +61,12 @@
    "hoi": "Mục đích giáo dục, mục tiêu giáo dục có thể khác nhau theo những yếu tố nào?",
    "pa": [
     "Mỗi quốc gia, mỗi thời kì, mỗi cấp học",
-    "Mỗi quốc gia, mỗi nhà trường, mỗi lớp học",
-    "Mỗi thời kì, mỗi cấp học, mỗi môn học",
-    "Mỗi quốc gia, mỗi dân tộc, mỗi cấp học"
+    "Mỗi quốc gia, mỗi nhà trường, mỗi môn học",
+    "Mỗi dân tộc, mỗi thời kì, mỗi môn học",
+    "Mỗi dân tộc, mỗi nhà trường, mỗi cấp học"
    ],
    "dung": 0,
-   "giaiThich": "Ở mỗi quốc gia khác nhau, mỗi thời kì khác nhau, mỗi cấp học khác nhau có thể có mục đích giáo dục, mục tiêu giáo dục khác nhau."
+   "giaiThich": "Ở mỗi quốc gia khác nhau, mỗi thời kì khác nhau, mỗi cấp học khác nhau có thể có mục đích giáo dục, mục tiêu giáo dục khác nhau. Các phương án nhiễu thay một số ý: “dân tộc” thay cho “quốc gia”; “nhà trường” thay cho “thời kì”; “môn học” thay cho “cấp học”."
   },
   {
    "muc": "3.1.2",
@@ -125,13 +125,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Trong gia đình, nhân tố nào ảnh hưởng đến học sinh theo tài liệu?",
    "pa": [
-    "Ông bà, cha mẹ, anh em, nhóm bạn, điều kiện kinh tế của gia đình",
+    "Ông bà, cha mẹ, anh em, nhóm bạn, điều kiện kinh tế, văn hoá của gia đình",
     "Ông bà, cha mẹ, anh em, nếp sống, điều kiện kinh tế, chính trị của gia đình",
-    "Ông bà, cha mẹ, họ hàng, nếp sống, các tổ chức xã hội địa phương",
-    "Cha mẹ, anh em, nếp sống, phim ảnh, sách báo, điều kiện kinh tế"
+    "Ông bà, cha mẹ, họ hàng, nếp sống, điều kiện kinh tế, văn hoá của gia đình",
+    "Ông bà, cha mẹ, họ hàng, nhóm bạn, điều kiện kinh tế, chính trị của gia đình"
    ],
    "dung": 1,
-   "giaiThich": "Trong gia đình có tác động của ông bà, cha, mẹ, anh em, của nếp sống, điều kiện kinh tế, chính trị của gia đình."
+   "giaiThich": "Trong gia đình có tác động của ông bà, cha, mẹ, anh em, của nếp sống, điều kiện kinh tế, chính trị của gia đình. Các phương án nhiễu thay một số ý: “họ hàng” thay cho “anh em”; “nhóm bạn” thay cho “nếp sống”; “văn hoá” thay cho “chính trị”."
   },
   {
    "muc": "3.1.2",
@@ -308,12 +308,12 @@
    "hoi": "Các hoạt động giáo dục bộ phận trong hoạt động giáo dục tổng thể gồm những hoạt động nào?",
    "pa": [
     "Hoạt động dạy học; hoạt động giáo dục, trải nghiệm trong nhà trường; hoạt động tự giáo dục của học sinh",
-    "Hoạt động dạy học; hoạt động giáo dục ngoài giờ; hoạt động của gia đình; hoạt động tự giáo dục",
-    "Hoạt động dạy học; hoạt động giáo dục, trải nghiệm; hoạt động quản lí của nhà trường",
-    "Hoạt động giảng dạy; hoạt động học tập; hoạt động tự giáo dục của học sinh"
+    "Hoạt động dạy học; hoạt động giáo dục của gia đình; hoạt động quản lí của nhà trường",
+    "Hoạt động giảng dạy; hoạt động giáo dục, trải nghiệm trong nhà trường; hoạt động quản lí của nhà trường",
+    "Hoạt động giảng dạy; hoạt động giáo dục của gia đình; hoạt động tự giáo dục của học sinh"
    ],
    "dung": 0,
-   "giaiThich": "Gồm hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và hoạt động tự giáo dục của học sinh."
+   "giaiThich": "Gồm hoạt động dạy học, hoạt động giáo dục, trải nghiệm trong nhà trường và hoạt động tự giáo dục của học sinh. Các phương án nhiễu thay một số ý: “Hoạt động giảng dạy” thay cho “Hoạt động dạy học”; “hoạt động giáo dục của gia đình” thay cho “hoạt động giáo dục, trải nghiệm trong nhà trường”; “hoạt động quản lí của nhà trường” thay cho “hoạt động tự giáo dục của học sinh”."
   },
   {
    "muc": "3.1.2",
@@ -346,13 +346,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Chức năng trội của hoạt động trải nghiệm, hướng nghiệp cùng các hoạt động giáo dục khác là gì?",
    "pa": [
-    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn đặc thù",
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn đặc thù",
     "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống, phát triển năng lực tâm lí – xã hội",
-    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực chuyên môn",
-    "Tổ chức, hướng dẫn học sinh hình thành hệ thống giá trị, rèn luyện kĩ năng sống, phát triển năng lực tự học, tự giáo dục"
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng sống, phát triển năng lực chuyên môn đặc thù",
+    "Tổ chức, hướng dẫn học sinh lĩnh hội hệ thống tri thức khoa học, rèn luyện kĩ năng, kĩ xảo, phát triển năng lực tâm lí – xã hội"
    ],
    "dung": 1,
-   "giaiThich": "Chức năng trội của hoạt động trải nghiệm, hướng nghiệp cùng các hoạt động giáo dục khác là tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống, phát triển năng lực tâm lí – xã hội."
+   "giaiThich": "Chức năng trội của hoạt động trải nghiệm, hướng nghiệp cùng các hoạt động giáo dục khác là tổ chức, hướng dẫn học sinh lĩnh hội hệ thống giá trị, chuẩn mực xã hội, rèn luyện kĩ năng sống, phát triển năng lực tâm lí – xã hội. Các phương án nhiễu thay một số ý: “tri thức khoa học” thay cho “giá trị, chuẩn mực xã hội”; “kĩ năng, kĩ xảo” thay cho “kĩ năng sống”; “chuyên môn đặc thù” thay cho “tâm lí – xã hội”."
   },
   {
    "muc": "3.1.2",
@@ -373,12 +373,12 @@
    "hoi": "Hoạt động giáo dục tổng thể và các hoạt động bộ phận ở trường phổ thông là một hệ thống thống nhất của những thành tố nào?",
    "pa": [
     "Chủ thể và đối tượng, mục tiêu, nội dung, phương pháp, hình thức, kết quả, đánh giá giáo dục",
-    "Chủ thể, mục tiêu, nội dung, phương thức tổ chức, đánh giá, môi trường và điều kiện giáo dục",
+    "Chủ thể và đối tượng, mục đích, nội dung, phương thức tổ chức, kết quả, đánh giá giáo dục",
     "Chủ thể và đối tượng, mục tiêu, nội dung, phương thức tổ chức, kết quả, môi trường và điều kiện giáo dục",
-    "Chủ thể và đối tượng, mục đích, nội dung, phương thức tổ chức, kết quả, điều kiện giáo dục"
+    "Chủ thể và đối tượng, mục đích, nội dung, phương pháp, hình thức, kết quả, môi trường và điều kiện giáo dục"
    ],
    "dung": 2,
-   "giaiThich": "Các thành tố gồm chủ thể và đối tượng giáo dục, mục tiêu, nội dung, phương thức tổ chức, kết quả, môi trường và điều kiện giáo dục."
+   "giaiThich": "Các thành tố gồm chủ thể và đối tượng giáo dục, mục tiêu, nội dung, phương thức tổ chức, kết quả, môi trường và điều kiện giáo dục. Các phương án nhiễu thay một số ý: “mục đích” thay cho “mục tiêu”; “phương pháp, hình thức” thay cho “phương thức tổ chức”; “đánh giá giáo dục” thay cho “môi trường và điều kiện giáo dục”."
   },
   {
    "muc": "3.1.2",

@@ -73,13 +73,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Đội ngũ cán bộ quản lí, giáo viên, nhân viên cần đảm bảo yêu cầu nào?",
    "pa": [
-    "Đủ về số lượng, đồng bộ về chất lượng, đạt yêu cầu về cơ cấu trình độ đào tạo và chuẩn nghề nghiệp",
-    "Đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về kinh nghiệm công tác và chuẩn nghề nghiệp",
+    "Đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về kinh nghiệm công tác và chuẩn đầu ra",
+    "Đủ về số lượng, đồng bộ về chất lượng, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn đầu ra",
     "Đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp",
-    "Đủ về số lượng, ổn định về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp"
+    "Đủ về số lượng, đồng bộ về chất lượng, đạt yêu cầu về kinh nghiệm công tác và chuẩn nghề nghiệp"
    ],
    "dung": 2,
-   "giaiThich": "Cần đảm bảo đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp."
+   "giaiThich": "Cần đảm bảo đủ về số lượng, đồng bộ về cơ cấu, đạt yêu cầu về chất lượng trình độ đào tạo và chuẩn nghề nghiệp. Các phương án nhiễu thay một số ý: “đồng bộ về chất lượng” thay cho “đồng bộ về cơ cấu”; “kinh nghiệm công tác” thay cho “chất lượng trình độ đào tạo”; “chuẩn đầu ra” thay cho “chuẩn nghề nghiệp”."
   },
   {
    "muc": "3.2.5",
@@ -151,13 +151,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Giáo dục được tài liệu xác định là sự nghiệp của ai?",
    "pa": [
-    "Của Đảng, của Nhà nước và của nhà trường",
-    "Của Nhà nước, của ngành giáo dục và của toàn dân",
+    "Của Đảng, của nhà trường và của gia đình",
+    "Của ngành giáo dục, của Nhà nước và của gia đình",
     "Của Đảng, của Nhà nước và của toàn dân",
-    "Của Đảng, của ngành giáo dục và của gia đình"
+    "Của ngành giáo dục, của nhà trường và của toàn dân"
    ],
    "dung": 2,
-   "giaiThich": "Giáo dục là sự nghiệp của Đảng, của Nhà nước và của toàn dân – nội dung của xã hội hoá giáo dục."
+   "giaiThich": "Giáo dục là sự nghiệp của Đảng, của Nhà nước và của toàn dân – nội dung của xã hội hoá giáo dục. Các phương án nhiễu thay một số ý: “ngành giáo dục” thay cho “Đảng”; “nhà trường” thay cho “Nhà nước”; “gia đình” thay cho “toàn dân”."
   },
   {
    "muc": "3.2.5",
