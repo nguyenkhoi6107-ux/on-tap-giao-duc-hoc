@@ -35,12 +35,12 @@
    "hoi": "Loại hình tổ chức hoạt động trải nghiệm gồm những loại nào?",
    "pa": [
     "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ",
-    "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động thi đua",
-    "Sinh hoạt dưới cờ; sinh hoạt Đội; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ",
-    "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động ngoại khoá; hoạt động câu lạc bộ"
+    "Sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động ngoại khoá; hoạt động thi đua",
+    "Sinh hoạt dưới cờ; sinh hoạt Đội; hoạt động giáo dục theo chủ đề; hoạt động thi đua",
+    "Sinh hoạt dưới cờ; sinh hoạt Đội; hoạt động ngoại khoá; hoạt động câu lạc bộ"
    ],
    "dung": 0,
-   "giaiThich": "Bốn loại hình: sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ."
+   "giaiThich": "Bốn loại hình: sinh hoạt dưới cờ; sinh hoạt lớp; hoạt động giáo dục theo chủ đề; hoạt động câu lạc bộ. Các phương án nhiễu thay một số ý: “Đội” thay cho “lớp”; “hoạt động ngoại khoá” thay cho “hoạt động giáo dục theo chủ đề”; “hoạt động thi đua” thay cho “hoạt động câu lạc bộ”."
   },
   {
    "muc": "5.3.2",
@@ -281,13 +281,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Các câu lạc bộ theo sở thích, năng khiếu nào được tài liệu nêu làm ví dụ?",
    "pa": [
-    "Tin học, robot, nghiên cứu khoa học, thể dục thể thao, tình nguyện, văn học dân gian, các loại hình nghệ thuật",
-    "Tin học, robot, bảo vệ môi trường, thể dục thể thao, vui chơi giải trí, văn học dân gian, ngoại ngữ",
+    "Tin học, robot, bảo vệ môi trường, thể dục thể thao, tình nguyện, văn học dân gian, các môn học tự chọn, kĩ năng sống",
+    "Tin học, thiết kế, nghiên cứu khoa học, thể dục thể thao, tình nguyện, âm nhạc, các loại hình nghệ thuật, ngoại ngữ",
     "Tin học, robot, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, văn học dân gian, các loại hình nghệ thuật, ngoại ngữ",
-    "Tin học, thiết kế, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, âm nhạc, các môn học tự chọn"
+    "Tin học, thiết kế, bảo vệ môi trường, thể dục thể thao, vui chơi giải trí, âm nhạc, các môn học tự chọn, kĩ năng sống"
    ],
    "dung": 2,
-   "giaiThich": "Các câu lạc bộ theo sở thích, năng khiếu như: tin học, robot, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, văn học dân gian, các loại hình nghệ thuật, ngoại ngữ..."
+   "giaiThich": "Các câu lạc bộ theo sở thích, năng khiếu như: tin học, robot, nghiên cứu khoa học, thể dục thể thao, vui chơi giải trí, văn học dân gian, các loại hình nghệ thuật, ngoại ngữ. Các phương án nhiễu thay một số ý: “thiết kế” thay cho “robot”; “bảo vệ môi trường” thay cho “nghiên cứu khoa học”; “tình nguyện” thay cho “vui chơi giải trí”; “âm nhạc” thay cho “văn học dân gian”; “các môn học tự chọn, kĩ năng sống” thay cho “các loại hình nghệ thuật, ngoại ngữ”."
   },
   {
    "muc": "5.3.2",

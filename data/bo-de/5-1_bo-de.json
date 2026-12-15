@@ -125,13 +125,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Hoạt động trải nghiệm là hoạt động của ai, do ai, vì ai, dưới vai trò chủ đạo của nhà giáo dục?",
    "pa": [
-    "Của nhà giáo dục, do nhà giáo dục, vì học sinh",
-    "Của học sinh, do nhà giáo dục, vì nhà trường",
+    "Của học sinh, do tập thể lớp, vì nhà trường",
+    "Của nhà giáo dục, do học sinh, vì nhà trường",
     "Của học sinh, do học sinh, vì học sinh",
-    "Của tập thể lớp, do học sinh, vì nhà giáo dục"
+    "Của nhà giáo dục, do tập thể lớp, vì học sinh"
    ],
    "dung": 2,
-   "giaiThich": "Hoạt động trải nghiệm là hoạt động của học sinh, do học sinh, vì học sinh dưới vai trò chủ đạo của nhà giáo dục, tạo điều kiện và cơ hội tối đa cho học sinh tham gia trực tiếp vào các hoạt động và mối quan hệ xã hội."
+   "giaiThich": "Hoạt động trải nghiệm là hoạt động của học sinh, do học sinh, vì học sinh dưới vai trò chủ đạo của nhà giáo dục, tạo điều kiện và cơ hội tối đa cho học sinh tham gia trực tiếp vào các hoạt động và mối quan hệ xã hội. Các phương án nhiễu thay một số ý: “nhà giáo dục” thay cho “học sinh”; “tập thể lớp” thay cho “học sinh”; “nhà trường” thay cho “học sinh”."
   },
   {
    "muc": "5.1",
@@ -190,13 +190,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Kết quả cuối cùng mà phương thức trải nghiệm hướng tới đối với học sinh là gì?",
    "pa": [
-    "Hình thành kiến thức, kĩ năng và thành tích, kết quả mới",
-    "Hình thành thói quen, nề nếp và hành vi, kỉ luật mới",
-    "Hình thành niềm tin, thái độ và năng lực, sở trường mới",
+    "Hình thành kiến thức, nề nếp và thành tích, giá trị mới",
+    "Hình thành niềm tin, kĩ năng và thành tích, kết quả mới",
+    "Hình thành niềm tin, nề nếp và thái độ, kết quả mới",
     "Hình thành kiến thức, kĩ năng và thái độ, giá trị mới"
    ],
    "dung": 3,
-   "giaiThich": "Qua việc huy động kinh nghiệm, tiếp xúc, thực hiện, suy ngẫm, hình thành xúc cảm và đúc kết kinh nghiệm mới, học sinh hình thành kiến thức, kĩ năng và thái độ, giá trị mới."
+   "giaiThich": "Qua việc huy động kinh nghiệm, tiếp xúc, thực hiện, suy ngẫm, hình thành xúc cảm và đúc kết kinh nghiệm mới, học sinh hình thành kiến thức, kĩ năng và thái độ, giá trị mới. Các phương án nhiễu thay một số ý: “niềm tin” thay cho “kiến thức”; “nề nếp” thay cho “kĩ năng”; “thành tích” thay cho “thái độ”; “kết quả” thay cho “giá trị”."
   }
  ]
 }

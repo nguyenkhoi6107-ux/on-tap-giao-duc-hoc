@@ -60,26 +60,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Các phẩm chất chủ yếu mà hoạt động trải nghiệm hình thành, phát triển ở học sinh gồm những gì?",
    "pa": [
-    "Yêu nước, nhân ái, chăm chỉ, trung thực, kỉ luật",
+    "Yêu nước, nhân ái, cần cù, sáng tạo, trách nhiệm",
     "Yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm",
-    "Yêu nước, đoàn kết, chăm chỉ, trung thực, trách nhiệm",
-    "Yêu nước, nhân ái, cần cù, sáng tạo, trách nhiệm"
+    "Yêu nước, đoàn kết, chăm chỉ, sáng tạo, kỉ luật",
+    "Yêu nước, đoàn kết, cần cù, trung thực, kỉ luật"
    ],
    "dung": 1,
-   "giaiThich": "Năm phẩm chất chủ yếu: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm."
+   "giaiThich": "Năm phẩm chất chủ yếu: yêu nước, nhân ái, chăm chỉ, trung thực, trách nhiệm. Các phương án nhiễu thay một số ý: “đoàn kết” thay cho “nhân ái”; “cần cù” thay cho “chăm chỉ”; “sáng tạo” thay cho “trung thực”; “kỉ luật” thay cho “trách nhiệm”."
   },
   {
    "muc": "5.2.1",
    "mucDo": "Nhận biết",
    "hoi": "Các năng lực chung mà hoạt động trải nghiệm góp phần hình thành gồm những gì?",
    "pa": [
-    "Tự chủ và tự học, giao tiếp và hợp tác, thích ứng với cuộc sống",
-    "Tự chủ và tự học, tính toán và tin học, giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học, tính toán và tin học, thích ứng với cuộc sống",
+    "Tự quản và tự học, giao tiếp và hợp tác, thích ứng với cuộc sống",
     "Tự chủ và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo",
-    "Tự quản và tự học, giao tiếp và hợp tác, giải quyết vấn đề và sáng tạo"
+    "Tự quản và tự học, tính toán và tin học, giải quyết vấn đề và sáng tạo"
    ],
    "dung": 2,
-   "giaiThich": "Ba năng lực chung: tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo."
+   "giaiThich": "Ba năng lực chung: tự chủ và tự học; giao tiếp và hợp tác; giải quyết vấn đề và sáng tạo. Các phương án nhiễu thay một số ý: “Tự quản” thay cho “Tự chủ”; “tính toán và tin học” thay cho “giao tiếp và hợp tác”; “thích ứng với cuộc sống” thay cho “giải quyết vấn đề và sáng tạo” (năng lực đặc thù của hoạt động trải nghiệm)."
   },
   {
    "muc": "5.2.1",
@@ -87,12 +87,12 @@
    "hoi": "Các năng lực đặc thù của hoạt động trải nghiệm gồm những gì?",
    "pa": [
     "Thích ứng với cuộc sống, thiết kế và tổ chức hoạt động, định hướng nghề nghiệp",
-    "Thích ứng với cuộc sống, thiết kế và tổ chức hoạt động, giải quyết vấn đề và sáng tạo",
-    "Thích ứng với cuộc sống, tự chủ và tự học, định hướng nghề nghiệp",
-    "Hợp tác và giao tiếp, thiết kế và tổ chức hoạt động, định hướng nghề nghiệp"
+    "Thích ứng với cuộc sống, hợp tác và giao tiếp, giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học, thiết kế và tổ chức hoạt động, giải quyết vấn đề và sáng tạo",
+    "Tự chủ và tự học, hợp tác và giao tiếp, định hướng nghề nghiệp"
    ],
    "dung": 0,
-   "giaiThich": "Ba năng lực đặc thù: năng lực thích ứng với cuộc sống; năng lực thiết kế và tổ chức hoạt động; năng lực định hướng nghề nghiệp."
+   "giaiThich": "Ba năng lực đặc thù: năng lực thích ứng với cuộc sống; năng lực thiết kế và tổ chức hoạt động; năng lực định hướng nghề nghiệp. Các phương án nhiễu thay một số ý: “Tự chủ và tự học” thay cho “Thích ứng với cuộc sống” (năng lực chung); “hợp tác và giao tiếp” thay cho “thiết kế và tổ chức hoạt động” (năng lực chung); “giải quyết vấn đề và sáng tạo” thay cho “định hướng nghề nghiệp” (năng lực chung)."
   },
   {
    "muc": "5.2.1",

@@ -21,13 +21,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Các năng lực đặc thù được đánh giá trong hoạt động trải nghiệm gồm những gì?",
    "pa": [
-    "Năng lực thích ứng với cuộc sống, năng lực tự chủ và tự học, năng lực định hướng nghề nghiệp",
+    "Năng lực thích ứng với cuộc sống, năng lực giao tiếp và hợp tác, năng lực giải quyết vấn đề và sáng tạo",
     "Năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực định hướng nghề nghiệp",
-    "Năng lực thiết kế và tổ chức hoạt động, năng lực giao tiếp và hợp tác, năng lực định hướng nghề nghiệp",
-    "Năng lực thích ứng với cuộc sống, năng lực thiết kế và tổ chức hoạt động, năng lực giải quyết vấn đề và sáng tạo"
+    "Năng lực tự chủ và tự học, năng lực thiết kế và tổ chức hoạt động, năng lực giải quyết vấn đề và sáng tạo",
+    "Năng lực tự chủ và tự học, năng lực giao tiếp và hợp tác, năng lực định hướng nghề nghiệp"
    ],
    "dung": 1,
-   "giaiThich": "Năng lực đặc thù của hoạt động trải nghiệm: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp."
+   "giaiThich": "Năng lực đặc thù của hoạt động trải nghiệm: thích ứng với cuộc sống; thiết kế và tổ chức hoạt động; định hướng nghề nghiệp. Các phương án nhiễu thay một số ý: “tự chủ và tự học” thay cho “thích ứng với cuộc sống” (năng lực chung); “giao tiếp và hợp tác” thay cho “thiết kế và tổ chức hoạt động” (năng lực chung); “giải quyết vấn đề và sáng tạo” thay cho “định hướng nghề nghiệp” (năng lực chung)."
   },
   {
    "muc": "5.4.2",

@@ -138,13 +138,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Khi xây dựng kế hoạch tổ chức hội thảo, tên hội thảo cần đáp ứng yêu cầu nào?",
    "pa": [
-    "Ngắn gọn, dễ nhớ; phản ánh đúng chủ trương, kế hoạch của nhà trường",
-    "Tạo được ấn tượng, thu hút học sinh; phản ánh đúng ý kiến, nguyện vọng của cha mẹ học sinh",
+    "Tạo được ấn tượng, thu hút học sinh; phản ánh đúng chủ trương, kế hoạch của nhà trường",
+    "Ngắn gọn, dễ nhớ; phản ánh đúng mục tiêu, nội dung hoạt động trải nghiệm, hướng nghiệp",
     "Tạo được ấn tượng, thu hút học sinh; phản ánh đúng mục tiêu, nội dung hoạt động trải nghiệm, hướng nghiệp",
-    "Nghiêm túc, trang trọng; phản ánh đúng mục tiêu, nội dung các môn học liên quan"
+    "Ngắn gọn, dễ nhớ; phản ánh đúng chủ trương, kế hoạch của nhà trường"
    ],
    "dung": 2,
-   "giaiThich": "Tên hội thảo cần tạo được ấn tượng, thu hút học sinh; đảm bảo phản ánh đúng mục tiêu, nội dung hoạt động trải nghiệm, hướng nghiệp. Giáo viên căn cứ vào bốn mạch nội dung chính để chọn chủ đề nổi bật hoặc gắn với sự kiện xã hội."
+   "giaiThich": "Tên hội thảo cần tạo được ấn tượng, thu hút học sinh; đảm bảo phản ánh đúng mục tiêu, nội dung hoạt động trải nghiệm, hướng nghiệp. Các phương án nhiễu thay một số ý: “Ngắn gọn, dễ nhớ” thay cho “Tạo được ấn tượng, thu hút học sinh”; “chủ trương, kế hoạch của nhà trường” thay cho “mục tiêu, nội dung hoạt động trải nghiệm, hướng nghiệp”."
   },
   {
    "muc": "5.3.1",
@@ -242,26 +242,26 @@
    "mucDo": "Thông hiểu",
    "hoi": "Các nguồn lực cần huy động khi tổ chức diễn đàn gồm những gì?",
    "pa": [
-    "Con người, cơ sở vật chất, tài chính, thời gian, các điều kiện hỗ trợ khác",
+    "Con người, cơ sở vật chất, ngân sách nhà trường, thời gian, các điều kiện hỗ trợ khác",
     "Con người, cơ sở vật chất, tài chính, công nghệ thông tin và truyền thông, các điều kiện hỗ trợ khác",
-    "Con người, thiết bị, tài chính, công nghệ thông tin và truyền thông, kinh nghiệm tổ chức",
-    "Con người, cơ sở vật chất, ngân sách nhà trường, công nghệ thông tin, sự hỗ trợ của phụ huynh"
+    "Con người, thiết bị, tài chính, thời gian, kinh nghiệm tổ chức",
+    "Con người, thiết bị, ngân sách nhà trường, công nghệ thông tin và truyền thông, kinh nghiệm tổ chức"
    ],
    "dung": 1,
-   "giaiThich": "Cần dự kiến các nguồn lực huy động: con người, cơ sở vật chất, tài chính, công nghệ thông tin và truyền thông, và các điều kiện hỗ trợ khác."
+   "giaiThich": "Cần dự kiến các nguồn lực huy động: con người, cơ sở vật chất, tài chính, công nghệ thông tin và truyền thông, và các điều kiện hỗ trợ khác. Các phương án nhiễu thay một số ý: “thiết bị” thay cho “cơ sở vật chất”; “ngân sách nhà trường” thay cho “tài chính”; “thời gian” thay cho “công nghệ thông tin và truyền thông”; “kinh nghiệm tổ chức” thay cho “các điều kiện hỗ trợ khác”."
   },
   {
    "muc": "5.3.1",
    "mucDo": "Thông hiểu",
    "hoi": "Biên bản diễn đàn ghi chép những nội dung nào?",
    "pa": [
-    "Thời gian, địa điểm, danh sách khách mời, kinh phí tổ chức và đánh giá của giáo viên chủ nhiệm",
-    "Nội dung báo cáo tham luận, kết quả thi đua, ý kiến của cha mẹ học sinh và giải đáp của nhà trường",
+    "Thời gian, địa điểm, danh sách khách mời, ý kiến của cha mẹ học sinh và giải đáp của ban tổ chức",
+    "Thời gian, kinh phí tổ chức, nội dung báo cáo tham luận, ý kiến của cha mẹ học sinh và giải đáp của ban giám hiệu",
     "Thời gian, địa điểm, nội dung báo cáo tham luận, ý kiến đóng góp của học sinh và giải đáp của ban tổ chức",
-    "Thời gian, địa điểm, nội dung chương trình, danh sách học sinh tham gia và ý kiến của ban giám hiệu"
+    "Thời gian, kinh phí tổ chức, danh sách khách mời, ý kiến đóng góp của học sinh và giải đáp của ban giám hiệu"
    ],
    "dung": 2,
-   "giaiThich": "Biên bản ghi chép lại toàn bộ hoạt động diễn ra trong diễn đàn, gồm thời gian, địa điểm, nội dung báo cáo tham luận, ý kiến đóng góp của học sinh và giải đáp của ban tổ chức diễn đàn."
+   "giaiThich": "Biên bản ghi chép lại toàn bộ hoạt động diễn ra trong diễn đàn, gồm thời gian, địa điểm, nội dung báo cáo tham luận, ý kiến đóng góp của học sinh và giải đáp của ban tổ chức diễn đàn. Các phương án nhiễu thay một số ý: “kinh phí tổ chức” thay cho “địa điểm”; “danh sách khách mời” thay cho “nội dung báo cáo tham luận”; “ý kiến của cha mẹ học sinh” thay cho “ý kiến đóng góp của học sinh”; “ban giám hiệu” thay cho “ban tổ chức”."
   },
   {
    "muc": "5.3.1",
@@ -307,13 +307,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Cách tiến hành tổ chức trò chơi gồm mấy bước?",
    "pa": [
-    "Bốn bước: chuẩn bị; hướng dẫn; tiến hành; kết thúc trò chơi",
     "Ba bước: chuẩn bị trò chơi; chơi thử trò chơi; chơi thật trò chơi",
+    "Bốn bước: chuẩn bị; hướng dẫn; tiến hành; kết thúc trò chơi",
     "Ba bước: chuẩn bị trò chơi; tiến hành trò chơi; kết thúc trò chơi",
-    "Hai bước: chuẩn bị trò chơi; tiến hành trò chơi"
+    "Bốn bước: chuẩn bị; hướng dẫn; chơi thử; chơi thật"
    ],
    "dung": 2,
-   "giaiThich": "Ba bước: bước 1 chuẩn bị trò chơi; bước 2 tiến hành trò chơi; bước 3 kết thúc trò chơi."
+   "giaiThich": "Ba bước: bước 1 chuẩn bị trò chơi; bước 2 tiến hành trò chơi; bước 3 kết thúc trò chơi. Tài liệu không tách “hướng dẫn” thành bước riêng, cũng không chia thành “chơi thử”, “chơi thật”."
   },
   {
    "muc": "5.3.1",
@@ -476,13 +476,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Điền vào chỗ trống: \"Hình thức khám phá bao gồm (1)……; phương pháp đặc trưng, phổ biến là (2)……\"",
    "pa": [
-    "Tham quan, tình nguyện, thực địa, dã ngoại; phương pháp đặc trưng, phổ biến là dã ngoại",
+    "Tham quan, cắm trại, lao động công ích, dã ngoại; phương pháp đặc trưng, phổ biến là dã ngoại",
     "Tham quan, cắm trại, thực địa, dã ngoại; phương pháp đặc trưng, phổ biến là tham quan",
-    "Tham quan, cắm trại, thực địa, dã ngoại; phương pháp đặc trưng, phổ biến là thực địa",
-    "Tham quan, cắm trại, lao động công ích, dã ngoại; phương pháp đặc trưng, phổ biến là tham quan"
+    "Tham quan, tình nguyện, thực địa, dã ngoại; phương pháp đặc trưng, phổ biến là dã ngoại",
+    "Tham quan, tình nguyện, lao động công ích, dã ngoại; phương pháp đặc trưng, phổ biến là tham quan"
    ],
    "dung": 1,
-   "giaiThich": "Nhóm hình thức khám phá gồm tham quan, cắm trại, thực địa, dã ngoại và các hoạt động tương tự; phương pháp đặc trưng, phổ biến của hình thức khám phá là tham quan."
+   "giaiThich": "Nhóm hình thức khám phá gồm tham quan, cắm trại, thực địa, dã ngoại và các hoạt động tương tự; phương pháp đặc trưng, phổ biến của hình thức khám phá là tham quan. Các phương án nhiễu thay một số ý: “tình nguyện” thay cho “cắm trại”; “lao động công ích” thay cho “thực địa”; “dã ngoại” thay cho “tham quan”."
   },
   {
    "muc": "5.3.1",
@@ -502,26 +502,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Các địa điểm có thể tổ chức cho học sinh tham quan trải nghiệm gồm những nơi nào?",
    "pa": [
-    "Danh lam thắng cảnh, khu bảo tồn thiên nhiên, thảo cầm viên, cơ quan hành chính, bệnh viện, trường đại học",
-    "Di tích lịch sử, văn hoá, bảo tàng, công trình công cộng, trung tâm thương mại, khu vui chơi giải trí",
-    "Danh lam thắng cảnh, khu bảo tồn thiên nhiên, nhà máy, nhà thờ, chùa chiền, các cơ quan đoàn thể",
+    "Danh lam thắng cảnh, khu bảo tồn thiên nhiên, thảo cầm viên, nhà thờ, chùa chiền, cơ quan đoàn thể, cơ quan hành chính, bệnh viện, siêu thị, làng nghề, trường đào tạo nghề",
+    "Danh lam thắng cảnh, khu vui chơi giải trí, trung tâm thương mại, di tích lịch sử, văn hoá, bảo tàng, cơ quan hành chính, bệnh viện, siêu thị, trường đại học, viện nghiên cứu",
+    "Danh lam thắng cảnh, khu vui chơi giải trí, trung tâm thương mại, nhà thờ, chùa chiền, cơ quan đoàn thể, công trình công cộng, nhà máy, cơ sở sản xuất, trường đại học, viện nghiên cứu",
     "Danh lam thắng cảnh, khu bảo tồn thiên nhiên, thảo cầm viên, di tích lịch sử, văn hoá, bảo tàng, công trình công cộng, nhà máy, cơ sở sản xuất, làng nghề, trường đào tạo nghề"
    ],
    "dung": 3,
-   "giaiThich": "Các môi trường tự nhiên và xã hội có thể tổ chức cho học sinh tham quan trải nghiệm gồm: danh lam thắng cảnh, khu bảo tồn thiên nhiên, thảo cầm viên, di tích lịch sử, văn hoá, các viện bảo tàng, công trình công cộng, nhà máy, xí nghiệp, cơ sở sản xuất, làng nghề, trường đào tạo nghề, du lịch tìm hiểu truyền thống địa phương, dã ngoại..."
+   "giaiThich": "Các môi trường tự nhiên và xã hội có thể tổ chức cho học sinh tham quan trải nghiệm gồm: danh lam thắng cảnh, khu bảo tồn thiên nhiên, thảo cầm viên, di tích lịch sử, văn hoá, các viện bảo tàng, công trình công cộng, nhà máy, xí nghiệp, cơ sở sản xuất, làng nghề, trường đào tạo nghề, du lịch tìm hiểu truyền thống địa phương, dã ngoại. Các phương án nhiễu thay một số ý: “Danh lam thắng cảnh, khu vui chơi giải trí, trung tâm thương mại” thay cho “Danh lam thắng cảnh, khu bảo tồn thiên nhiên, thảo cầm viên”; “nhà thờ, chùa chiền, cơ quan đoàn thể” thay cho “di tích lịch sử, văn hoá, bảo tàng”; “cơ quan hành chính, bệnh viện, siêu thị” thay cho “công trình công cộng, nhà máy, cơ sở sản xuất”; “trường đại học, viện nghiên cứu” thay cho “làng nghề, trường đào tạo nghề”."
   },
   {
    "muc": "5.3.1",
    "mucDo": "Nhận biết",
    "hoi": "Cách tiến hành phương pháp tổ chức tham quan gồm mấy bước?",
    "pa": [
-    "Bốn bước: chuẩn bị; tiền trạm; tổ chức hoạt động tham quan; kết thúc hoạt động tham quan",
+    "Ba bước: chuẩn bị; tiền trạm; tổ chức hoạt động tham quan",
     "Ba bước: chuẩn bị; tổ chức hoạt động tham quan; kết thúc hoạt động tham quan",
-    "Ba bước: chuẩn bị; tổ chức hoạt động tham quan; báo cáo kết quả tham quan",
-    "Hai bước: chuẩn bị hoạt động tham quan; tổ chức hoạt động tham quan"
+    "Bốn bước: chuẩn bị; tiền trạm; tổ chức hoạt động tham quan; kết thúc hoạt động tham quan",
+    "Bốn bước: chuẩn bị; tổ chức hoạt động tham quan; báo cáo kết quả tham quan; rút kinh nghiệm"
    ],
    "dung": 1,
-   "giaiThich": "Ba bước: bước 1 chuẩn bị hoạt động tham quan; bước 2 tổ chức hoạt động tham quan; bước 3 kết thúc hoạt động tham quan."
+   "giaiThich": "Ba bước: bước 1 chuẩn bị hoạt động tham quan; bước 2 tổ chức hoạt động tham quan; bước 3 kết thúc hoạt động tham quan. Tài liệu không tách “tiền trạm” hay “báo cáo kết quả”, “rút kinh nghiệm” thành bước riêng."
   },
   {
    "muc": "5.3.1",
@@ -567,13 +567,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Sau khi tham quan, học sinh có thể làm những bài tập độc lập nào để đào sâu, củng cố kiến thức?",
    "pa": [
-    "Làm bài kiểm tra, viết báo cáo, vẽ tranh, xây dựng bộ sưu tập",
-    "Tập làm văn, làm bài trắc nghiệm, bài thu hoạch, trình diễn thực",
+    "Tập làm văn, làm áp phích, bài trắc nghiệm, xây dựng bộ sưu tập",
+    "Làm bài kiểm tra, viết báo cáo, bài trắc nghiệm, xây dựng hồ sơ học tập",
     "Tập làm văn, viết báo cáo, bài thu hoạch, xây dựng bộ sưu tập",
-    "Viết báo cáo, làm áp phích, bài thu hoạch, xây dựng hồ sơ học tập"
+    "Làm bài kiểm tra, làm áp phích, bài thu hoạch, xây dựng hồ sơ học tập"
    ],
    "dung": 2,
-   "giaiThich": "Sau khi tham quan, giáo viên đặt câu hỏi, nêu vấn đề để học sinh giải quyết, hướng dẫn học sinh kiểm tra, chỉnh lí tài liệu thu thập; tổ chức trao đổi, thảo luận, rút ra kết luận; làm bài tập độc lập như tập làm văn, viết báo cáo, bài thu hoạch, xây dựng bộ sưu tập; giáo viên nhận xét, đánh giá, khuyến khích."
+   "giaiThich": "Sau khi tham quan, giáo viên đặt câu hỏi, nêu vấn đề để học sinh giải quyết, hướng dẫn học sinh kiểm tra, chỉnh lí tài liệu thu thập; tổ chức trao đổi, thảo luận, rút ra kết luận; làm bài tập độc lập như tập làm văn, viết báo cáo, bài thu hoạch, xây dựng bộ sưu tập; giáo viên nhận xét, đánh giá, khuyến khích. Các phương án nhiễu thay một số ý: “Làm bài kiểm tra” thay cho “Tập làm văn”; “làm áp phích” thay cho “viết báo cáo”; “bài trắc nghiệm” thay cho “bài thu hoạch”; “xây dựng hồ sơ học tập” thay cho “xây dựng bộ sưu tập”."
   },
   {
    "muc": "5.3.1",
@@ -697,13 +697,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Nội dung lao động công ích cần đảm bảo yêu cầu nào?",
    "pa": [
-    "Công việc khó, có ý nghĩa xã hội và đòi hỏi nhiều sức lực của học sinh",
+    "Công việc cần thiết, có ý nghĩa thi đua và phù hợp sở thích của học sinh",
     "Công việc cần thiết, có ý nghĩa xã hội và vừa sức đối với học sinh",
-    "Công việc đơn giản, có ý nghĩa cá nhân và phù hợp sở thích của học sinh",
-    "Công việc theo kế hoạch của nhà trường, có ý nghĩa thi đua và vừa sức đối với học sinh"
+    "Công việc đơn giản, có ý nghĩa xã hội và phù hợp sở thích của học sinh",
+    "Công việc đơn giản, có ý nghĩa thi đua và vừa sức đối với học sinh"
    ],
    "dung": 1,
-   "giaiThich": "Nội dung lao động công ích: công việc cần thiết, có ý nghĩa xã hội và vừa sức đối với học sinh; nội dung càng gần gũi, thiết thực, bổ ích thì giáo viên càng dễ vận động học sinh tham gia, tạo sự hứng thú và kích thích tinh thần làm việc say mê."
+   "giaiThich": "Nội dung lao động công ích: công việc cần thiết, có ý nghĩa xã hội và vừa sức đối với học sinh; nội dung càng gần gũi, thiết thực, bổ ích thì giáo viên càng dễ vận động học sinh tham gia, tạo sự hứng thú và kích thích tinh thần làm việc say mê. Các phương án nhiễu thay một số ý: “đơn giản” thay cho “cần thiết”; “thi đua” thay cho “xã hội”; “phù hợp sở thích của học sinh” thay cho “vừa sức đối với học sinh”."
   },
   {
    "muc": "5.3.1",
@@ -723,13 +723,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Việc hoàn thiện mặt hành chính, pháp lí khi chuẩn bị lao động công ích gồm những việc nào?",
    "pa": [
-    "Xây dựng dự thảo kế hoạch, dự trù kinh phí, xin ý kiến cha mẹ học sinh, liên hệ chính quyền địa phương",
-    "Xây dựng kế hoạch chi tiết, huy động kinh phí, xin ý kiến lãnh đạo nhà trường, liên hệ cơ quan quản lí giáo dục",
+    "Xây dựng dự thảo kế hoạch, huy động kinh phí, xin ý kiến cha mẹ học sinh, liên hệ lãnh đạo hay người phụ trách quản lí nơi tổ chức",
+    "Xây dựng kế hoạch chi tiết, dự trù kinh phí, xin ý kiến cha mẹ học sinh, liên hệ chính quyền địa phương",
     "Xây dựng dự thảo kế hoạch, dự trù kinh phí, xin ý kiến lãnh đạo nhà trường, liên hệ lãnh đạo hay người phụ trách quản lí nơi tổ chức",
-    "Xây dựng dự thảo kế hoạch, dự trù kinh phí, thành lập đoàn công tác, liên hệ các doanh nghiệp tài trợ"
+    "Xây dựng kế hoạch chi tiết, huy động kinh phí, xin ý kiến lãnh đạo nhà trường, liên hệ chính quyền địa phương"
    ],
    "dung": 2,
-   "giaiThich": "Chuẩn bị hoàn thiện về mặt hành chính, pháp lí: xây dựng dự thảo kế hoạch, dự trù kinh phí, xin ý kiến lãnh đạo nhà trường, liên hệ lãnh đạo hay người phụ trách quản lí nơi tổ chức để phối hợp, đảm bảo điều kiện thuận lợi và an toàn nhất cho học sinh."
+   "giaiThich": "Chuẩn bị hoàn thiện về mặt hành chính, pháp lí: xây dựng dự thảo kế hoạch, dự trù kinh phí, xin ý kiến lãnh đạo nhà trường, liên hệ lãnh đạo hay người phụ trách quản lí nơi tổ chức để phối hợp, đảm bảo điều kiện thuận lợi và an toàn nhất cho học sinh. Các phương án nhiễu thay một số ý: “kế hoạch chi tiết” thay cho “dự thảo kế hoạch”; “huy động kinh phí” thay cho “dự trù kinh phí”; “cha mẹ học sinh” thay cho “lãnh đạo nhà trường”; “chính quyền địa phương” thay cho “lãnh đạo hay người phụ trách quản lí nơi tổ chức”."
   },
   {
    "muc": "5.3.1",
@@ -749,13 +749,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Nhóm hình thức nghiên cứu bao gồm các hoạt động nào?",
    "pa": [
-    "Nghiên cứu, tham quan, sáng tạo công nghệ, nghệ thuật",
+    "Nghiên cứu, làm dự án, sáng tạo công nghệ, trò chơi",
     "Nghiên cứu, làm dự án, sáng tạo công nghệ, nghệ thuật",
-    "Nghiên cứu, làm dự án, tình nguyện, sáng tạo nghệ thuật",
-    "Nghiên cứu, làm dự án, sáng tạo công nghệ, trò chơi"
+    "Nghiên cứu, tham quan, sáng tạo công nghệ, nghệ thuật",
+    "Nghiên cứu, tham quan, sáng tạo công nghệ, trò chơi"
    ],
    "dung": 1,
-   "giaiThich": "Nhóm hình thức nghiên cứu bao gồm các hoạt động nghiên cứu, làm dự án, sáng tạo công nghệ, nghệ thuật và các hình thức tương tự khác."
+   "giaiThich": "Nhóm hình thức nghiên cứu bao gồm các hoạt động nghiên cứu, làm dự án, sáng tạo công nghệ, nghệ thuật và các hình thức tương tự khác. Các phương án nhiễu thay một số ý: “tham quan” thay cho “làm dự án” (thuộc nhóm hình thức khám phá); “trò chơi” thay cho “nghệ thuật”."
   },
   {
    "muc": "5.3.1",
@@ -776,25 +776,25 @@
    "hoi": "Phương pháp tổ chức nghiên cứu khoa học của học sinh được tiến hành qua mấy giai đoạn?",
    "pa": [
     "Ba giai đoạn: chuẩn bị nghiên cứu; tiến hành nghiên cứu; nghiệm thu",
-    "Hai giai đoạn: chuẩn bị nghiên cứu; tiến hành nghiên cứu",
-    "Bốn giai đoạn: chuẩn bị; tiến hành; hoàn thành; ứng dụng nghiên cứu",
+    "Bốn giai đoạn: chuẩn bị nghiên cứu; tiến hành nghiên cứu; hoàn thành; ứng dụng",
+    "Bốn giai đoạn: chuẩn bị nghiên cứu; tiến hành nghiên cứu; nghiệm thu; ứng dụng",
     "Ba giai đoạn: chuẩn bị nghiên cứu; tiến hành nghiên cứu; hoàn thành"
    ],
    "dung": 3,
-   "giaiThich": "Ba giai đoạn: giai đoạn chuẩn bị nghiên cứu (bước 1–3); giai đoạn tiến hành nghiên cứu (bước 4–6); giai đoạn hoàn thành (bước 7–8). Tổng cộng tám bước."
+   "giaiThich": "Ba giai đoạn: giai đoạn chuẩn bị nghiên cứu (bước 1–3); giai đoạn tiến hành nghiên cứu (bước 4–6); giai đoạn hoàn thành (bước 7–8). Tổng cộng tám bước. Tài liệu gọi giai đoạn cuối là “hoàn thành”, không phải “nghiệm thu”, và không có giai đoạn “ứng dụng”."
   },
   {
    "muc": "5.3.1",
    "mucDo": "Nhận biết",
    "hoi": "Giai đoạn chuẩn bị nghiên cứu gồm những bước nào?",
    "pa": [
-    "Chọn đề tài nghiên cứu; thu thập thông tin lí luận; xây dựng kế hoạch nghiên cứu",
-    "Xây dựng đề cương nghiên cứu; thu thập thông tin thực tiễn; viết báo cáo",
+    "Chọn đề tài nghiên cứu; thu thập thông tin thực tiễn; đề xuất giải pháp",
+    "Thu thập thông tin lí luận; xây dựng đề cương nghiên cứu; đề xuất giải pháp",
     "Chọn đề tài nghiên cứu; xây dựng đề cương nghiên cứu; xây dựng kế hoạch nghiên cứu",
-    "Chọn đề tài nghiên cứu; xây dựng đề cương nghiên cứu; đề xuất giải pháp"
+    "Thu thập thông tin lí luận; thu thập thông tin thực tiễn; xây dựng kế hoạch nghiên cứu"
    ],
    "dung": 2,
-   "giaiThich": "Chuẩn bị nghiên cứu: bước 1 chọn đề tài nghiên cứu; bước 2 xây dựng đề cương nghiên cứu; bước 3 xây dựng kế hoạch nghiên cứu."
+   "giaiThich": "Chuẩn bị nghiên cứu: bước 1 chọn đề tài nghiên cứu; bước 2 xây dựng đề cương nghiên cứu; bước 3 xây dựng kế hoạch nghiên cứu. Các phương án nhiễu thay một số ý: “Thu thập thông tin lí luận” thay cho “Chọn đề tài nghiên cứu”; “thu thập thông tin thực tiễn” thay cho “xây dựng đề cương nghiên cứu” (bước 5, thuộc giai đoạn tiến hành); “đề xuất giải pháp” thay cho “xây dựng kế hoạch nghiên cứu”."
   },
   {
    "muc": "5.3.1",
@@ -866,13 +866,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Khi thu thập thông tin thực tiễn, học sinh sử dụng những phương pháp nghiên cứu nào?",
    "pa": [
-    "Quan sát, thực nghiệm, thống kê toán học",
-    "Phỏng vấn, đọc tài liệu, phân tích tổng hợp",
-    "Khảo sát bằng phiếu, đọc tài liệu, thử nghiệm",
+    "Quan sát, thực nghiệm, phân tích tổng hợp",
+    "Đọc tài liệu, phỏng vấn, phân tích tổng hợp",
+    "Đọc tài liệu, thực nghiệm, khảo sát bằng phiếu",
     "Quan sát, phỏng vấn, khảo sát bằng phiếu"
    ],
    "dung": 3,
-   "giaiThich": "Bước 5: thông qua sử dụng các phương pháp nghiên cứu như quan sát, phỏng vấn, khảo sát bằng phiếu..., học sinh xử lí, sàng lọc số liệu sao cho khách quan và đáng tin cậy nhất để phân tích thông tin từ thực tiễn."
+   "giaiThich": "Bước 5: thông qua sử dụng các phương pháp nghiên cứu như quan sát, phỏng vấn, khảo sát bằng phiếu..., học sinh xử lí, sàng lọc số liệu sao cho khách quan và đáng tin cậy nhất để phân tích thông tin từ thực tiễn. Các phương án nhiễu thay một số ý: “Đọc tài liệu” thay cho “Quan sát”; “thực nghiệm” thay cho “phỏng vấn”; “phân tích tổng hợp” thay cho “khảo sát bằng phiếu”."
   },
   {
    "muc": "5.3.1",

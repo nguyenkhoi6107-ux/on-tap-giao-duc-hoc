@@ -99,13 +99,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Hoạt động hướng đến xã hội gồm những hoạt động nào?",
    "pa": [
-    "Hoạt động chăm sóc gia đình; hoạt động xây dựng nhà trường; hoạt động bảo vệ môi trường",
+    "Hoạt động chăm sóc gia đình; hoạt động rèn luyện bản thân; hoạt động bảo vệ môi trường",
     "Hoạt động chăm sóc gia đình; hoạt động xây dựng nhà trường; hoạt động xây dựng cộng đồng",
-    "Hoạt động khám phá bản thân; hoạt động xây dựng nhà trường; hoạt động xây dựng cộng đồng",
-    "Hoạt động chăm sóc gia đình; hoạt động rèn luyện bản thân; hoạt động xây dựng cộng đồng"
+    "Hoạt động khám phá bản thân; hoạt động xây dựng nhà trường; hoạt động bảo vệ môi trường",
+    "Hoạt động khám phá bản thân; hoạt động rèn luyện bản thân; hoạt động xây dựng cộng đồng"
    ],
    "dung": 1,
-   "giaiThich": "Hoạt động hướng đến xã hội gồm hoạt động chăm sóc gia đình, hoạt động xây dựng nhà trường và hoạt động xây dựng cộng đồng."
+   "giaiThich": "Hoạt động hướng đến xã hội gồm hoạt động chăm sóc gia đình, hoạt động xây dựng nhà trường và hoạt động xây dựng cộng đồng. Các phương án nhiễu thay một số ý: “khám phá bản thân” thay cho “chăm sóc gia đình” (thuộc hoạt động hướng vào bản thân); “rèn luyện bản thân” thay cho “xây dựng nhà trường” (thuộc hoạt động hướng vào bản thân); “bảo vệ môi trường” thay cho “xây dựng cộng đồng”."
   },
   {
    "muc": "5.2.2",

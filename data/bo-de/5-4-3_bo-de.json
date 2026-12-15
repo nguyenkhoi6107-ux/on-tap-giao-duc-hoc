@@ -60,13 +60,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Phương pháp đánh giá kết quả hoạt động trải nghiệm gồm những phương pháp nào?",
    "pa": [
-    "Trắc nghiệm; quan sát; thực nghiệm; đánh giá sản phẩm; đánh giá hồ sơ; trao đổi ý kiến của các bên liên quan",
+    "Trắc nghiệm; thực nghiệm; kiểm tra viết; đánh giá sản phẩm; đánh giá hồ sơ; trao đổi ý kiến của các bên liên quan",
     "Trắc nghiệm; quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; trao đổi ý kiến của các bên liên quan",
-    "Trắc nghiệm; vấn đáp; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; kiểm tra viết",
-    "Quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; thi đua; trao đổi ý kiến"
+    "Vấn đáp; quan sát; kiểm tra viết; đánh giá sản phẩm; đánh giá hồ sơ; thi đua",
+    "Vấn đáp; thực nghiệm; khảo sát phản hồi của học sinh; đánh giá sản phẩm; đánh giá hồ sơ; thi đua"
    ],
    "dung": 1,
-   "giaiThich": "Các phương pháp cơ bản: trắc nghiệm; quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm của học sinh; đánh giá hồ sơ hoạt động trải nghiệm của học sinh; trao đổi ý kiến của các bên liên quan."
+   "giaiThich": "Các phương pháp cơ bản: trắc nghiệm; quan sát; khảo sát phản hồi của học sinh; đánh giá sản phẩm của học sinh; đánh giá hồ sơ hoạt động trải nghiệm của học sinh; trao đổi ý kiến của các bên liên quan. Các phương án nhiễu thay một số ý: “Vấn đáp” thay cho “Trắc nghiệm”; “thực nghiệm” thay cho “quan sát”; “kiểm tra viết” thay cho “khảo sát phản hồi của học sinh”; “thi đua” thay cho “trao đổi ý kiến của các bên liên quan”."
   },
   {
    "muc": "5.4.3",
@@ -138,13 +138,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Giáo viên có thể sử dụng mấy loại công cụ để thu thập thông tin khi quan sát và là những loại nào?",
    "pa": [
-    "Ba loại: phiếu ghi chép các sự kiện thường nhật, bảng hỏi trắc nghiệm và bảng kiểm tra (bảng kiểm)",
-    "Hai loại: thang đo và bảng kiểm tra (bảng kiểm)",
+    "Ba loại: phiếu phỏng vấn, bảng hỏi trắc nghiệm và bảng kiểm tra (bảng kiểm)",
+    "Hai loại: phiếu ghi chép các sự kiện thường nhật và thang đo",
     "Ba loại: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)",
-    "Ba loại: phiếu phỏng vấn, thang đo và bảng kiểm tra (bảng kiểm)"
+    "Hai loại: phiếu phỏng vấn và bảng hỏi trắc nghiệm"
    ],
    "dung": 2,
-   "giaiThich": "Trong quan sát, giáo viên có thể sử dụng 3 loại công cụ: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm)."
+   "giaiThich": "Trong quan sát, giáo viên có thể sử dụng 3 loại công cụ: phiếu ghi chép các sự kiện thường nhật, thang đo và bảng kiểm tra (bảng kiểm). “Phiếu phỏng vấn” là công cụ của phương pháp trao đổi ý kiến; “bảng hỏi trắc nghiệm” không thuộc nhóm công cụ quan sát."
   },
   {
    "muc": "5.4.3",
@@ -321,12 +321,12 @@
    "hoi": "Phương pháp trao đổi ý kiến của các bên sử dụng những công cụ nào?",
    "pa": [
     "Phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí",
-    "Phiếu ghi chép sự kiện thường nhật, thang đo, bảng kiểm tra, hồ sơ học tập",
-    "Bảng hỏi đúng – sai, bảng trắc nghiệm khách quan, bảng khảo sát, hồ sơ học tập",
-    "Phiếu phỏng vấn, nhật kí lớp, thang đo, bảng kiểm, sản phẩm học tập"
+    "Phiếu phỏng vấn, bảng hỏi đúng – sai, nhật kí lớp, bảng khảo sát, hồ sơ học tập",
+    "Phiếu ghi chép sự kiện thường nhật, bảng hỏi tự luận ngắn, nhật kí lớp, bảng kiểm, phiếu đánh giá theo tiêu chí",
+    "Phiếu ghi chép sự kiện thường nhật, bảng hỏi đúng – sai, thang đo, bảng kiểm, hồ sơ học tập"
    ],
    "dung": 0,
-   "giaiThich": "Phương pháp này sử dụng các công cụ như phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí..."
+   "giaiThich": "Phương pháp này sử dụng các công cụ như phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí. Các phương án nhiễu thay một số ý: “Phiếu ghi chép sự kiện thường nhật” thay cho “Phiếu phỏng vấn” (công cụ của phương pháp quan sát); “bảng hỏi đúng – sai” thay cho “bảng hỏi tự luận ngắn”; “nhật kí lớp” thay cho “thang đo”; “bảng kiểm” thay cho “bảng khảo sát” (công cụ của phương pháp quan sát); “hồ sơ học tập” thay cho “phiếu đánh giá theo tiêu chí”."
   }
  ]
 }
