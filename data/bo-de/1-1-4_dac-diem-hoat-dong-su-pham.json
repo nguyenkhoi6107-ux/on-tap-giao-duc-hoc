@@ -216,13 +216,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Yếu tố môi trường, điều kiện của hoạt động sư phạm bao gồm những gì?",
    "pa": [
-    "Không gian, hoàn cảnh, tri thức, điều kiện vật chất và tinh thần",
-    "Không gian, thời gian, phương tiện, điều kiện vật chất và tinh thần",
-    "Không gian, hoàn cảnh, phương tiện, các dạng hoạt động và giao lưu",
+    "Không gian, hoàn cảnh, tri thức, các dạng hoạt động và giao lưu",
+    "Không gian, thời gian, phương tiện, các dạng hoạt động và giao lưu",
+    "Không gian, thời gian, tri thức, điều kiện vật chất và tinh thần",
     "Không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần"
    ],
    "dung": 3,
-   "giaiThich": "Môi trường, điều kiện gồm không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần. \"Tri thức\" và \"các dạng hoạt động và giao lưu\" thuộc yếu tố công cụ; \"thời gian\" không có trong tài liệu."
+   "giaiThich": "Môi trường, điều kiện gồm không gian, hoàn cảnh, phương tiện, điều kiện vật chất và tinh thần. Các phương án nhiễu thay một số ý: “thời gian” thay cho “hoàn cảnh” (không có trong tài liệu); “tri thức” thay cho “phương tiện” (thuộc yếu tố công cụ); “các dạng hoạt động và giao lưu” thay cho “điều kiện vật chất và tinh thần” (thuộc yếu tố công cụ)."
   },
   {
    "muc": "1.1.4",
@@ -424,13 +424,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Theo tài liệu, mục đích của hoạt động sư phạm quy định điều gì?",
    "pa": [
-    "Phương hướng, nội dung và phương pháp trong giáo dục",
+    "Phương hướng, phương pháp, kiểm tra và các mối quan hệ trong giáo dục",
     "Phương hướng, tổ chức, đánh giá và các mối quan hệ trong giáo dục",
-    "Phương hướng, tổ chức, đánh giá và nhân cách người học",
-    "Nội dung, tổ chức, đánh giá và các mối quan hệ trong giáo dục"
+    "Nội dung, tổ chức, kiểm tra và nhân cách người học trong giáo dục",
+    "Nội dung, phương pháp, đánh giá và nhân cách người học trong giáo dục"
    ],
    "dung": 1,
-   "giaiThich": "Mục đích hoạt động sư phạm quy định phương hướng, tổ chức, đánh giá... và những mối quan hệ trong giáo dục."
+   "giaiThich": "Mục đích hoạt động sư phạm quy định phương hướng, tổ chức, đánh giá... và những mối quan hệ trong giáo dục. Các phương án nhiễu thay một số ý: “Nội dung” thay cho “Phương hướng”; “phương pháp” thay cho “tổ chức”; “kiểm tra” thay cho “đánh giá”; “nhân cách người học” thay cho “các mối quan hệ”."
   },
   {
    "muc": "1.1.4",
@@ -463,13 +463,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Hoạt động sư phạm đòi hỏi ở nhà sư phạm năng lực phẩm chất của những ai?",
    "pa": [
-    "Nhà khoa học, nhà nghệ thuật, người làm công tác xã hội",
+    "Nhà khoa học, nhà tâm lí, người làm công tác truyền thông",
     "Nhà khoa học, nhà quản lí, người làm công tác xã hội",
-    "Nhà quản lí, nhà tâm lí, người làm công tác xã hội",
-    "Nhà khoa học, nhà quản lí, người làm công tác truyền thông"
+    "Nhà nghệ thuật, nhà quản lí, người làm công tác truyền thông",
+    "Nhà nghệ thuật, nhà tâm lí, người làm công tác xã hội"
    ],
    "dung": 1,
-   "giaiThich": "Hoạt động sư phạm không đơn thuần là hoạt động trí óc mà đòi hỏi năng lực phẩm chất của nhà khoa học, nhà quản lí, người làm công tác xã hội."
+   "giaiThich": "Hoạt động sư phạm không đơn thuần là hoạt động trí óc mà đòi hỏi năng lực phẩm chất của nhà khoa học, nhà quản lí, người làm công tác xã hội. Các phương án nhiễu thay một số ý: “nghệ thuật” thay cho “khoa học”; “tâm lí” thay cho “quản lí”; “truyền thông” thay cho “xã hội”."
   },
   {
    "muc": "1.1.4",
@@ -477,12 +477,12 @@
    "hoi": "Theo tài liệu, hoạt động sư phạm là hoạt động như thế nào về mặt tâm lí – lao động?",
    "pa": [
     "Luôn căng thẳng, đòi hỏi sự thích ứng, thấu cảm, sáng tạo không ngừng",
-    "Luôn ổn định, đòi hỏi sự kiên trì, thấu cảm, sáng tạo không ngừng",
-    "Luôn căng thẳng, đòi hỏi sự nghiêm khắc, thấu cảm, kỉ luật không ngừng",
-    "Luôn nhẹ nhàng, đòi hỏi sự thích ứng, kiên nhẫn, sáng tạo không ngừng"
+    "Luôn căng thẳng, đòi hỏi sự kiên trì, nghiêm khắc, sáng tạo không ngừng",
+    "Luôn ổn định, đòi hỏi sự thích ứng, nghiêm khắc, kỉ luật không ngừng",
+    "Luôn ổn định, đòi hỏi sự kiên trì, thấu cảm, kỉ luật không ngừng"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu nêu hoạt động sư phạm luôn căng thẳng, đòi hỏi sự thích ứng, sự thấu cảm, sự sáng tạo không ngừng."
+   "giaiThich": "Tài liệu nêu hoạt động sư phạm luôn căng thẳng, đòi hỏi sự thích ứng, sự thấu cảm, sự sáng tạo không ngừng. Các phương án nhiễu thay một số ý: “ổn định” thay cho “căng thẳng”; “kiên trì” thay cho “thích ứng”; “nghiêm khắc” thay cho “thấu cảm”; “kỉ luật” thay cho “sáng tạo”."
   },
   {
    "muc": "1.1.4",
@@ -528,13 +528,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Người học – đối tượng của hoạt động sư phạm – được tài liệu xác định là gì?",
    "pa": [
-    "Khách thể thụ động, tiếp nhận, thực thể tự nhiên có ý thức",
-    "Chủ thể năng động, tiếp nhận, thực thể xã hội có kinh nghiệm",
+    "Chủ thể năng động, tiếp nhận, thực thể tự nhiên có ý thức",
+    "Khách thể năng động, sáng tạo, thực thể tự nhiên có kinh nghiệm",
     "Chủ thể năng động, sáng tạo, thực thể xã hội có ý thức",
-    "Khách thể năng động, sáng tạo, thực thể xã hội có ý thức"
+    "Khách thể năng động, tiếp nhận, thực thể xã hội có kinh nghiệm"
    ],
    "dung": 2,
-   "giaiThich": "Người học là một chủ thể năng động, sáng tạo, là một thực thể xã hội có ý thức, nên tác động sư phạm chỉ hiệu quả khi phát huy tính tích cực, chủ động, sáng tạo của người học."
+   "giaiThich": "Người học là một chủ thể năng động, sáng tạo, là một thực thể xã hội có ý thức, nên tác động sư phạm chỉ hiệu quả khi phát huy tính tích cực, chủ động, sáng tạo của người học. Các phương án nhiễu thay một số ý: “Khách thể” thay cho “Chủ thể”; “tiếp nhận” thay cho “sáng tạo”; “tự nhiên” thay cho “xã hội”; “kinh nghiệm” thay cho “ý thức”."
   },
   {
    "muc": "1.1.4",
@@ -555,12 +555,12 @@
    "hoi": "Để tác động sư phạm phù hợp các quy luật của sự hình thành và phát triển nhân cách, nhà giáo dục cần có điều gì?",
    "pa": [
     "Nắm vững quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp",
-    "Nắm vững quy luật, có kinh nghiệm thực tiễn, có nhân cách tốt đẹp",
-    "Nắm vững quy luật, có trình độ, hiểu biết sư phạm, có sức khoẻ tốt",
-    "Nắm vững chương trình, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp"
+    "Nắm vững quy luật, có kinh nghiệm, hiểu biết sư phạm, có sức khoẻ tốt",
+    "Nắm vững chương trình, có trình độ, hiểu biết sư phạm, có sức khoẻ tốt",
+    "Nắm vững chương trình, có kinh nghiệm, hiểu biết sư phạm, có nhân cách tốt đẹp"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu nêu nhà giáo dục phải nắm vững những quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp."
+   "giaiThich": "Tài liệu nêu nhà giáo dục phải nắm vững những quy luật, có trình độ, hiểu biết sư phạm, có nhân cách tốt đẹp. Các phương án nhiễu thay một số ý: “chương trình” thay cho “quy luật”; “kinh nghiệm” thay cho “trình độ”; “sức khoẻ tốt” thay cho “nhân cách tốt đẹp”."
   },
   {
    "muc": "1.1.4",

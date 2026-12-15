@@ -8,13 +8,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo Luật Nhà giáo 2025, quy định về đạo đức nhà giáo gồm những gì?",
    "pa": [
-    "Quy tắc ứng xử với người học, đồng nghiệp, cán bộ quản lý, cộng đồng",
-    "Quy tắc ứng xử với người học, đồng nghiệp, gia đình người học, nhà trường",
+    "Quy tắc ứng xử với người học, đồng nghiệp, cán bộ quản lý, nhà trường",
+    "Chuẩn mực đạo đức với người học, đồng nghiệp, gia đình người học, nhà trường",
     "Quy tắc ứng xử với người học, đồng nghiệp, gia đình người học, cộng đồng",
-    "Chuẩn mực đạo đức với người học, đồng nghiệp, gia đình người học, xã hội"
+    "Chuẩn mực đạo đức với người học, đồng nghiệp, cán bộ quản lý, cộng đồng"
    ],
    "dung": 2,
-   "giaiThich": "Khoản 1 Điều 10: quy định về đạo đức nhà giáo gồm các quy tắc ứng xử của nhà giáo trong mối quan hệ với người học, đồng nghiệp, gia đình người học và cộng đồng."
+   "giaiThich": "Khoản 1 Điều 10: quy định về đạo đức nhà giáo gồm các quy tắc ứng xử của nhà giáo trong mối quan hệ với người học, đồng nghiệp, gia đình người học và cộng đồng. Các phương án nhiễu thay một số ý: “Chuẩn mực đạo đức” thay cho “Quy tắc ứng xử”; “cán bộ quản lý” thay cho “gia đình người học”; “nhà trường” thay cho “cộng đồng”."
   },
   {
    "muc": "1.2.1",
@@ -86,13 +86,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Tình cảm trong sáng và cao thượng của giáo viên gồm những nội dung nào?",
    "pa": [
-    "Yêu nghề nghiệp, yêu khoa học, yêu thương học sinh",
+    "Yêu con người, yêu khoa học, yêu quê hương",
     "Yêu con người, yêu nghề nghiệp, yêu thương học sinh",
-    "Yêu Tổ quốc, yêu nghề nghiệp, yêu thương học sinh",
-    "Yêu con người, yêu quê hương, yêu thương học sinh"
+    "Yêu Tổ quốc, yêu nghề nghiệp, yêu quê hương",
+    "Yêu Tổ quốc, yêu khoa học, yêu thương học sinh"
    ],
    "dung": 1,
-   "giaiThich": "Tài liệu nêu tình cảm trong sáng và cao thượng gồm: yêu con người, yêu nghề nghiệp và yêu thương học sinh. Các phương án còn lại thay một vế bằng \"yêu quê hương\", \"yêu khoa học\" hoặc \"yêu Tổ quốc\" — không có trong tài liệu."
+   "giaiThich": "Tài liệu nêu tình cảm trong sáng và cao thượng gồm: yêu con người, yêu nghề nghiệp và yêu thương học sinh. Các phương án nhiễu thay một số ý: “Tổ quốc” thay cho “con người”; “khoa học” thay cho “nghề nghiệp”; “yêu quê hương” thay cho “yêu thương học sinh”. Các từ thay thế không có trong tài liệu."
   },
   {
    "muc": "1.2.1",
@@ -334,12 +334,12 @@
    "hoi": "Năng lực nghề nghiệp của giáo viên phổ thông là gì?",
    "pa": [
     "Khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết",
-    "Khả năng hoàn thành công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết",
-    "Khả năng thực hiện công việc, nhiệm vụ giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết",
-    "Khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng đời sống cần thiết"
+    "Khả năng thực hiện công việc, nhiệm vụ giáo dục, đào tạo được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng đời sống cần thiết",
+    "Khả năng hoàn thành công việc, nhiệm vụ dạy học, giáo dục được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng đời sống cần thiết",
+    "Khả năng hoàn thành công việc, nhiệm vụ giáo dục, đào tạo được hình thành và phát triển trên cơ sở vận dụng hệ thống kiến thức và kỹ năng sư phạm cần thiết"
    ],
    "dung": 0,
-   "giaiThich": "Tài liệu: khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục, trên cơ sở kiến thức và kĩ năng sư phạm. Các phương án khác đổi “thực hiện” thành “hoàn thành”, “sư phạm” thành “đời sống”, hoặc bỏ “dạy học”."
+   "giaiThich": "Tài liệu: khả năng thực hiện công việc, nhiệm vụ dạy học, giáo dục, trên cơ sở kiến thức và kĩ năng sư phạm. Các phương án nhiễu thay một số ý: “hoàn thành” thay cho “thực hiện”; “giáo dục, đào tạo” thay cho “dạy học, giáo dục”; “đời sống” thay cho “sư phạm”."
   },
   {
    "muc": "1.2.1",
@@ -359,13 +359,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo tiêu chuẩn đạo đức trong Thông tư 30/2026/TT-BGDĐT, giáo viên cần có lòng gì đối với học sinh?",
    "pa": [
-    "Yêu thương, bao dung, nghiêm khắc",
+    "Nhân ái, kiên nhẫn, thấu cảm",
     "Nhân ái, bao dung, độ lượng",
-    "Nhân ái, bao dung, thấu cảm",
-    "Nhân ái, kiên nhẫn, độ lượng"
+    "Yêu thương, bao dung, thấu cảm",
+    "Yêu thương, kiên nhẫn, độ lượng"
    ],
    "dung": 1,
-   "giaiThich": "Khoản 1 Điều 6: có lòng nhân ái, bao dung, độ lượng, tôn trọng và đối xử công bằng, đúng mực đối với học sinh."
+   "giaiThich": "Khoản 1 Điều 6: có lòng nhân ái, bao dung, độ lượng, tôn trọng và đối xử công bằng, đúng mực đối với học sinh. Các phương án nhiễu thay một số ý: “Yêu thương” thay cho “Nhân ái”; “kiên nhẫn” thay cho “bao dung”; “thấu cảm” thay cho “độ lượng”."
   },
   {
    "muc": "1.2.1",
@@ -450,13 +450,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Phẩm chất nào được liệt kê trong các phẩm chất nhân cách đặc thù khác của giáo viên?",
    "pa": [
-    "Gương mẫu, trách nhiệm, tận tuỵ, kỉ luật, sáng tạo",
-    "Gương mẫu, công bằng, tận tâm, kỉ luật, khoa học",
+    "Gương mẫu, công bằng, tận tuỵ, kỉ luật, sáng tạo",
+    "Mẫu mực, trách nhiệm, tận tuỵ, đoàn kết, khoa học",
     "Gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học",
-    "Mẫu mực, trách nhiệm, tận tâm, đoàn kết, khoa học"
+    "Mẫu mực, công bằng, tận tâm, đoàn kết, sáng tạo"
    ],
    "dung": 2,
-   "giaiThich": "Các phẩm chất khác gồm gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học..."
+   "giaiThich": "Các phẩm chất khác gồm gương mẫu, trách nhiệm, tận tâm, kỉ luật, khoa học. Các phương án nhiễu thay một số ý: “Mẫu mực” thay cho “Gương mẫu”; “công bằng” thay cho “trách nhiệm”; “tận tuỵ” thay cho “tận tâm”; “đoàn kết” thay cho “kỉ luật”; “sáng tạo” thay cho “khoa học”."
   },
   {
    "muc": "1.2.1",

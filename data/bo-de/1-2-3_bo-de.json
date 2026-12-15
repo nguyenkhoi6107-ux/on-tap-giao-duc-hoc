@@ -255,13 +255,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Theo Bautista và Ortega-Ruiz (2015), cộng đồng học tập chuyên môn được xem là phương tiện để làm gì?",
    "pa": [
-    "Thực hiện việc đánh giá giáo viên khách quan, tăng sự hài lòng của giáo viên, nâng cao uy tín nhà trường",
-    "Thực hiện việc bồi dưỡng chuyên môn, tăng sự hài lòng của phụ huynh, thúc đẩy thành tích học sinh",
+    "Thực hiện việc ra quyết định mang tính hợp tác, tăng sự hài lòng của phụ huynh, thúc đẩy thành tích nhà trường",
     "Thực hiện việc ra quyết định tập trung, tăng sự hài lòng của giáo viên, thúc đẩy thành tích nhà trường",
+    "Thực hiện việc ra quyết định tập trung, tăng sự hài lòng của phụ huynh, thúc đẩy thành tích học sinh",
     "Thực hiện việc ra quyết định mang tính hợp tác, tăng sự hài lòng của giáo viên, thúc đẩy thành tích học sinh"
    ],
    "dung": 3,
-   "giaiThich": "Khi giáo viên cộng tác trong thực hành lớp học hiệu quả, cộng đồng học tập chuyên môn là phương tiện ra quyết định mang tính hợp tác, tăng cường sự hài lòng của giáo viên và thúc đẩy thành tích của học sinh."
+   "giaiThich": "Khi giáo viên cộng tác trong thực hành lớp học hiệu quả, cộng đồng học tập chuyên môn là phương tiện ra quyết định mang tính hợp tác, tăng cường sự hài lòng của giáo viên và thúc đẩy thành tích của học sinh. Các phương án nhiễu thay một số ý: “ra quyết định tập trung” thay cho “ra quyết định mang tính hợp tác”; “phụ huynh” thay cho “giáo viên”; “nhà trường” thay cho “học sinh”."
   },
   {
    "muc": "1.2.3",
@@ -372,13 +372,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Ứng dụng công nghệ thông tin trong bồi dưỡng, tập huấn qua mạng là việc sử dụng những gì?",
    "pa": [
-    "Thiết bị công nghệ thông tin, phần mềm, giáo trình điện tử và mạng nội bộ nhà trường",
-    "Thiết bị công nghệ thông tin, học liệu điện tử và các ứng dụng chia sẻ dữ liệu chung",
-    "Phần mềm, học liệu điện tử, mạng viễn thông và tư vấn trực tiếp của chuyên gia",
+    "Thiết bị công nghệ thông tin, ứng dụng chia sẻ dữ liệu, tư vấn của chuyên gia và mạng viễn thông (chủ yếu là Internet)",
+    "Giáo trình điện tử, phần mềm, tư vấn của chuyên gia và mạng nội bộ nhà trường",
+    "Giáo trình điện tử, ứng dụng chia sẻ dữ liệu, học liệu điện tử và mạng nội bộ nhà trường",
     "Thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là Internet)"
    ],
    "dung": 3,
-   "giaiThich": "Đó là sử dụng các thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là mạng Internet) hỗ trợ các hoạt động học tập, tập huấn nhằm đổi mới nội dung, phương pháp, hình thức tổ chức tập huấn."
+   "giaiThich": "Đó là sử dụng các thiết bị công nghệ thông tin, phần mềm, học liệu điện tử và mạng viễn thông (chủ yếu là mạng Internet) hỗ trợ các hoạt động học tập, tập huấn nhằm đổi mới nội dung, phương pháp, hình thức tổ chức tập huấn. Các phương án nhiễu thay một số ý: “Giáo trình điện tử” thay cho “Thiết bị công nghệ thông tin”; “ứng dụng chia sẻ dữ liệu” thay cho “phần mềm”; “tư vấn của chuyên gia” thay cho “học liệu điện tử”; “mạng nội bộ nhà trường” thay cho “mạng viễn thông (chủ yếu là Internet)”."
   },
   {
    "muc": "1.2.3",

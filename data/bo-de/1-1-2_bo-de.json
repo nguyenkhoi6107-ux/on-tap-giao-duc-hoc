@@ -138,13 +138,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Ngoài định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giáo viên còn làm gì với hoạt động học tập, rèn luyện của học sinh?",
    "pa": [
-    "Giúp đỡ, giám sát và uốn nắn",
+    "Giúp đỡ, kiểm tra và uốn nắn",
     "Giúp đỡ, đánh giá và điều chỉnh",
-    "Quản lý, đánh giá và điều chỉnh",
-    "Giúp đỡ, kiểm tra và xếp loại"
+    "Giám sát, đánh giá và uốn nắn",
+    "Giám sát, kiểm tra và điều chỉnh"
    ],
    "dung": 1,
-   "giaiThich": "Tài liệu liệt kê đủ: định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá và điều chỉnh. Các phương án còn lại thay một hoặc hai từ bằng \"kiểm tra, xếp loại\", \"quản lý\", \"giám sát, uốn nắn\"."
+   "giaiThich": "Tài liệu liệt kê đủ: định hướng, tổ chức, hướng dẫn, kích thích, tham vấn, giúp đỡ, đánh giá và điều chỉnh. Các phương án nhiễu thay một số ý: “Giám sát” thay cho “Giúp đỡ”; “kiểm tra” thay cho “đánh giá”; “uốn nắn” thay cho “điều chỉnh”. Các từ thay thế không có trong danh sách của tài liệu."
   },
   {
    "muc": "1.1.2",
@@ -203,13 +203,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Phần ý chính cần nhớ xác định vai trò cốt lõi của giáo viên trong nhà trường là gì?",
    "pa": [
-    "Lực lượng trực tiếp, người truyền đạt và đánh giá",
+    "Lực lượng chủ đạo, người truyền đạt và đánh giá",
     "Lực lượng chủ đạo, người định hướng và tổ chức",
-    "Lực lượng chủ đạo, người quản lý và kiểm tra",
-    "Lực lượng hỗ trợ, người định hướng và tổ chức"
+    "Lực lượng trực tiếp, người định hướng và đánh giá",
+    "Lực lượng trực tiếp, người truyền đạt và tổ chức"
    ],
    "dung": 1,
-   "giaiThich": "Vai trò cốt lõi: giáo viên là lực lượng chủ đạo trong hoạt động giáo dục ở nhà trường, đồng thời là người định hướng và tổ chức. Các phương án còn lại thay \"chủ đạo\" bằng \"trực tiếp\", \"hỗ trợ\", hoặc thay \"định hướng và tổ chức\" bằng \"truyền đạt, đánh giá\", \"quản lý, kiểm tra\"."
+   "giaiThich": "Vai trò cốt lõi: giáo viên là lực lượng chủ đạo trong hoạt động giáo dục ở nhà trường, đồng thời là người định hướng và tổ chức. Các phương án nhiễu thay một số ý: “trực tiếp” thay cho “chủ đạo”; “truyền đạt” thay cho “định hướng”; “đánh giá” thay cho “tổ chức”."
   },
   {
    "muc": "1.1.2",
@@ -399,12 +399,12 @@
    "hoi": "Theo Báo cáo của Uỷ ban quốc tế về giáo dục thế kỉ XXI, giáo viên cần rèn luyện cho thế hệ trẻ một trí tuệ nghiêm túc cùng với những gì?",
    "pa": [
     "Tình cảm sâu sắc, tinh thần đoàn kết và tính sáng tạo ngày càng cao",
-    "Ý thức toàn cầu hoá, thông cảm lẫn nhau và tính độc lập ngày càng cao",
-    "Tình cảm sâu sắc, thông cảm lẫn nhau và tính tự giác ngày càng cao",
+    "Ý thức toàn cầu hoá, thông cảm lẫn nhau và tính sáng tạo ngày càng cao",
+    "Ý thức toàn cầu hoá, tinh thần đoàn kết và tính độc lập ngày càng cao",
     "Tình cảm sâu sắc, thông cảm lẫn nhau và tính độc lập ngày càng cao"
    ],
    "dung": 3,
-   "giaiThich": "Báo cáo nêu giáo viên phải rèn luyện cho thế hệ trẻ trí tuệ nghiêm túc, tình cảm sâu sắc, thông cảm lẫn nhau cùng với tính độc lập ngày càng cao. Các phương án nhiễu thay một từ khóa (đoàn kết, sáng tạo, toàn cầu hoá, tự giác)."
+   "giaiThich": "Báo cáo nêu giáo viên phải rèn luyện cho thế hệ trẻ trí tuệ nghiêm túc, tình cảm sâu sắc, thông cảm lẫn nhau cùng với tính độc lập ngày càng cao. Các phương án nhiễu thay một số ý: “Ý thức toàn cầu hoá” thay cho “Tình cảm sâu sắc”; “tinh thần đoàn kết” thay cho “thông cảm lẫn nhau”; “tính sáng tạo” thay cho “tính độc lập”."
   },
   {
    "muc": "1.1.2",
@@ -528,13 +528,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo Luật Nhà giáo 2025, nhà giáo có vị thế quan trọng trong xã hội và được đối xử thế nào?",
    "pa": [
-    "Được tôn trọng, ưu đãi, khen thưởng",
+    "Được tôn trọng, ưu đãi, đãi ngộ",
     "Được tin tưởng, bảo vệ, đãi ngộ",
     "Được tôn trọng, bảo vệ, tôn vinh",
-    "Được ưu tiên, bảo vệ, tôn vinh"
+    "Được tin tưởng, ưu đãi, tôn vinh"
    ],
    "dung": 2,
-   "giaiThich": "Khoản 1 Điều 3: nhà giáo có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh."
+   "giaiThich": "Khoản 1 Điều 3: nhà giáo có vị thế quan trọng trong xã hội, được tôn trọng, bảo vệ, tôn vinh. Các phương án nhiễu thay một số ý: “tin tưởng” thay cho “tôn trọng”; “ưu đãi” thay cho “bảo vệ”; “đãi ngộ” thay cho “tôn vinh”."
   },
   {
    "muc": "1.1.2",

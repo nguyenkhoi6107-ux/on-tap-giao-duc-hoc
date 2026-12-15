@@ -61,12 +61,12 @@
    "hoi": "Theo Luật Nhà giáo 2025, chuẩn nghề nghiệp nhà giáo gồm những tiêu chuẩn nào?",
    "pa": [
     "Đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ",
-    "Phẩm chất nhà giáo; phát triển chuyên môn, nghiệp vụ; môi trường giáo dục",
-    "Đạo đức nhà giáo; trình độ đào tạo, bồi dưỡng; năng lực ngoại ngữ, tin học",
-    "Đạo đức nhà giáo; trình độ lý luận chính trị; năng lực chuyên môn, nghiệp vụ"
+    "Đạo đức nhà giáo; trình độ lý luận chính trị; phát triển chuyên môn, nghiệp vụ",
+    "Phẩm chất nhà giáo; trình độ đào tạo, bồi dưỡng; phát triển chuyên môn, nghiệp vụ",
+    "Phẩm chất nhà giáo; trình độ lý luận chính trị; năng lực chuyên môn, nghiệp vụ"
    ],
    "dung": 0,
-   "giaiThich": "Khoản 1 Điều 13 Luật Nhà giáo và các Điều 6–15 Thông tư 30/2026 dùng ba tiêu chuẩn: đạo đức; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ. \"Phẩm chất nhà giáo; phát triển chuyên môn, nghiệp vụ; môi trường giáo dục\" là tên tiêu chuẩn trong chuẩn cũ (Thông tư 20/2018)."
+   "giaiThich": "Khoản 1 Điều 13 Luật Nhà giáo và các Điều 6–15 Thông tư 30/2026 dùng ba tiêu chuẩn: đạo đức; trình độ đào tạo, bồi dưỡng; năng lực chuyên môn, nghiệp vụ. Các phương án nhiễu thay một số ý: “Phẩm chất nhà giáo” thay cho “Đạo đức nhà giáo” (tên tiêu chuẩn trong chuẩn cũ, Thông tư 20/2018); “trình độ lý luận chính trị” thay cho “trình độ đào tạo, bồi dưỡng”; “phát triển chuyên môn, nghiệp vụ” thay cho “năng lực chuyên môn, nghiệp vụ” (tên tiêu chuẩn trong chuẩn cũ, Thông tư 20/2018)."
   },
   {
    "muc": "1.2.2",
@@ -113,12 +113,12 @@
    "hoi": "Theo Luật Nhà giáo 2025, cơ quan quản lý giáo dục, cơ sở giáo dục sử dụng chuẩn nghề nghiệp vào việc gì?",
    "pa": [
     "Tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo",
-    "Bổ nhiệm, điều động, biệt phái, thuyên chuyển nhà giáo",
-    "Tuyển sinh, đánh giá, xếp loại, khen thưởng học sinh",
-    "Tuyển dụng, xếp lương, khen thưởng, kỷ luật nhà giáo"
+    "Tuyển dụng, xếp lương, khen thưởng, đào tạo, bồi dưỡng nhà giáo",
+    "Bổ nhiệm, bố trí, khen thưởng, đào tạo, điều động nhà giáo",
+    "Bổ nhiệm, xếp lương, đánh giá, đào tạo, điều động nhà giáo"
    ],
    "dung": 0,
-   "giaiThich": "Khoản 3 Điều 13: sử dụng chuẩn nghề nghiệp trong tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo; xây dựng và thực hiện chính sách phát triển đội ngũ."
+   "giaiThich": "Khoản 3 Điều 13: sử dụng chuẩn nghề nghiệp trong tuyển dụng, bố trí, đánh giá, đào tạo, bồi dưỡng nhà giáo; xây dựng và thực hiện chính sách phát triển đội ngũ. Các phương án nhiễu thay một số ý: “Bổ nhiệm” thay cho “Tuyển dụng”; “xếp lương” thay cho “bố trí”; “khen thưởng” thay cho “đánh giá”; “điều động” thay cho “bồi dưỡng”."
   },
   {
    "muc": "1.2.2",
@@ -204,12 +204,12 @@
    "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, tiêu chuẩn trình độ đào tạo chung của giáo viên THPT hạng III là gì?",
    "pa": [
     "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
-    "Cao đẳng sư phạm phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
-    "Thạc sĩ ngành đào tạo giáo viên phù hợp, hoặc thạc sĩ chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm",
-    "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ chức danh nghề nghiệp"
+    "Cử nhân ngành đào tạo giáo viên phù hợp, hoặc thạc sĩ chuyên ngành phù hợp và chứng chỉ chức danh nghề nghiệp",
+    "Thạc sĩ ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và chứng chỉ chức danh nghề nghiệp",
+    "Thạc sĩ ngành đào tạo giáo viên phù hợp, hoặc thạc sĩ chuyên ngành phù hợp và chứng chỉ nghiệp vụ sư phạm"
    ],
    "dung": 0,
-   "giaiThich": "Điểm a khoản 1 Điều 14: cử nhân trở lên ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ nghiệp vụ sư phạm. Thạc sĩ là yêu cầu của hạng I."
+   "giaiThich": "Điểm a khoản 1 Điều 14: cử nhân trở lên ngành đào tạo giáo viên phù hợp, hoặc cử nhân chuyên ngành phù hợp và có chứng chỉ nghiệp vụ sư phạm. Các phương án nhiễu thay một số ý: “Thạc sĩ” thay cho “Cử nhân” (thạc sĩ là yêu cầu của hạng I); “thạc sĩ” thay cho “cử nhân”; “chức danh nghề nghiệp” thay cho “nghiệp vụ sư phạm”."
   },
   {
    "muc": "1.2.2",
