@@ -552,6 +552,35 @@ function veCau(moi) {
       el("div", { class: "thanh" }, nhac, thanh))), moi);
 }
 
+/* Thứ tự các phần theo mục lục: mỗi (mục, bộ đề) là một phần, đúng như các link ở trang chủ. */
+function thuTuPhan() {
+  const ds = [];
+  for (const m of S.deCuong) for (const id of S.thuTu) {
+    const bo = S.bo[id]; if (!bo.cau.some(q => q.muc === m.ma)) continue;
+    ds.push({ id, muc: m.ma, mot: mucCuaBo(bo).length === 1 });
+  }
+  return ds;
+}
+/* Phần kế tiếp sau bài vừa làm (bộ id, các mục có trong bài), bỏ qua những mục đã nằm trong bài. */
+function phanKeTiep(id, mucDaLam) {
+  const ds = thuTuPhan();
+  let cuoi = -1;
+  ds.forEach((x, k) => { if (x.id === id && mucDaLam.has(x.muc)) cuoi = k; });
+  if (cuoi < 0) return null;
+  for (let k = cuoi + 1; k < ds.length; k++) {
+    const x = ds[k];
+    if (x.id === id && (x.mot || mucDaLam.has(x.muc))) continue;
+    return x;
+  }
+  return null;
+}
+function lamPhan(x, cheDo) {
+  const bo = S.bo[x.id];
+  const ds = bo.cau.map((q, i) => ({ ...q, i })).filter(q => x.mot || q.muc === x.muc);
+  history.pushState(null, "", hashCua(x.id) + (x.mot ? "" : "&muc=" + encodeURIComponent(x.muc)));
+  batDau(x.id, ds, cheDo);
+}
+
 function thoat() { const id = S.quiz.id; luuDangDo(); dungDongHo(); S.quiz = null; location.hash = hashCua(id); id === DE ? trangDe() : trangBo(id); }
 
 function ketThuc() {
@@ -592,6 +621,14 @@ function ketThuc() {
       el("div", { class: "gt" }, x.q.giaiThich));
   }));
   veDs();
+  const ke = Z.id === DE ? null : phanKeTiep(Z.id, new Set(Z.ds.map(x => x.q.muc)));
+  const keBo = ke && S.bo[ke.id];
+  const keTiep = ke ? el("div", { class: "ke-tiep" },
+    el("p", { class: "ke-tiep__nhan" }, "Phần kế tiếp"),
+    el("p", { class: "ke-tiep__ten" }, "Mục " + ke.muc + " " + tenMuc(ke.muc)),
+    el("p", { class: "sub" }, (keBo.ten.trim() !== tenMuc(ke.muc).trim() ? keBo.ten + " · " : "") + keBo.cau.filter(q => ke.mot || q.muc === ke.muc).length + " câu · " + (Z.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập")),
+    el("button", { class: "btn pri", type: "button", on: { click: () => lamPhan(ke, Z.cheDo) } }, "Tiếp tục →"))
+    : Z.id === DE ? null : el("p", { class: "ke-tiep ke-tiep--het" }, "Đây là phần cuối của đề cương. ", el("a", { href: "#" }, "Về trang chủ"));
   show(el("div", { class: "khung" },
     el("a", { class: "back", href: hashCua(Z.id) }, Z.id === DE ? "← Về trang đề" : "← Về bộ đề"),
     el("div", { class: "to-giay" },
@@ -600,10 +637,11 @@ function ketThuc() {
       el("div", {}, "Đúng " + dung + "/" + n + " câu" + (Z.cheDo === "kiemtra" ? " · thời gian " + mmss(ms) : "")),
       el("div", { class: "btns" },
         Z.id === DE ? el("button", { class: "btn pri", type: "button", on: { click: taoDe } }, "Tạo đề mới") : null,
-        el("button", { class: Z.id === DE ? "btn" : "btn pri", type: "button", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo) } }, Z.id === DE ? "Làm lại đề này" : "Làm lại"),
+        el("button", { class: Z.id === DE || ke ? "btn" : "btn pri", type: "button", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo) } }, Z.id === DE ? "Làm lại đề này" : "Làm lại"),
         sai.length ? el("button", { class: "btn warn", type: "button", on: { click: () => batDau(Z.id, sai.map(x => x.q), "luyen") } }, "Luyện " + sai.length + " câu sai") : null,
         sai.length ? el("button", { class: "btn", type: "button", "aria-pressed": "false", on: { click: e => { chiSai = !chiSai;
-          e.currentTarget.textContent = chiSai ? "Xem tất cả câu" : "Chỉ xem câu sai"; e.currentTarget.setAttribute("aria-pressed", String(chiSai)); veDs(); } } }, "Chỉ xem câu sai") : null)),
+          e.currentTarget.textContent = chiSai ? "Xem tất cả câu" : "Chỉ xem câu sai"; e.currentTarget.setAttribute("aria-pressed", String(chiSai)); veDs(); } } }, "Chỉ xem câu sai") : null),
+      keTiep),
     el("div", { class: "to-giay" }, el("h2", { style: { "font-size": "var(--sc-t-lg)" } }, "Xem lại đáp án"), ds)));
 }
 

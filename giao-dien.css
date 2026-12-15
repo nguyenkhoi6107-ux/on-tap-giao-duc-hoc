@@ -448,3 +448,11 @@ table.ls td.so { text-align: right; white-space: nowrap; }
 .an-ban p { margin: 0 0 var(--sc-2); }
 .an-ban__ten { font-size: var(--sc-t-base); color: var(--sc-ink); }
 @media (max-width: 480px) { .wordmark .an { --an: 1.5rem; font-size: .72rem; } }
+
+/* ---- Phần kế tiếp (màn kết quả) ---- */
+.ke-tiep { margin-top: var(--sc-5); padding-top: var(--sc-4); border-top: 1px dashed var(--sc-hairline); }
+.ke-tiep__nhan { margin: 0; font-size: var(--sc-t-sm); letter-spacing: .08em; text-transform: uppercase; color: var(--sc-ink-soft); }
+.ke-tiep__ten { margin: var(--sc-1) 0; font-family: var(--sc-font-display, Georgia, serif); font-size: var(--sc-t-lg); line-height: 1.3; }
+.ke-tiep .btn { margin-top: var(--sc-3); }
+.ke-tiep--het { color: var(--sc-ink-soft); font-size: var(--sc-t-sm); }
+@media (max-width: 700px) { .ke-tiep .btn { width: 100%; } }
