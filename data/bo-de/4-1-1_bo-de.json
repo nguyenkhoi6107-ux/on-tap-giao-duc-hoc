@@ -178,12 +178,12 @@
    "hoi": "Để làm tốt chức năng cố vấn tự quản, giáo viên chủ nhiệm cần có hiểu biết và kĩ năng nào?",
    "pa": [
     "Ý thức rõ vai trò của tập thể học sinh; hiểu biết lí luận tập thể; kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể",
-    "Ý thức rõ vai trò của giáo viên; hiểu biết lí luận quản lí; kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể",
-    "Ý thức rõ vai trò của tập thể học sinh; hiểu biết lí luận tập thể; kĩ năng thuyết phục, vận động các lực lượng giáo dục",
-    "Ý thức rõ vai trò của gia đình; hiểu biết lí luận giáo dục; kĩ năng xây dựng, bồi dưỡng đội ngũ giáo viên bộ môn"
+    "Ý thức rõ vai trò của tập thể học sinh; hiểu biết lí luận quản lí; kĩ năng thuyết phục, vận động các lực lượng giáo dục",
+    "Ý thức rõ vai trò của giáo viên; hiểu biết lí luận tập thể; kĩ năng thuyết phục, vận động các lực lượng giáo dục",
+    "Ý thức rõ vai trò của giáo viên; hiểu biết lí luận quản lí; kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm cần ý thức rõ vai trò của tập thể học sinh; hiểu biết đầy đủ lí luận tập thể; có kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể học sinh; có năng lực đánh giá, dự báo chính xác khả năng học sinh."
+   "giaiThich": "Giáo viên chủ nhiệm cần ý thức rõ vai trò của tập thể học sinh; hiểu biết đầy đủ lí luận tập thể; có kĩ năng xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể học sinh; có năng lực đánh giá, dự báo chính xác khả năng học sinh. Các phương án nhiễu thay một số ý: “giáo viên” thay cho “tập thể học sinh”; “quản lí” thay cho “tập thể”; “thuyết phục, vận động các lực lượng giáo dục” thay cho “xây dựng, bồi dưỡng đội ngũ tự quản và phát triển tập thể”."
   },
   {
    "muc": "4.1.1",
@@ -282,12 +282,12 @@
    "hoi": "Giáo viên chủ nhiệm phối hợp với cha mẹ học sinh thông qua những hình thức nào?",
    "pa": [
     "Hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng, trao đổi thông tin qua phương tiện liên lạc, công nghệ",
-    "Hội nghị cha mẹ học sinh bất thường, sổ theo dõi, tiếp xúc chung, trao đổi thông tin qua phương tiện liên lạc, công nghệ",
-    "Hội nghị cha mẹ học sinh định kì, phiếu liên lạc, thăm gia đình, đề nghị cha mẹ đóng góp kinh phí hoạt động",
-    "Hội nghị cha mẹ học sinh định kì, phiếu đánh giá, tiếp xúc riêng, trao đổi thông tin qua mạng xã hội"
+    "Hội nghị cha mẹ học sinh định kì, sổ theo dõi, thăm gia đình, trao đổi thông tin qua phương tiện liên lạc, công nghệ",
+    "Hội nghị cha mẹ học sinh bất thường, phiếu liên lạc, thăm gia đình, trao đổi thông tin qua mạng xã hội",
+    "Hội nghị cha mẹ học sinh bất thường, sổ theo dõi, tiếp xúc riêng, trao đổi thông tin qua mạng xã hội"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm đóng vai trò nòng cốt trong việc phối hợp với cha mẹ học sinh thông qua hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng, trao đổi thông tin qua phương tiện liên lạc, công nghệ; đồng thời phát huy vai trò của ban đại diện cha mẹ học sinh lớp."
+   "giaiThich": "Giáo viên chủ nhiệm đóng vai trò nòng cốt trong việc phối hợp với cha mẹ học sinh thông qua hội nghị cha mẹ học sinh định kì, phiếu liên lạc, tiếp xúc riêng, trao đổi thông tin qua phương tiện liên lạc, công nghệ; đồng thời phát huy vai trò của ban đại diện cha mẹ học sinh lớp. Các phương án nhiễu thay một số ý: “bất thường” thay cho “định kì”; “sổ theo dõi” thay cho “phiếu liên lạc”; “thăm gia đình” thay cho “tiếp xúc riêng”; “mạng xã hội” thay cho “phương tiện liên lạc, công nghệ”."
   },
   {
    "muc": "4.1.1",

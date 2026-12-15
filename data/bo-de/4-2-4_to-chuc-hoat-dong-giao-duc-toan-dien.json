@@ -10,11 +10,11 @@
    "pa": [
     "Tổ chức hoạt động học tập; tổ chức hoạt động thi đua và các hoạt động khen thưởng",
     "Tổ chức hoạt động học tập; tổ chức hoạt động trải nghiệm và các hoạt động giáo dục",
-    "Tổ chức hoạt động dạy học; tổ chức hoạt động trải nghiệm và các hoạt động quản lí",
-    "Tổ chức hoạt động học tập; tổ chức hoạt động tập thể và các hoạt động phối hợp"
+    "Tổ chức hoạt động dạy học; tổ chức hoạt động trải nghiệm và các hoạt động khen thưởng",
+    "Tổ chức hoạt động dạy học; tổ chức hoạt động thi đua và các hoạt động giáo dục"
    ],
    "dung": 1,
-   "giaiThich": "Tổ chức các hoạt động giáo dục toàn diện gồm: 1) tổ chức hoạt động học tập; 2) tổ chức hoạt động trải nghiệm và các hoạt động giáo dục."
+   "giaiThich": "Tổ chức các hoạt động giáo dục toàn diện gồm: 1) tổ chức hoạt động học tập; 2) tổ chức hoạt động trải nghiệm và các hoạt động giáo dục. Các phương án nhiễu thay một số ý: “dạy học” thay cho “học tập”; “thi đua” thay cho “trải nghiệm”; “khen thưởng” thay cho “giáo dục”."
   },
   {
    "muc": "4.2.4",
@@ -60,26 +60,26 @@
    "mucDo": "Thông hiểu",
    "hoi": "Nội quy, yêu cầu học tập cần thống nhất với học sinh hướng vào những vấn đề nào?",
    "pa": [
-    "Chuyên cần; tinh thần thái độ học tập; kết quả học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định thi đua",
+    "Chuyên cần; tinh thần thái độ học tập; kết quả học tập; trang phục, tác phong; quy định khen thưởng, kỉ luật",
     "Chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật",
-    "Chuyên cần; tinh thần thái độ học tập; tổ chức học tập; trang phục, tác phong; quy định khen thưởng, kỉ luật",
-    "Chuyên cần; phương pháp học tập; tổ chức học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định kiểm tra"
+    "Chuyên cần; phương pháp học tập; tổ chức học tập; trang phục, tác phong; quy định thi đua, kiểm tra",
+    "Chuyên cần; phương pháp học tập; kết quả học tập; sử dụng, bảo vệ, chuẩn bị đồ dùng học tập; quy định thi đua, kiểm tra"
    ],
    "dung": 1,
-   "giaiThich": "Nội quy học tập hướng vào chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ và chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật việc thực hiện nội quy học tập."
+   "giaiThich": "Nội quy học tập hướng vào chuyên cần; tinh thần thái độ học tập; tổ chức học tập; sử dụng, bảo vệ và chuẩn bị đồ dùng học tập; quy định khen thưởng, kỉ luật việc thực hiện nội quy học tập. Các phương án nhiễu thay một số ý: “phương pháp học tập” thay cho “tinh thần thái độ học tập”; “kết quả học tập” thay cho “tổ chức học tập”; “trang phục, tác phong” thay cho “sử dụng, bảo vệ, chuẩn bị đồ dùng học tập”; “thi đua, kiểm tra” thay cho “khen thưởng, kỉ luật”."
   },
   {
    "muc": "4.2.4",
    "mucDo": "Thông hiểu",
    "hoi": "Việc theo dõi, kiểm tra, nhận xét tình hình thực hiện nội quy học tập cần tiến hành như thế nào?",
    "pa": [
-    "Định kì, chặt chẽ, có khen, chê công khai",
-    "Thường xuyên, linh hoạt, có khen, chê đúng mức",
+    "Thường xuyên, linh hoạt, có khen, phạt kịp thời",
+    "Định kì, chặt chẽ, có khen, phạt đúng mức",
     "Thường xuyên, chặt chẽ, có khen, chê kịp thời",
-    "Thường xuyên, nghiêm khắc, có khen, phạt kịp thời"
+    "Định kì, linh hoạt, có khen, chê đúng mức"
    ],
    "dung": 2,
-   "giaiThich": "Việc theo dõi, kiểm tra, nhận xét tình hình thực hiện nội quy học tập của học sinh phải được tiến hành thường xuyên, chặt chẽ, có khen, chê kịp thời."
+   "giaiThich": "Việc theo dõi, kiểm tra, nhận xét tình hình thực hiện nội quy học tập của học sinh phải được tiến hành thường xuyên, chặt chẽ, có khen, chê kịp thời. Các phương án nhiễu thay một số ý: “Định kì” thay cho “Thường xuyên”; “linh hoạt” thay cho “chặt chẽ”; “phạt” thay cho “chê”; “đúng mức” thay cho “kịp thời”."
   },
   {
    "muc": "4.2.4",
@@ -125,13 +125,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Giáo viên chủ nhiệm phối hợp với giáo viên bộ môn đổi mới phương pháp dạy học nhằm mục đích gì?",
    "pa": [
-    "Khuyến khích sự cạnh tranh, tích cực, chủ động, sáng tạo, ý thức kỉ luật, rèn luyện khả năng tự quản của học sinh",
+    "Khuyến khích sự chuyên cần, ghi nhớ, chủ động, hợp tác, ý thức vươn lên, rèn luyện khả năng tự quản của học sinh",
     "Khuyến khích sự chuyên cần, tích cực, chủ động, sáng tạo, ý thức vươn lên, rèn luyện khả năng tự học của học sinh",
-    "Khuyến khích sự chuyên cần, ghi nhớ, chủ động, sáng tạo, ý thức vươn lên, rèn luyện khả năng hợp tác của học sinh",
-    "Khuyến khích sự chuyên cần, tích cực, chủ động, ý thức tuân thủ, rèn luyện khả năng tự học của học sinh"
+    "Khuyến khích sự cạnh tranh, tích cực, chủ động, hợp tác, ý thức tuân thủ, rèn luyện khả năng tự học của học sinh",
+    "Khuyến khích sự cạnh tranh, ghi nhớ, chủ động, sáng tạo, ý thức tuân thủ, rèn luyện khả năng tự quản của học sinh"
    ],
    "dung": 1,
-   "giaiThich": "Giáo viên chủ nhiệm phối hợp với các giáo viên bộ môn tích cực đổi mới phương pháp dạy học nhằm khuyến khích sự chuyên cần, tích cực, chủ động, sáng tạo và ý thức vươn lên, rèn luyện khả năng tự học của học sinh."
+   "giaiThich": "Giáo viên chủ nhiệm phối hợp với các giáo viên bộ môn tích cực đổi mới phương pháp dạy học nhằm khuyến khích sự chuyên cần, tích cực, chủ động, sáng tạo và ý thức vươn lên, rèn luyện khả năng tự học của học sinh. Các phương án nhiễu thay một số ý: “cạnh tranh” thay cho “chuyên cần”; “ghi nhớ” thay cho “tích cực”; “hợp tác” thay cho “sáng tạo”; “tuân thủ” thay cho “vươn lên”; “tự quản” thay cho “tự học”."
   },
   {
    "muc": "4.2.4",
@@ -165,12 +165,12 @@
    "hoi": "Phong trào thi đua học tập trên lớp nào được tài liệu nêu làm ví dụ?",
    "pa": [
     "Học tập dành nhiều điểm tốt, tuần học tốt, phát biểu xây dựng bài",
-    "Học tập dành nhiều điểm tốt, tuần học tốt, xây dựng trường học thân thiện",
-    "Học tập dành nhiều điểm tốt, ngày hội đọc sách, phát biểu xây dựng bài",
-    "Học tập dành nhiều điểm giỏi, tuần học tốt, đôi bạn cùng tiến"
+    "Học tập dành nhiều điểm tốt, ngày hội đọc sách, đôi bạn cùng tiến",
+    "Học tập dành nhiều điểm giỏi, tuần học tốt, đôi bạn cùng tiến",
+    "Học tập dành nhiều điểm giỏi, ngày hội đọc sách, phát biểu xây dựng bài"
    ],
    "dung": 0,
-   "giaiThich": "Các phong trào thi đua học tập trên lớp như phong trào học tập dành nhiều điểm tốt, phong trào tuần học tốt, phong trào phát biểu xây dựng bài..."
+   "giaiThich": "Các phong trào thi đua học tập trên lớp như phong trào học tập dành nhiều điểm tốt, phong trào tuần học tốt, phong trào phát biểu xây dựng bài. Các phương án nhiễu thay một số ý: “giỏi” thay cho “tốt”; “ngày hội đọc sách” thay cho “tuần học tốt”; “đôi bạn cùng tiến” thay cho “phát biểu xây dựng bài”."
   },
   {
    "muc": "4.2.4",
@@ -243,12 +243,12 @@
    "hoi": "Kế hoạch bồi dưỡng học sinh giỏi, phụ đạo học sinh kém của lớp gồm những nội dung nào?",
    "pa": [
     "Xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn",
-    "Xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, thông báo kết quả cho cha mẹ học sinh sau mỗi học kì",
-    "Xác định đối tượng, xây dựng chương trình bồi dưỡng riêng, kiểm tra, đánh giá sự tiến bộ của học sinh cuối năm học",
-    "Xác định nguyên nhân, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn"
+    "Xác định đối tượng, xây dựng chương trình bồi dưỡng riêng, thông báo kết quả cho cha mẹ học sinh sau mỗi học kì",
+    "Xác định nguyên nhân, xây dựng nội dung bồi dưỡng và phụ đạo, thông báo kết quả cho cha mẹ học sinh sau mỗi học kì",
+    "Xác định nguyên nhân, xây dựng chương trình bồi dưỡng riêng, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm xây dựng kế hoạch bồi dưỡng học sinh giỏi, phụ đạo học sinh kém như: xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn."
+   "giaiThich": "Giáo viên chủ nhiệm xây dựng kế hoạch bồi dưỡng học sinh giỏi, phụ đạo học sinh kém như: xác định đối tượng, xây dựng nội dung bồi dưỡng và phụ đạo, kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn. Các phương án nhiễu thay một số ý: “nguyên nhân” thay cho “đối tượng”; “chương trình bồi dưỡng riêng” thay cho “nội dung bồi dưỡng và phụ đạo”; “thông báo kết quả cho cha mẹ học sinh sau mỗi học kì” thay cho “kiểm tra, đánh giá sự tiến bộ của học sinh trong từng giai đoạn”."
   },
   {
    "muc": "4.2.4",
@@ -333,13 +333,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Kĩ năng sống cốt lõi được rèn qua hoạt động nhóm gồm những kĩ năng nào?",
    "pa": [
-    "Kĩ năng cùng tham gia, lắng nghe, diễn đạt, thể hiện ý kiến, lập kế hoạch học tập",
+    "Kĩ năng cùng tham gia, quan sát, thuyết phục, thể hiện ý kiến, quản lí một tập thể nhóm người",
     "Kĩ năng cùng tham gia, lắng nghe, diễn đạt, thể hiện ý kiến, quản lí một tập thể nhóm người",
-    "Kĩ năng cùng tham gia, lắng nghe, thuyết phục, thể hiện ý kiến, quản lí thời gian",
-    "Kĩ năng tự học, lắng nghe, diễn đạt, thể hiện ý kiến, quản lí một tập thể nhóm người"
+    "Kĩ năng tự học, lắng nghe, thuyết phục, thể hiện ý kiến, lập kế hoạch học tập",
+    "Kĩ năng tự học, quan sát, diễn đạt, thể hiện ý kiến, lập kế hoạch học tập"
    ],
    "dung": 1,
-   "giaiThich": "Các kĩ năng sống cốt lõi như kĩ năng cùng tham gia, kĩ năng lắng nghe, kĩ năng diễn đạt, thể hiện ý kiến, kĩ năng quản lí một tập thể nhóm người."
+   "giaiThich": "Các kĩ năng sống cốt lõi như kĩ năng cùng tham gia, kĩ năng lắng nghe, kĩ năng diễn đạt, thể hiện ý kiến, kĩ năng quản lí một tập thể nhóm người. Các phương án nhiễu thay một số ý: “tự học” thay cho “cùng tham gia”; “quan sát” thay cho “lắng nghe”; “thuyết phục” thay cho “diễn đạt”; “lập kế hoạch học tập” thay cho “quản lí một tập thể nhóm người”."
   },
   {
    "muc": "4.2.4",
@@ -386,12 +386,12 @@
    "hoi": "Giáo viên chủ nhiệm thiết kế và tổ chức các hoạt động trải nghiệm theo những loại hình nào?",
    "pa": [
     "Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề, sinh hoạt lớp",
-    "Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề, sinh hoạt Đội",
-    "Sinh hoạt dưới cờ, hoạt động câu lạc bộ, sinh hoạt lớp",
-    "Sinh hoạt tập thể, hoạt động giáo dục theo chủ đề, sinh hoạt lớp"
+    "Sinh hoạt dưới cờ, hoạt động câu lạc bộ, sinh hoạt Đội",
+    "Sinh hoạt tập thể, hoạt động giáo dục theo chủ đề, sinh hoạt Đội",
+    "Sinh hoạt tập thể, hoạt động câu lạc bộ, sinh hoạt lớp"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm có nhiệm vụ thiết kế và tổ chức các hoạt động trải nghiệm theo các loại hình hoạt động gồm Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề và Sinh hoạt lớp."
+   "giaiThich": "Giáo viên chủ nhiệm có nhiệm vụ thiết kế và tổ chức các hoạt động trải nghiệm theo các loại hình hoạt động gồm Sinh hoạt dưới cờ, hoạt động giáo dục theo chủ đề và Sinh hoạt lớp. Các phương án nhiễu thay một số ý: “tập thể” thay cho “dưới cờ”; “hoạt động câu lạc bộ” thay cho “hoạt động giáo dục theo chủ đề”; “Đội” thay cho “lớp”."
   },
   {
    "muc": "4.2.4",
@@ -424,13 +424,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Các lĩnh vực hoạt động giáo dục ngoại khoá gồm những lĩnh vực nào?",
    "pa": [
-    "Chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; học tập – nghiên cứu; định hướng nghề nghiệp",
-    "Chính trị – xã hội; khoa học – công nghệ; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; hướng nghiệp",
-    "Đạo đức – lối sống; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp",
+    "Chính trị – xã hội; khoa học – công nghệ; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; học tập – nghiên cứu; định hướng nghề nghiệp",
+    "Đạo đức – lối sống; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; học tập – nghiên cứu; hướng nghiệp",
+    "Đạo đức – lối sống; khoa học – công nghệ; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; hướng nghiệp",
     "Chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp"
    ],
    "dung": 3,
-   "giaiThich": "Các lĩnh vực hoạt động: chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp."
+   "giaiThich": "Các lĩnh vực hoạt động: chính trị – xã hội; khoa học – kĩ thuật; văn hoá – nghệ thuật; thể dục thể thao; vui chơi – giải trí; lao động công ích; định hướng nghề nghiệp. Các phương án nhiễu thay một số ý: “Đạo đức – lối sống” thay cho “Chính trị – xã hội”; “khoa học – công nghệ” thay cho “khoa học – kĩ thuật”; “học tập – nghiên cứu” thay cho “lao động công ích”; “hướng nghiệp” thay cho “định hướng nghề nghiệp”."
   },
   {
    "muc": "4.2.4",

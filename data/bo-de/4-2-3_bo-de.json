@@ -99,13 +99,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Tập thể là gì theo tài liệu?",
    "pa": [
-    "Một cộng đồng xã hội đặc biệt, hình thái tổ chức xã hội tập hợp những người có cùng quê hương, lứa tuổi, tổ chức chặt chẽ và hệ thống quan hệ bình đẳng giữa các thành viên",
+    "Một cộng đồng xã hội đặc biệt, hình thái tổ chức xã hội tập hợp những người có cùng quê hương, lứa tuổi, tổ chức lỏng lẻo và hệ thống quan hệ phụ thuộc giữa các thành viên",
     "Một cộng đồng xã hội đặc biệt, hình thái tổ chức xã hội tập hợp những người có cùng mục đích, hoạt động chung, tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên",
-    "Một nhóm xã hội thông thường, hình thái tổ chức tập hợp những người có cùng mục đích, hoạt động chung, tổ chức lỏng lẻo và quan hệ tự do giữa các thành viên",
-    "Một cộng đồng xã hội đặc biệt, hình thái tổ chức tập hợp những người cùng lớp, cùng trường, có cùng sở thích và hệ thống quan hệ tình cảm giữa các thành viên"
+    "Một nhóm xã hội thông thường, hình thái tổ chức xã hội tập hợp những người có cùng mục đích, hoạt động chung, tổ chức lỏng lẻo và hệ thống quan hệ bình đẳng giữa các thành viên",
+    "Một nhóm xã hội thông thường, hình thái tổ chức xã hội tập hợp những người có cùng quê hương, lứa tuổi, tổ chức chặt chẽ và hệ thống quan hệ bình đẳng giữa các thành viên"
    ],
    "dung": 1,
-   "giaiThich": "Tập thể là một cộng đồng xã hội đặc biệt, là hình thái tổ chức xã hội tập hợp những người có cùng mục đích, có hoạt động chung, có tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên."
+   "giaiThich": "Tập thể là một cộng đồng xã hội đặc biệt, là hình thái tổ chức xã hội tập hợp những người có cùng mục đích, có hoạt động chung, có tổ chức chặt chẽ và hệ thống quan hệ phụ thuộc giữa các thành viên. Các phương án nhiễu thay một số ý: “nhóm xã hội thông thường” thay cho “cộng đồng xã hội đặc biệt”; “quê hương, lứa tuổi” thay cho “mục đích, hoạt động chung”; “lỏng lẻo” thay cho “chặt chẽ”; “bình đẳng” thay cho “phụ thuộc”."
   },
   {
    "muc": "4.2.3",
@@ -138,39 +138,39 @@
    "mucDo": "Thông hiểu",
    "hoi": "Mục đích chung của tập thể học sinh gồm những mục đích nào?",
    "pa": [
-    "Học tập, lao động, rèn luyện, đạt thành tích thi đua, học hỏi, giúp đỡ lẫn nhau, chuẩn bị năng lực để thi vào trường tốt",
-    "Học tập, lao động, rèn luyện, trau dồi đạo đức, cạnh tranh, giúp đỡ lẫn nhau, chuẩn bị năng lực để tham gia lao động xã hội",
-    "Học tập, vui chơi, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, chuẩn bị phẩm chất để thực hiện nội quy trường",
+    "Học tập, lao động, rèn luyện, đạt thành tích thi đua, cạnh tranh, giúp đỡ lẫn nhau, chuẩn bị năng lực và phẩm chất để thi vào trường tốt",
+    "Học tập, vui chơi, rèn luyện, trau dồi đạo đức, cạnh tranh, giúp đỡ lẫn nhau, chuẩn bị kiến thức và kĩ năng để tham gia lao động xã hội",
+    "Học tập, vui chơi, rèn luyện, đạt thành tích thi đua, học hỏi, giúp đỡ lẫn nhau, chuẩn bị kiến thức và kĩ năng để thi vào trường tốt",
     "Học tập, lao động, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, chuẩn bị năng lực và phẩm chất để tham gia lao động xã hội"
    ],
    "dung": 3,
-   "giaiThich": "Đó là mục đích học tập, lao động, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, tích cực chuẩn bị đầy đủ năng lực và phẩm chất để tham gia vào cuộc sống, vào quá trình lao động xã hội."
+   "giaiThich": "Đó là mục đích học tập, lao động, rèn luyện, trau dồi đạo đức, học hỏi, giúp đỡ lẫn nhau, tích cực chuẩn bị đầy đủ năng lực và phẩm chất để tham gia vào cuộc sống, vào quá trình lao động xã hội. Các phương án nhiễu thay một số ý: “vui chơi” thay cho “lao động”; “đạt thành tích thi đua” thay cho “trau dồi đạo đức”; “cạnh tranh” thay cho “học hỏi”; “kiến thức và kĩ năng” thay cho “năng lực và phẩm chất”; “thi vào trường tốt” thay cho “tham gia lao động xã hội”."
   },
   {
    "muc": "4.2.3",
    "mucDo": "Thông hiểu",
    "hoi": "Các hoạt động chung của tập thể học sinh gồm những hoạt động nào?",
    "pa": [
-    "Học tập, lao động, xã hội – công ích, văn hoá – thể thao, thi đua, khen thưởng",
+    "Học tập, lao động, đoàn thể – chính trị, văn hoá – nghệ thuật, vui chơi, giải trí",
     "Học tập, lao động, xã hội – công ích, văn hoá – thể thao, vui chơi, giải trí",
-    "Học tập, lao động, đoàn thể – chính trị, văn hoá – thể thao, vui chơi, giải trí",
-    "Học tập, kiểm tra, xã hội – công ích, văn hoá – nghệ thuật, vui chơi, giải trí"
+    "Học tập, kiểm tra, xã hội – công ích, văn hoá – nghệ thuật, thi đua, khen thưởng",
+    "Học tập, kiểm tra, đoàn thể – chính trị, văn hoá – thể thao, thi đua, khen thưởng"
    ],
    "dung": 1,
-   "giaiThich": "Hoạt động học tập, lao động, xã hội – công ích, văn hoá – thể thao, vui chơi, giải trí... phù hợp với đặc điểm tâm lí lứa tuổi, trình độ nhận thức, vốn sống, kinh nghiệm và điều kiện của số đông học sinh."
+   "giaiThich": "Hoạt động học tập, lao động, xã hội – công ích, văn hoá – thể thao, vui chơi, giải trí... phù hợp với đặc điểm tâm lí lứa tuổi, trình độ nhận thức, vốn sống, kinh nghiệm và điều kiện của số đông học sinh. Các phương án nhiễu thay một số ý: “kiểm tra” thay cho “lao động”; “đoàn thể – chính trị” thay cho “xã hội – công ích”; “nghệ thuật” thay cho “thể thao”; “thi đua, khen thưởng” thay cho “vui chơi, giải trí”."
   },
   {
    "muc": "4.2.3",
    "mucDo": "Thông hiểu",
    "hoi": "Hệ thống quan hệ phức hợp trong tập thể học sinh gồm những quan hệ nào?",
    "pa": [
-    "Nghĩa vụ – quyền lợi, chỉ huy – phục tùng, thi đua – cạnh tranh, tình cảm, trách nhiệm",
-    "Nghĩa vụ – quyền lợi, thầy – trò, phối hợp – tương tác, tình cảm, trách nhiệm",
+    "Nghĩa vụ – quyền lợi, thầy – trò, thi đua – cạnh tranh, tình cảm, trách nhiệm",
+    "Bình đẳng – dân chủ, chỉ huy – phục tùng, thi đua – cạnh tranh, tình cảm, trách nhiệm",
     "Nghĩa vụ – quyền lợi, chỉ huy – phục tùng, phối hợp – tương tác, tình cảm, trách nhiệm",
-    "Bình đẳng – dân chủ, chỉ huy – phục tùng, phối hợp – tương tác, tình cảm, trách nhiệm"
+    "Bình đẳng – dân chủ, thầy – trò, phối hợp – tương tác, tình cảm, trách nhiệm"
    ],
    "dung": 2,
-   "giaiThich": "Học sinh thực hiện các quan hệ đa dạng như quan hệ nghĩa vụ – quyền lợi, quan hệ chỉ huy – phục tùng, quan hệ phối hợp, tương tác, quan hệ tình cảm, trách nhiệm..."
+   "giaiThich": "Học sinh thực hiện các quan hệ đa dạng như quan hệ nghĩa vụ – quyền lợi, quan hệ chỉ huy – phục tùng, quan hệ phối hợp, tương tác, quan hệ tình cảm, trách nhiệm. Các phương án nhiễu thay một số ý: “Bình đẳng – dân chủ” thay cho “Nghĩa vụ – quyền lợi”; “thầy – trò” thay cho “chỉ huy – phục tùng”; “thi đua – cạnh tranh” thay cho “phối hợp – tương tác”."
   },
   {
    "muc": "4.2.3",
@@ -203,13 +203,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Những phẩm chất nhân cách nào chỉ có thể hình thành trong môi trường giáo dục tập thể?",
    "pa": [
-    "Tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần cạnh tranh, năng lực tự học",
-    "Tinh thần tập thể, tính tự lập, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức",
+    "Tinh thần tập thể, tính tự lập, ý thức công dân, tinh thần hợp tác, năng lực tự quản",
+    "Tinh thần đoàn kết, tính kỉ luật, ý thức công dân, tinh thần cạnh tranh, năng lực tự ý thức",
     "Tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức",
-    "Tinh thần đoàn kết, tính kỉ luật, ý thức công dân, tinh thần hợp tác, năng lực tự quản"
+    "Tinh thần đoàn kết, tính tự lập, ý thức trách nhiệm, tinh thần cạnh tranh, năng lực tự quản"
    ],
    "dung": 2,
-   "giaiThich": "Nhiều phẩm chất quan trọng của nhân cách như tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức... chỉ có thể hình thành trong môi trường giáo dục tập thể."
+   "giaiThich": "Nhiều phẩm chất quan trọng của nhân cách như tinh thần tập thể, tính kỉ luật, ý thức trách nhiệm, tinh thần hợp tác, năng lực tự ý thức... chỉ có thể hình thành trong môi trường giáo dục tập thể. Các phương án nhiễu thay một số ý: “đoàn kết” thay cho “tập thể”; “tự lập” thay cho “kỉ luật”; “công dân” thay cho “trách nhiệm”; “cạnh tranh” thay cho “hợp tác”; “tự quản” thay cho “tự ý thức”."
   },
   {
    "muc": "4.2.3",
@@ -269,12 +269,12 @@
    "hoi": "Tập thể học sinh ở trường phổ thông hình thành và phát triển qua mấy giai đoạn?",
    "pa": [
     "Ba giai đoạn: hình thành; phát triển; hoàn thiện",
-    "Bốn giai đoạn: hình thành; phát triển; vững mạnh; ổn định",
-    "Hai giai đoạn: hình thành; phát triển vững mạnh",
+    "Bốn giai đoạn: hình thành; ổn định; phát triển; hoàn thiện",
+    "Bốn giai đoạn: hình thành; phát triển; ổn định; phát triển vững mạnh",
     "Ba giai đoạn: hình thành; phát triển; phát triển vững mạnh"
    ],
    "dung": 3,
-   "giaiThich": "Ba giai đoạn: tập thể hình thành; tập thể phát triển; tập thể phát triển vững mạnh."
+   "giaiThich": "Ba giai đoạn: tập thể hình thành; tập thể phát triển; tập thể phát triển vững mạnh. Tài liệu không có giai đoạn “ổn định” hay “hoàn thiện”."
   },
   {
    "muc": "4.2.3",
@@ -307,13 +307,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Điền vào chỗ trống: \"Giai đoạn tập thể phát triển được đặc trưng bởi sự phân hoá thành (1)…… nhóm, gồm: (2)……\"",
    "pa": [
-    "Ba nhóm: phần tử tích cực làm hạt nhân nòng cốt; thành viên trung bình; thành viên chậm tiến, cá biệt",
+    "Ba nhóm: cán bộ lớp làm hạt nhân nòng cốt; thành viên trung bình; thành viên chậm tiến, cá biệt",
     "Ba nhóm: phần tử tích cực làm hạt nhân nòng cốt; thành viên thụ động; thành viên chậm tiến, cá biệt",
-    "Hai nhóm: phần tử tích cực làm hạt nhân nòng cốt và thành viên thụ động",
-    "Ba nhóm: cán bộ lớp; thành viên thụ động; thành viên chậm tiến, cá biệt"
+    "Hai nhóm: phần tử tích cực làm hạt nhân nòng cốt; thành viên trung bình",
+    "Hai nhóm: cán bộ lớp làm hạt nhân nòng cốt; thành viên thụ động"
    ],
    "dung": 1,
-   "giaiThich": "Giai đoạn phát triển đặc trưng bởi sự phân hoá tập thể thành 3 nhóm: nhóm phần tử tích cực làm hạt nhân nòng cốt hưởng ứng yêu cầu của nhà giáo dục; nhóm thành viên thụ động; nhóm thành viên chậm tiến, cá biệt."
+   "giaiThich": "Giai đoạn phát triển đặc trưng bởi sự phân hoá tập thể thành 3 nhóm: nhóm phần tử tích cực làm hạt nhân nòng cốt hưởng ứng yêu cầu của nhà giáo dục; nhóm thành viên thụ động; nhóm thành viên chậm tiến, cá biệt. Hạt nhân là “phần tử tích cực”, không phải “cán bộ lớp”; tài liệu không có nhóm “thành viên trung bình”."
   },
   {
    "muc": "4.2.3",
@@ -411,13 +411,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Vì sao giáo viên chủ nhiệm cần quy định rõ chức năng, nhiệm vụ từng vị trí trong đội ngũ cán bộ lớp?",
    "pa": [
-    "Để cán bộ lớp ý thức rõ vị trí, vai trò, nhiệm vụ, quyền hạn, tuân thủ hơn, tránh thi đua, cạnh tranh hoặc đùn đẩy trách nhiệm",
-    "Để giáo viên chủ nhiệm kiểm soát chặt chẽ cán bộ lớp, tránh ôm đồm, giẫm chân nhau hoặc vượt quyền",
-    "Để cán bộ lớp ý thức rõ trách nhiệm trước hiệu trưởng, chủ động hơn, tránh ôm đồm hoặc né tránh công việc",
+    "Để cán bộ lớp ý thức rõ vị trí, vai trò, nhiệm vụ, quyền hạn, tuân thủ hơn, tránh thi đua, cạnh tranh hoặc né tránh công việc",
+    "Để cán bộ lớp ý thức rõ trách nhiệm trước giáo viên chủ nhiệm, chủ động hơn, tránh thi đua, cạnh tranh hoặc vượt quyền",
+    "Để cán bộ lớp ý thức rõ trách nhiệm trước giáo viên chủ nhiệm, tuân thủ hơn, tránh ôm đồm, giẫm chân nhau hoặc vượt quyền",
     "Để cán bộ lớp ý thức rõ vị trí, vai trò, nhiệm vụ, quyền hạn, chủ động hơn, tránh ôm đồm, giẫm chân nhau hoặc né tránh công việc"
    ],
    "dung": 3,
-   "giaiThich": "Nhằm đảm bảo cán bộ lớp ý thức rõ ràng về vị trí, vai trò, nhiệm vụ và quyền hạn, từ đó chủ động hơn trong công việc, tránh tình trạng ôm đồm, giẫm chân nhau hoặc né tránh công việc."
+   "giaiThich": "Nhằm đảm bảo cán bộ lớp ý thức rõ ràng về vị trí, vai trò, nhiệm vụ và quyền hạn, từ đó chủ động hơn trong công việc, tránh tình trạng ôm đồm, giẫm chân nhau hoặc né tránh công việc. Các phương án nhiễu thay một số ý: “trách nhiệm trước giáo viên chủ nhiệm” thay cho “vị trí, vai trò, nhiệm vụ, quyền hạn”; “tuân thủ hơn” thay cho “chủ động hơn”; “thi đua, cạnh tranh” thay cho “ôm đồm, giẫm chân nhau”; “vượt quyền” thay cho “né tránh công việc”."
   },
   {
    "muc": "4.2.3",
@@ -502,13 +502,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Giáo viên chủ nhiệm cần lưu ý hướng dẫn cán bộ lớp những kĩ năng cơ bản nào?",
    "pa": [
-    "Ghi chép sổ công tác, lập kế hoạch hoạt động, điều hành giờ học, trình bày thuyết phục, vận động, tổ chức thi đua",
-    "Ghi chép sổ công tác, lập kế hoạch học tập, điều hành buổi sinh hoạt lớp, giải quyết xung đột, tổ chức hoạt động tập thể",
-    "Ghi chép sổ liên lạc, lập kế hoạch hoạt động, điều hành buổi sinh hoạt lớp, trình bày thuyết phục, kiểm tra học sinh",
+    "Ghi chép sổ công tác, lập kế hoạch học tập, điều hành giờ học, trình bày thuyết phục, vận động, tổ chức thi đua",
+    "Ghi chép sổ liên lạc, lập kế hoạch hoạt động, điều hành giờ học, giải quyết xung đột, tổ chức hoạt động tập thể",
+    "Ghi chép sổ liên lạc, lập kế hoạch học tập, điều hành buổi sinh hoạt lớp, giải quyết xung đột, tổ chức thi đua",
     "Ghi chép sổ công tác, lập kế hoạch hoạt động, điều hành buổi sinh hoạt lớp, trình bày thuyết phục, vận động, tổ chức hoạt động tập thể"
    ],
    "dung": 3,
-   "giaiThich": "Cần lưu ý hướng dẫn các kĩ năng cơ bản như cách ghi chép trong sổ công tác, kĩ năng lập kế hoạch hoạt động, kĩ năng điều hành một buổi sinh hoạt lớp, kĩ năng trình bày thuyết phục, vận động, kĩ năng tổ chức hoạt động tập thể."
+   "giaiThich": "Cần lưu ý hướng dẫn các kĩ năng cơ bản như cách ghi chép trong sổ công tác, kĩ năng lập kế hoạch hoạt động, kĩ năng điều hành một buổi sinh hoạt lớp, kĩ năng trình bày thuyết phục, vận động, kĩ năng tổ chức hoạt động tập thể. Các phương án nhiễu thay một số ý: “sổ liên lạc” thay cho “sổ công tác”; “học tập” thay cho “hoạt động”; “giờ học” thay cho “buổi sinh hoạt lớp”; “giải quyết xung đột” thay cho “trình bày thuyết phục, vận động”; “thi đua” thay cho “hoạt động tập thể”."
   },
   {
    "muc": "4.2.3",
@@ -555,12 +555,12 @@
    "hoi": "Mục tiêu ngắn hạn của tập thể học sinh có đặc điểm nào?",
    "pa": [
     "Đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; là viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú",
-    "Khó khăn hơn, thời gian thực hiện tương đối dài; là viễn cảnh xa lôi cuốn sự quan tâm của học sinh",
-    "Đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; xuất phát từ yêu cầu của nhà trường",
-    "Đơn giản, thời gian thực hiện một học kì; là viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú"
+    "Đơn giản, thời gian thực hiện một học kì; là viễn cảnh xa lôi cuốn sự quan tâm của học sinh",
+    "Khó khăn hơn, thời gian thực hiện ngắn như một tuần, một tháng; là viễn cảnh xa lôi cuốn sự quan tâm của học sinh",
+    "Khó khăn hơn, thời gian thực hiện một học kì; là viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú"
    ],
    "dung": 0,
-   "giaiThich": "Mục tiêu ngắn hạn là các mục tiêu đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; xuất phát từ yêu cầu của tập thể và nhu cầu cá nhân, hoạt động của nhóm, tập thể như những viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú."
+   "giaiThich": "Mục tiêu ngắn hạn là các mục tiêu đơn giản, thời gian thực hiện ngắn như một tuần, một tháng; xuất phát từ yêu cầu của tập thể và nhu cầu cá nhân, hoạt động của nhóm, tập thể như những viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú. Các phương án nhiễu thay một số ý: “Khó khăn hơn” thay cho “Đơn giản”; “một học kì” thay cho “ngắn như một tuần, một tháng”; “viễn cảnh xa lôi cuốn sự quan tâm của học sinh” thay cho “viễn cảnh gần tạo trạng thái mong đợi đầy hứng thú” (đặc điểm của mục tiêu xa)."
   },
   {
    "muc": "4.2.3",
@@ -607,12 +607,12 @@
    "hoi": "Yêu cầu giáo dục cần đảm bảo điều kiện nào?",
    "pa": [
     "Phù hợp mục tiêu chung của tập thể, đặc điểm, khả năng của cá nhân hoặc tập thể; thống nhất trong tập thể; độ khó tăng dần phù hợp",
-    "Phù hợp mục tiêu chung của nhà trường, đặc điểm của giáo viên; thống nhất trong tập thể; độ khó tăng dần phù hợp",
-    "Phù hợp mục tiêu chung của tập thể, khả năng của cá nhân; khác biệt giữa các nhóm; độ khó tăng dần phù hợp",
-    "Phù hợp mục tiêu chung của tập thể, đặc điểm của cá nhân; thống nhất trong tập thể; độ khó cao ngay từ đầu"
+    "Phù hợp mục tiêu chung của tập thể, sở thích, nguyện vọng của cá nhân hoặc tập thể; khác biệt giữa các nhóm; độ khó tăng dần phù hợp",
+    "Phù hợp mục tiêu chung của nhà trường, đặc điểm, khả năng của cá nhân hoặc tập thể; khác biệt giữa các nhóm; độ khó cao ngay từ đầu",
+    "Phù hợp mục tiêu chung của nhà trường, sở thích, nguyện vọng của cá nhân hoặc tập thể; thống nhất trong tập thể; độ khó cao ngay từ đầu"
    ],
    "dung": 0,
-   "giaiThich": "Yêu cầu giáo dục đảm bảo phù hợp với mục tiêu giáo dục chung của tập thể, đặc điểm, điều kiện, khả năng thực hiện của cá nhân hoặc tập thể học sinh, đạt được sự thống nhất trong tập thể và có độ khó tăng dần một cách phù hợp."
+   "giaiThich": "Yêu cầu giáo dục đảm bảo phù hợp với mục tiêu giáo dục chung của tập thể, đặc điểm, điều kiện, khả năng thực hiện của cá nhân hoặc tập thể học sinh, đạt được sự thống nhất trong tập thể và có độ khó tăng dần một cách phù hợp. Các phương án nhiễu thay một số ý: “nhà trường” thay cho “tập thể”; “sở thích, nguyện vọng” thay cho “đặc điểm, khả năng”; “khác biệt giữa các nhóm” thay cho “thống nhất trong tập thể”; “cao ngay từ đầu” thay cho “tăng dần phù hợp”."
   },
   {
    "muc": "4.2.3",

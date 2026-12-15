@@ -100,12 +100,12 @@
    "hoi": "Nội dung tìm hiểu tập thể học sinh gồm những gì?",
    "pa": [
     "Trình độ phát triển, truyền thống, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, xu hướng chung, mặt mạnh, mặt yếu",
-    "Trình độ phát triển, truyền thống, bầu không khí, hoàn cảnh gia đình, sự phân hoá nhóm tự phát, xu hướng chung, mặt mạnh, mặt yếu",
-    "Trình độ phát triển, thành tích, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, mặt mạnh, mặt yếu",
-    "Tâm sinh lí, truyền thống, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, xu hướng chung"
+    "Trình độ phát triển, truyền thống, bầu không khí, hoàn cảnh gia đình, sự phân hoá nhóm tự phát, tâm sinh lí, xu hướng chung, mặt mạnh, mặt yếu",
+    "Trình độ phát triển, thành tích, bầu không khí, các mối quan hệ, sự phân hoá nhóm tự phát, tâm sinh lí, kết quả học tập, mặt mạnh, mặt yếu",
+    "Trình độ phát triển, thành tích, bầu không khí, hoàn cảnh gia đình, sự phân hoá nhóm tự phát, thủ lĩnh tự phát, kết quả học tập, mặt mạnh, mặt yếu"
    ],
    "dung": 0,
-   "giaiThich": "Tìm hiểu tập thể gồm trình độ phát triển, truyền thống của tập thể, bầu không khí, các mối quan hệ trong tập thể, sự phân hoá các nhóm tự phát, các thủ lĩnh tự phát, xu hướng chung của tập thể, mặt mạnh, mặt yếu."
+   "giaiThich": "Tìm hiểu tập thể gồm trình độ phát triển, truyền thống của tập thể, bầu không khí, các mối quan hệ trong tập thể, sự phân hoá các nhóm tự phát, các thủ lĩnh tự phát, xu hướng chung của tập thể, mặt mạnh, mặt yếu. Các phương án nhiễu thay một số ý: “thành tích” thay cho “truyền thống”; “hoàn cảnh gia đình” thay cho “các mối quan hệ”; “tâm sinh lí” thay cho “thủ lĩnh tự phát”; “kết quả học tập” thay cho “xu hướng chung”."
   },
   {
    "muc": "4.2.1",
@@ -152,12 +152,12 @@
    "hoi": "Khi trao đổi để tìm hiểu học sinh, giáo viên chủ nhiệm trao đổi với những ai?",
    "pa": [
     "Học sinh, bạn bè, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các lực lượng giáo dục khác",
+    "Học sinh, bạn bè, giáo viên chủ nhiệm, tổng phụ trách Đội, cha mẹ học sinh và chính quyền địa phương",
     "Học sinh, bạn bè, hiệu trưởng, giáo viên bộ môn, cha mẹ học sinh và chính quyền địa phương",
-    "Học sinh, bạn bè, giáo viên chủ nhiệm cũ, tổng phụ trách Đội, cha mẹ học sinh và ban đại diện",
-    "Học sinh, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các cơ quan quản lí giáo dục"
+    "Học sinh, bạn bè, hiệu trưởng, tổng phụ trách Đội, cha mẹ học sinh và các lực lượng giáo dục khác"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm trao đổi với học sinh, bạn bè, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các lực lượng giáo dục khác về học sinh."
+   "giaiThich": "Giáo viên chủ nhiệm trao đổi với học sinh, bạn bè, giáo viên chủ nhiệm, giáo viên bộ môn, cha mẹ học sinh và các lực lượng giáo dục khác về học sinh. Các phương án nhiễu thay một số ý: “hiệu trưởng” thay cho “giáo viên chủ nhiệm”; “tổng phụ trách Đội” thay cho “giáo viên bộ môn”; “chính quyền địa phương” thay cho “các lực lượng giáo dục khác”."
   },
   {
    "muc": "4.2.1",
@@ -177,13 +177,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Hồ sơ học sinh dùng để tìm hiểu học sinh gồm những gì?",
    "pa": [
-    "Lí lịch, nhật kí, báo tường",
-    "Học bạ, bài làm, sản phẩm lao động",
-    "Sổ liên lạc, phiếu hỏi, phiếu khảo sát",
+    "Lí lịch, nhật kí, phiếu khảo sát",
+    "Bài làm, học bạ, phiếu khảo sát",
+    "Bài làm, nhật kí, sổ liên lạc",
     "Lí lịch, học bạ, sổ liên lạc"
    ],
    "dung": 3,
-   "giaiThich": "Nghiên cứu hồ sơ học sinh gồm lí lịch, học bạ, sổ liên lạc... Bài làm, báo tường, nhật kí, sản phẩm lao động thuộc \"sản phẩm hoạt động\"; phiếu hỏi, phiếu khảo sát là cách thu thập thông tin riêng."
+   "giaiThich": "Nghiên cứu hồ sơ học sinh gồm lí lịch, học bạ, sổ liên lạc... Các phương án nhiễu thay một số ý: “Bài làm” thay cho “Lí lịch” (thuộc “sản phẩm hoạt động”); “nhật kí” thay cho “học bạ” (thuộc “sản phẩm hoạt động”); “phiếu khảo sát” thay cho “sổ liên lạc” (là cách thu thập thông tin riêng)."
   },
   {
    "muc": "4.2.1",
@@ -242,13 +242,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Sau khi phân tích, xử lí thông tin, giáo viên chủ nhiệm phân loại học sinh theo những tiêu chí nào?",
    "pa": [
-    "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, hoàn cảnh gia đình, sở thích, các đối tượng học sinh giỏi",
-    "Thành tích học tập, nguyên nhân, loại quan hệ xã hội, đặc điểm, tính cách, các đối tượng học sinh yếu kém",
-    "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, loại quan hệ xã hội, sức khoẻ, các đối tượng học sinh đặc biệt",
+    "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, hoàn cảnh gia đình, sức khoẻ, sở thích, các đối tượng học sinh đặc biệt",
+    "Thành tích học tập, nguyên nhân, loại quan hệ xã hội, sức khoẻ, sở thích, các đối tượng học sinh giỏi, yếu kém",
+    "Thành tích học tập, nguyên nhân, hoàn cảnh gia đình, đặc điểm, tính cách, các đối tượng học sinh giỏi, yếu kém",
     "Mục tiêu giáo dục (học lực, hạnh kiểm), nguyên nhân, loại quan hệ xã hội, đặc điểm, tính cách, các đối tượng học sinh đặc biệt"
    ],
    "dung": 3,
-   "giaiThich": "Giáo viên chủ nhiệm phân loại học sinh theo nhiều tiêu chí như theo mục tiêu giáo dục (học lực, hạnh kiểm), theo nguyên nhân, theo loại quan hệ xã hội, theo đặc điểm, tính cách hoặc theo các đối tượng học sinh đặc biệt, từ đó có kế hoạch theo dõi, tác động phù hợp."
+   "giaiThich": "Giáo viên chủ nhiệm phân loại học sinh theo nhiều tiêu chí như theo mục tiêu giáo dục (học lực, hạnh kiểm), theo nguyên nhân, theo loại quan hệ xã hội, theo đặc điểm, tính cách hoặc theo các đối tượng học sinh đặc biệt, từ đó có kế hoạch theo dõi, tác động phù hợp. Các phương án nhiễu thay một số ý: “Thành tích học tập” thay cho “Mục tiêu giáo dục (học lực, hạnh kiểm)”; “hoàn cảnh gia đình” thay cho “loại quan hệ xã hội”; “sức khoẻ, sở thích” thay cho “đặc điểm, tính cách”; “giỏi, yếu kém” thay cho “đặc biệt”."
   }
  ]
 }

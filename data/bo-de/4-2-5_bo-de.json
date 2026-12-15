@@ -47,13 +47,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Lớp học là gì theo tài liệu?",
    "pa": [
-    "Một nhóm học sinh – đơn vị hành chính có kỉ luật chặt chẽ, nguyên tắc hoạt động nhất định, chức năng quản lí học sinh",
+    "Một tập thể học sinh – đơn vị hành chính có kỉ luật tự giác, nguyên tắc hoạt động nhất định, chức năng dạy học",
     "Một tập thể học sinh – tổ chức giáo dục có kỉ luật chặt chẽ, nguyên tắc hoạt động nhất định, chức năng tổ chức, quản lí, giáo dục học sinh",
-    "Một tập thể học sinh – tổ chức xã hội có kỉ luật tự giác, nguyên tắc hoạt động linh hoạt, chức năng tổ chức, giáo dục học sinh",
-    "Một tập thể học sinh – tổ chức chuyên môn có kỉ luật chặt chẽ, nguyên tắc hoạt động nhất định, chức năng dạy học"
+    "Một nhóm học sinh – tổ chức giáo dục có kỉ luật tự giác, nguyên tắc hoạt động linh hoạt, chức năng tổ chức, quản lí, giáo dục học sinh",
+    "Một nhóm học sinh – đơn vị hành chính có kỉ luật chặt chẽ, nguyên tắc hoạt động linh hoạt, chức năng dạy học"
    ],
    "dung": 1,
-   "giaiThich": "Lớp học là một tập thể học sinh – một tổ chức giáo dục có kỉ luật chặt chẽ, có nguyên tắc hoạt động nhất định, có chức năng tổ chức, quản lí, giáo dục học sinh nhằm thực hiện mục đích giáo dục."
+   "giaiThich": "Lớp học là một tập thể học sinh – một tổ chức giáo dục có kỉ luật chặt chẽ, có nguyên tắc hoạt động nhất định, có chức năng tổ chức, quản lí, giáo dục học sinh nhằm thực hiện mục đích giáo dục. Các phương án nhiễu thay một số ý: “nhóm học sinh” thay cho “tập thể học sinh”; “đơn vị hành chính” thay cho “tổ chức giáo dục”; “tự giác” thay cho “chặt chẽ”; “linh hoạt” thay cho “nhất định”; “dạy học” thay cho “tổ chức, quản lí, giáo dục học sinh”."
   },
   {
    "muc": "4.2.5",
@@ -61,12 +61,12 @@
    "hoi": "Giáo viên chủ nhiệm cần xây dựng và phát triển lớp học như thế nào để lớp học thực sự là môi trường giáo dục?",
    "pa": [
     "An toàn, lành mạnh, thân thiện và phòng chống bạo lực học đường",
-    "An toàn, hiện đại, thân thiện và phòng chống vi phạm kỉ luật",
-    "An toàn, lành mạnh, kỉ luật và phòng chống bạo lực học đường",
-    "Lành mạnh, thân thiện, hiệu quả và phòng chống tiêu cực trong thi cử"
+    "An toàn, nề nếp, hiệu quả và phòng chống bạo lực học đường",
+    "Hiện đại, lành mạnh, hiệu quả và phòng chống vi phạm kỉ luật",
+    "Hiện đại, nề nếp, thân thiện và phòng chống vi phạm kỉ luật"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm cần xây dựng và phát triển lớp học an toàn, lành mạnh, thân thiện và phòng chống bạo lực học đường để lớp học thực sự là môi trường giáo dục."
+   "giaiThich": "Giáo viên chủ nhiệm cần xây dựng và phát triển lớp học an toàn, lành mạnh, thân thiện và phòng chống bạo lực học đường để lớp học thực sự là môi trường giáo dục. Các phương án nhiễu thay một số ý: “Hiện đại” thay cho “An toàn”; “nề nếp” thay cho “lành mạnh”; “hiệu quả” thay cho “thân thiện”; “vi phạm kỉ luật” thay cho “bạo lực học đường”."
   },
   {
    "muc": "4.2.5",
@@ -113,25 +113,25 @@
    "hoi": "Môi trường vật chất lớp học an toàn cần đảm bảo yêu cầu nào?",
    "pa": [
     "Đảm bảo quy định; sắp xếp, trang trí không gian hợp lí, thẩm mĩ, thân thiện, thuận tiện, linh hoạt, dễ thay đổi",
-    "Đảm bảo quy định; sắp xếp không gian cố định, thẩm mĩ, nghiêm túc, thuận tiện, thống nhất giữa các lớp",
-    "Đảm bảo quy định; sắp xếp, trang trí không gian hiện đại, thẩm mĩ, thân thiện, đầy đủ, ổn định lâu dài",
-    "Đảm bảo quy định; sắp xếp, trang trí không gian hợp lí, tiết kiệm, thân thiện, thuận tiện, giống nhau ở mọi lớp"
+    "Đảm bảo quy định; sắp xếp, trang trí không gian hợp lí, tiết kiệm, thân thiện, đầy đủ, linh hoạt, dễ thay đổi",
+    "Đảm bảo quy định; sắp xếp, trang trí không gian hiện đại, thẩm mĩ, thân thiện, đầy đủ, cố định, ổn định lâu dài",
+    "Đảm bảo quy định; sắp xếp, trang trí không gian hiện đại, tiết kiệm, thân thiện, thuận tiện, cố định, ổn định lâu dài"
    ],
    "dung": 0,
-   "giaiThich": "Môi trường vật chất lớp học an toàn là các lớp học đảm bảo quy định, sắp xếp, trang trí không gian hợp lí, thẩm mĩ, thân thiện, thuận tiện, linh hoạt, dễ thay đổi, đáp ứng nhu cầu học tập, rèn luyện, vui chơi của học sinh."
+   "giaiThich": "Môi trường vật chất lớp học an toàn là các lớp học đảm bảo quy định, sắp xếp, trang trí không gian hợp lí, thẩm mĩ, thân thiện, thuận tiện, linh hoạt, dễ thay đổi, đáp ứng nhu cầu học tập, rèn luyện, vui chơi của học sinh. Các phương án nhiễu thay một số ý: “hiện đại” thay cho “hợp lí”; “tiết kiệm” thay cho “thẩm mĩ”; “đầy đủ” thay cho “thuận tiện”; “cố định, ổn định lâu dài” thay cho “linh hoạt, dễ thay đổi”."
   },
   {
    "muc": "4.2.5",
    "mucDo": "Thông hiểu",
    "hoi": "Khi tổ chức môi trường vật chất lớp học, giáo viên cần giữ vai trò nào?",
    "pa": [
-    "Vai trò hỗ trợ, để học sinh tự tổ chức hoàn toàn, tránh lãng phí công sức, thời gian, kinh phí",
+    "Vai trò chủ đạo, khai thác tối đa nguồn lực của cha mẹ học sinh, tránh thiếu thốn kinh phí cho hoạt động",
     "Vai trò chủ đạo, khai thác triệt để tác dụng giáo dục của môi trường vật chất, tránh lãng phí công sức, thời gian, kinh phí",
-    "Vai trò chủ đạo, đầu tư tối đa trang thiết bị hiện đại, tránh thiếu thốn kinh phí cho hoạt động",
-    "Vai trò cố vấn, khai thác tối đa nguồn lực của cha mẹ học sinh, tránh lãng phí công sức, thời gian"
+    "Vai trò hỗ trợ, khai thác triệt để tác dụng giáo dục của môi trường vật chất, tránh thiếu thốn kinh phí cho hoạt động",
+    "Vai trò hỗ trợ, khai thác tối đa nguồn lực của cha mẹ học sinh, tránh lãng phí công sức, thời gian, kinh phí"
    ],
    "dung": 1,
-   "giaiThich": "Giáo viên luôn giữ vai trò chủ đạo trong các hoạt động lao động, vui chơi, học tập, thực hiện khai thác triệt để tác dụng giáo dục của môi trường vật chất lớp học, tránh tình trạng lãng phí công sức, thời gian hay kinh phí."
+   "giaiThich": "Giáo viên luôn giữ vai trò chủ đạo trong các hoạt động lao động, vui chơi, học tập, thực hiện khai thác triệt để tác dụng giáo dục của môi trường vật chất lớp học, tránh tình trạng lãng phí công sức, thời gian hay kinh phí. Các phương án nhiễu thay một số ý: “hỗ trợ” thay cho “chủ đạo”; “khai thác tối đa nguồn lực của cha mẹ học sinh” thay cho “khai thác triệt để tác dụng giáo dục của môi trường vật chất”; “thiếu thốn kinh phí cho hoạt động” thay cho “lãng phí công sức, thời gian, kinh phí”."
   },
   {
    "muc": "4.2.5",

@@ -530,11 +530,11 @@
    "pa": [
     "Ba giai đoạn: chuẩn bị dự án; thực hiện dự án; báo cáo và đánh giá dự án",
     "Ba giai đoạn: lập kế hoạch dự án; thực hiện dự án; tổng kết và rút kinh nghiệm",
-    "Bốn giai đoạn: chuẩn bị dự án; thực hiện dự án; tổng kết và rút kinh nghiệm",
-    "Bốn giai đoạn: lập kế hoạch dự án; thực hiện dự án; báo cáo và đánh giá dự án"
+    "Bốn giai đoạn: chuẩn bị dự án; thực hiện dự án; báo cáo dự án; đánh giá dự án",
+    "Bốn giai đoạn: lập kế hoạch dự án; thực hiện dự án; báo cáo dự án; đánh giá dự án"
    ],
    "dung": 0,
-   "giaiThich": "Ba giai đoạn: 1) chuẩn bị dự án; 2) thực hiện dự án; 3) báo cáo và đánh giá dự án. Các phương án nhiễu thay một số ý: “Bốn” thay cho “Ba”; “lập kế hoạch dự án” thay cho “chuẩn bị dự án” (là một bước trong giai đoạn chuẩn bị); “tổng kết và rút kinh nghiệm” thay cho “báo cáo và đánh giá dự án”."
+   "giaiThich": "Ba giai đoạn: 1) chuẩn bị dự án; 2) thực hiện dự án; 3) báo cáo và đánh giá dự án. “Lập kế hoạch” chỉ là một bước trong giai đoạn chuẩn bị; báo cáo và đánh giá gộp trong một giai đoạn, không tách thành hai; “tổng kết và rút kinh nghiệm” không phải tên giai đoạn."
   },
   {
    "muc": "3.2.3",

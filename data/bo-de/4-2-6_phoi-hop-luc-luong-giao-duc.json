@@ -60,13 +60,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Giáo viên chủ nhiệm giúp tổ chức Đoàn, Đội phát huy sức mạnh bằng những việc nào?",
    "pa": [
-    "Trực tiếp xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt, điều hành các hoạt động giáo dục",
+    "Giúp xây dựng kế hoạch công tác, bồi dưỡng đoàn viên, kiểm tra, điều hành các hoạt động giáo dục",
     "Giúp xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt, cố vấn tổ chức các hoạt động giáo dục",
-    "Giúp xây dựng kế hoạch công tác, bồi dưỡng đoàn viên, kiểm tra các hoạt động giáo dục",
-    "Giúp xây dựng kế hoạch công tác, huy động kinh phí, cố vấn tổ chức các hoạt động giáo dục"
+    "Trực tiếp xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt, kiểm tra, điều hành các hoạt động giáo dục",
+    "Trực tiếp xây dựng kế hoạch công tác, bồi dưỡng đoàn viên, cố vấn tổ chức các hoạt động giáo dục"
    ],
    "dung": 1,
-   "giaiThich": "Giáo viên chủ nhiệm giúp đỡ các tổ chức này xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt, cố vấn tổ chức các hoạt động giáo dục..."
+   "giaiThich": "Giáo viên chủ nhiệm giúp đỡ các tổ chức này xây dựng kế hoạch công tác, bồi dưỡng cán bộ nòng cốt, cố vấn tổ chức các hoạt động giáo dục. Các phương án nhiễu thay một số ý: “Trực tiếp” thay cho “Giúp”; “đoàn viên” thay cho “cán bộ nòng cốt”; “kiểm tra, điều hành” thay cho “cố vấn tổ chức”."
   },
   {
    "muc": "4.2.6",
@@ -99,13 +99,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Nếu tập thể sư phạm đạt được những phẩm chất nào thì chắc chắn thành công trong giáo dục học sinh?",
    "pa": [
-    "Thống nhất, luôn gương mẫu, đưa ra yêu cầu cao, nghiêm khắc, kiên quyết với học sinh",
-    "Đồng bộ, luôn gương mẫu, đưa ra yêu cầu cao, tôn trọng, yêu mến học sinh",
     "Thống nhất, luôn sáng tạo, đưa ra yêu cầu vừa phải, tôn trọng, yêu mến học sinh",
+    "Đồng bộ, luôn gương mẫu, đưa ra yêu cầu vừa phải, nghiêm khắc, kiên quyết với học sinh",
+    "Đồng bộ, luôn sáng tạo, đưa ra yêu cầu cao, nghiêm khắc, kiên quyết với học sinh",
     "Thống nhất, luôn gương mẫu, đưa ra yêu cầu cao, tôn trọng, yêu mến học sinh"
    ],
    "dung": 3,
-   "giaiThich": "Nếu tập thể này đạt được sự thống nhất, luôn gương mẫu, đưa ra yêu cầu cao, tôn trọng, yêu mến học sinh thì chắc chắn đạt được những thành công to lớn trong việc giáo dục học sinh."
+   "giaiThich": "Nếu tập thể này đạt được sự thống nhất, luôn gương mẫu, đưa ra yêu cầu cao, tôn trọng, yêu mến học sinh thì chắc chắn đạt được những thành công to lớn trong việc giáo dục học sinh. Các phương án nhiễu thay một số ý: “Đồng bộ” thay cho “Thống nhất”; “sáng tạo” thay cho “gương mẫu”; “vừa phải” thay cho “cao”; “nghiêm khắc, kiên quyết với” thay cho “tôn trọng, yêu mến”."
   },
   {
    "muc": "4.2.6",

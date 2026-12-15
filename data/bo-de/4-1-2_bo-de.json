@@ -60,13 +60,13 @@
    "mucDo": "Thông hiểu",
    "hoi": "Theo Điều lệ trường tiểu học (2020), giáo viên chủ nhiệm phối hợp chặt chẽ với những ai?",
    "pa": [
-    "Cha mẹ học sinh hoặc người giám hộ, giáo viên, Đoàn Thanh niên Cộng sản Hồ Chí Minh, các tổ chức xã hội",
+    "Cha mẹ học sinh hoặc người giám hộ, giáo viên, Đoàn Thanh niên Cộng sản Hồ Chí Minh, chính quyền địa phương",
     "Cha mẹ học sinh hoặc người giám hộ, giáo viên, tổng phụ trách Đội, các tổ chức xã hội có liên quan",
-    "Cha mẹ học sinh, giáo viên, tổng phụ trách Đội, chính quyền địa phương",
-    "Cha mẹ học sinh hoặc người giám hộ, hiệu trưởng, tổng phụ trách Đội, các tổ chức xã hội có liên quan"
+    "Cha mẹ học sinh hoặc người giám hộ, hiệu trưởng, tổng phụ trách Đội, chính quyền địa phương",
+    "Cha mẹ học sinh hoặc người giám hộ, hiệu trưởng, Đoàn Thanh niên Cộng sản Hồ Chí Minh, các tổ chức xã hội có liên quan"
    ],
    "dung": 1,
-   "giaiThich": "Giáo viên chủ nhiệm phối hợp chặt chẽ với cha mẹ học sinh hoặc người giám hộ, giáo viên, tổng phụ trách Đội, các tổ chức xã hội có liên quan để tổ chức các hoạt động giáo dục và hỗ trợ, giám sát việc học tập, rèn luyện của học sinh."
+   "giaiThich": "Giáo viên chủ nhiệm phối hợp chặt chẽ với cha mẹ học sinh hoặc người giám hộ, giáo viên, tổng phụ trách Đội, các tổ chức xã hội có liên quan để tổ chức các hoạt động giáo dục và hỗ trợ, giám sát việc học tập, rèn luyện của học sinh. Các phương án nhiễu thay một số ý: “hiệu trưởng” thay cho “giáo viên”; “Đoàn Thanh niên Cộng sản Hồ Chí Minh” thay cho “tổng phụ trách Đội”; “chính quyền địa phương” thay cho “các tổ chức xã hội có liên quan”."
   },
   {
    "muc": "4.1.2",
@@ -125,52 +125,52 @@
    "mucDo": "Thông hiểu",
    "hoi": "Theo Điều lệ trường THCS và THPT (2020), giáo viên chủ nhiệm thực hiện nhiệm vụ nào về đạo đức nhà giáo?",
    "pa": [
-    "Trau dồi đạo đức, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín nhà trường; gương mẫu trước đồng nghiệp",
-    "Rèn luyện kĩ năng, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự nhà giáo; gương mẫu trước phụ huynh",
+    "Trau dồi đạo đức, nêu cao tinh thần kỉ luật, giữ gìn phẩm chất, danh dự, uy tín nhà trường; gương mẫu trước học sinh",
+    "Rèn luyện kĩ năng, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín nhà trường; gương mẫu trước đồng nghiệp",
     "Trau dồi đạo đức, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín nhà giáo; gương mẫu trước học sinh",
-    "Trau dồi đạo đức, nêu cao tinh thần kỉ luật, giữ gìn phẩm chất, danh dự, uy tín nhà giáo; gương mẫu trước học sinh"
+    "Rèn luyện kĩ năng, nêu cao tinh thần kỉ luật, giữ gìn phẩm chất, danh dự, uy tín nhà giáo; gương mẫu trước đồng nghiệp"
    ],
    "dung": 2,
-   "giaiThich": "Giáo viên trau dồi đạo đức, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín của nhà giáo; gương mẫu trước học sinh; thương yêu, đối xử công bằng và tôn trọng nhân cách học sinh; bảo vệ quyền và lợi ích chính đáng của học sinh; đoàn kết, giúp đỡ đồng nghiệp."
+   "giaiThich": "Giáo viên trau dồi đạo đức, nêu cao tinh thần trách nhiệm, giữ gìn phẩm chất, danh dự, uy tín của nhà giáo; gương mẫu trước học sinh; thương yêu, đối xử công bằng và tôn trọng nhân cách học sinh; bảo vệ quyền và lợi ích chính đáng của học sinh; đoàn kết, giúp đỡ đồng nghiệp. Các phương án nhiễu thay một số ý: “Rèn luyện kĩ năng” thay cho “Trau dồi đạo đức”; “kỉ luật” thay cho “trách nhiệm”; “nhà trường” thay cho “nhà giáo”; “đồng nghiệp” thay cho “học sinh”."
   },
   {
    "muc": "4.1.2",
    "mucDo": "Thông hiểu",
    "hoi": "Theo Điều lệ trường THCS và THPT (2020), giáo viên chủ nhiệm đối xử với học sinh như thế nào?",
    "pa": [
-    "Thương yêu, đối xử nghiêm khắc và tôn trọng kỉ luật của học sinh",
-    "Quan tâm, đối xử công bằng và tôn trọng ý kiến của cha mẹ học sinh",
-    "Thương yêu, đối xử ưu tiên và tôn trọng năng lực của học sinh",
+    "Thương yêu, đối xử nghiêm khắc và tôn trọng năng lực của học sinh",
+    "Quan tâm, đối xử công bằng và tôn trọng năng lực của học sinh",
+    "Quan tâm, đối xử nghiêm khắc và tôn trọng nhân cách của học sinh",
     "Thương yêu, đối xử công bằng và tôn trọng nhân cách của học sinh"
    ],
    "dung": 3,
-   "giaiThich": "Điều lệ quy định giáo viên thương yêu, đối xử công bằng và tôn trọng nhân cách của học sinh; bảo vệ các quyền và lợi ích chính đáng của học sinh."
+   "giaiThich": "Điều lệ quy định giáo viên thương yêu, đối xử công bằng và tôn trọng nhân cách của học sinh; bảo vệ các quyền và lợi ích chính đáng của học sinh. Các phương án nhiễu thay một số ý: “Quan tâm” thay cho “Thương yêu”; “nghiêm khắc” thay cho “công bằng”; “năng lực” thay cho “nhân cách”."
   },
   {
    "muc": "4.1.2",
    "mucDo": "Thông hiểu",
    "hoi": "Theo Điều lệ trường THCS và THPT (2020), giáo viên chủ nhiệm có nhiệm vụ học tập, rèn luyện nào?",
    "pa": [
-    "Nâng cao sức khoẻ, trình độ ngoại ngữ, chuyên môn, nghiệp vụ, đổi mới phương pháp quản lí; tham gia tập huấn, bồi dưỡng",
-    "Nâng cao đạo đức, trình độ chính trị, chuyên môn, nghiệp vụ, đổi mới phương pháp kiểm tra; tham gia hội thảo, hội giảng",
-    "Nâng cao sức khoẻ, trình độ chính trị, chuyên môn, tin học, đổi mới phương pháp dạy học; tham gia tập huấn nội bộ",
+    "Nâng cao sức khoẻ, trình độ ngoại ngữ, chuyên môn, tin học, đổi mới phương pháp dạy học, giáo dục; tham gia hội thảo, hội giảng",
+    "Nâng cao đạo đức, trình độ chính trị, chuyên môn, tin học, đổi mới phương pháp quản lí, kiểm tra; tham gia tập huấn, bồi dưỡng",
+    "Nâng cao đạo đức, trình độ ngoại ngữ, chuyên môn, nghiệp vụ, đổi mới phương pháp quản lí, kiểm tra; tham gia hội thảo, hội giảng",
     "Nâng cao sức khoẻ, trình độ chính trị, chuyên môn, nghiệp vụ, đổi mới phương pháp dạy học, giáo dục; tham gia tập huấn, bồi dưỡng"
    ],
    "dung": 3,
-   "giaiThich": "Giáo viên học tập, rèn luyện để nâng cao sức khoẻ, trình độ chính trị, chuyên môn, nghiệp vụ, đổi mới phương pháp dạy học, giáo dục; tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ; tham gia công tác phổ cập giáo dục trung học cơ sở ở địa phương."
+   "giaiThich": "Giáo viên học tập, rèn luyện để nâng cao sức khoẻ, trình độ chính trị, chuyên môn, nghiệp vụ, đổi mới phương pháp dạy học, giáo dục; tham gia tập huấn, bồi dưỡng chuyên môn, nghiệp vụ; tham gia công tác phổ cập giáo dục trung học cơ sở ở địa phương. Các phương án nhiễu thay một số ý: “đạo đức” thay cho “sức khoẻ”; “ngoại ngữ” thay cho “chính trị”; “tin học” thay cho “nghiệp vụ”; “quản lí, kiểm tra” thay cho “dạy học, giáo dục”; “hội thảo, hội giảng” thay cho “tập huấn, bồi dưỡng”."
   },
   {
    "muc": "4.1.2",
    "mucDo": "Thông hiểu",
    "hoi": "Theo Điều lệ trường THCS và THPT (2020), giáo viên chủ nhiệm phối hợp với những tổ chức nào để tổ chức hoạt động giáo dục?",
    "pa": [
-    "Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Phụ nữ Việt Nam, gia đình học sinh",
-    "Đội Thiếu niên Tiền phong Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam, Hội Khuyến học, gia đình học sinh",
+    "Đội Thiếu niên Tiền phong Hồ Chí Minh, Hội Khuyến học, Công đoàn nhà trường, gia đình học sinh, các tổ chức xã hội liên quan",
+    "Hội Phụ nữ Việt Nam, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Công đoàn nhà trường, gia đình học sinh, chính quyền địa phương",
     "Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam, gia đình học sinh, các tổ chức xã hội liên quan",
-    "Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam, Công đoàn nhà trường, gia đình học sinh"
+    "Hội Phụ nữ Việt Nam, Hội Khuyến học, Hội Liên hiệp Thanh niên Việt Nam, gia đình học sinh, chính quyền địa phương"
    ],
    "dung": 2,
-   "giaiThich": "Giáo viên phối hợp với Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam, gia đình học sinh và các tổ chức xã hội liên quan để tổ chức hoạt động giáo dục."
+   "giaiThich": "Giáo viên phối hợp với Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội Liên hiệp Thanh niên Việt Nam, gia đình học sinh và các tổ chức xã hội liên quan để tổ chức hoạt động giáo dục. Các phương án nhiễu thay một số ý: “Hội Phụ nữ Việt Nam” thay cho “Đội Thiếu niên Tiền phong Hồ Chí Minh”; “Hội Khuyến học” thay cho “Đoàn Thanh niên Cộng sản Hồ Chí Minh”; “Công đoàn nhà trường” thay cho “Hội Liên hiệp Thanh niên Việt Nam”; “chính quyền địa phương” thay cho “các tổ chức xã hội liên quan”."
   },
   {
    "muc": "4.1.2",

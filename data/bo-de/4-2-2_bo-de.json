@@ -48,12 +48,12 @@
    "hoi": "Kế hoạch giáo dục là kết quả của điều gì ở giáo viên chủ nhiệm?",
    "pa": [
     "Sự sáng tạo, phản ánh năng lực thiết kế, dự đoán, tìm hiểu, nắm bắt và xử lí thông tin",
-    "Sự kế thừa, phản ánh năng lực quản lí, điều hành, kiểm tra và đánh giá",
-    "Sự sáng tạo, phản ánh năng lực thiết kế, giao tiếp, thuyết phục và vận động",
-    "Sự tuân thủ, phản ánh năng lực chuyên môn, dự giờ, tìm hiểu và tổng hợp thông tin"
+    "Sự sáng tạo, phản ánh năng lực quản lí, giao tiếp, tìm hiểu, nắm bắt và xử lí thông tin",
+    "Sự kế thừa, phản ánh năng lực thiết kế, giao tiếp, tìm hiểu, nắm bắt và tổng hợp thông tin",
+    "Sự kế thừa, phản ánh năng lực quản lí, dự đoán, tìm hiểu, nắm bắt và tổng hợp thông tin"
    ],
    "dung": 0,
-   "giaiThich": "Kế hoạch giáo dục là kết quả sáng tạo của giáo viên chủ nhiệm, phản ánh năng lực thiết kế, năng lực dự đoán, tìm hiểu, nắm bắt và xử lí thông tin. Kế hoạch càng khoa học thì khả năng thực hiện càng cao."
+   "giaiThich": "Kế hoạch giáo dục là kết quả sáng tạo của giáo viên chủ nhiệm, phản ánh năng lực thiết kế, năng lực dự đoán, tìm hiểu, nắm bắt và xử lí thông tin. Các phương án nhiễu thay một số ý: “kế thừa” thay cho “sáng tạo”; “quản lí” thay cho “thiết kế”; “giao tiếp” thay cho “dự đoán”; “tổng hợp” thay cho “xử lí”."
   },
   {
    "muc": "4.2.2",
@@ -86,13 +86,13 @@
    "mucDo": "Nhận biết",
    "hoi": "Việc xây dựng kế hoạch giáo dục cần căn cứ vào những điều nào?",
    "pa": [
-    "Mục tiêu, chương trình hành động của ngành và cấp học; kế hoạch của tổ chuyên môn; nguyện vọng của cha mẹ học sinh; tình hình địa phương",
+    "Mục tiêu, chương trình hành động của ngành và cấp học; kế hoạch của tổ chuyên môn; nguyện vọng của cha mẹ học sinh; tình hình địa phương; dự báo của giáo viên chủ nhiệm",
     "Mục tiêu, chương trình hành động của ngành và cấp học; mục tiêu, nhiệm vụ, kế hoạch của trường, đặc điểm lớp; kế hoạch của đoàn thể; tình hình địa phương; dự báo của giáo viên chủ nhiệm",
-    "Mục tiêu, nhiệm vụ, kế hoạch của trường, đặc điểm lớp; kế hoạch của đoàn thể; kết quả thi đua năm trước; dự báo của giáo viên chủ nhiệm",
-    "Mục tiêu, chương trình hành động của ngành và cấp học; đặc điểm lớp; kế hoạch của đoàn thể; tình hình địa phương; ý kiến của học sinh"
+    "Kết quả thi đua năm trước; mục tiêu, nhiệm vụ, kế hoạch của trường, đặc điểm lớp; nguyện vọng của cha mẹ học sinh; tình hình địa phương; ý kiến của học sinh",
+    "Kết quả thi đua năm trước; kế hoạch của tổ chuyên môn; kế hoạch của đoàn thể; tình hình địa phương; ý kiến của học sinh"
    ],
    "dung": 1,
-   "giaiThich": "Căn cứ: mục tiêu, chương trình hành động của ngành và cấp học; mục tiêu, nhiệm vụ, kế hoạch giáo dục của trường, đặc điểm của lớp; mục tiêu, kế hoạch công tác của các tổ chức đoàn thể trong trường; đặc điểm tình hình địa phương; dự báo của giáo viên chủ nhiệm về khả năng phát triển từng mặt của lớp."
+   "giaiThich": "Căn cứ: mục tiêu, chương trình hành động của ngành và cấp học; mục tiêu, nhiệm vụ, kế hoạch giáo dục của trường, đặc điểm của lớp; mục tiêu, kế hoạch công tác của các tổ chức đoàn thể trong trường; đặc điểm tình hình địa phương; dự báo của giáo viên chủ nhiệm về khả năng phát triển từng mặt của lớp. Các phương án nhiễu thay một số ý: “Kết quả thi đua năm trước” thay cho “Mục tiêu, chương trình hành động của ngành và cấp học”; “kế hoạch của tổ chuyên môn” thay cho “mục tiêu, nhiệm vụ, kế hoạch của trường, đặc điểm lớp”; “nguyện vọng của cha mẹ học sinh” thay cho “kế hoạch của đoàn thể”; “ý kiến của học sinh” thay cho “dự báo của giáo viên chủ nhiệm”."
   },
   {
    "muc": "4.2.2",
@@ -100,12 +100,12 @@
    "hoi": "Yêu cầu của kế hoạch giáo dục thể hiện những tính chất nào?",
    "pa": [
     "Toàn diện, cụ thể, có trọng tâm, trọng điểm",
-    "Toàn diện, linh hoạt, có trọng tâm, trọng điểm",
-    "Toàn diện, cụ thể, có tính sáng tạo, trọng điểm",
-    "Hệ thống, cụ thể, có trọng tâm, khả thi"
+    "Toàn diện, linh hoạt, có tính sáng tạo, trọng điểm",
+    "Hệ thống, cụ thể, có tính sáng tạo, khả thi",
+    "Hệ thống, linh hoạt, có trọng tâm, khả thi"
    ],
    "dung": 0,
-   "giaiThich": "Yêu cầu của kế hoạch giáo dục: tính toàn diện, tính cụ thể, tính trọng tâm, trọng điểm của từng thời gian và từng mặt nội dung giáo dục."
+   "giaiThich": "Yêu cầu của kế hoạch giáo dục: tính toàn diện, tính cụ thể, tính trọng tâm, trọng điểm của từng thời gian và từng mặt nội dung giáo dục. Các phương án nhiễu thay một số ý: “Hệ thống” thay cho “Toàn diện”; “linh hoạt” thay cho “cụ thể”; “tính sáng tạo” thay cho “trọng tâm”; “khả thi” thay cho “trọng điểm”."
   },
   {
    "muc": "4.2.2",
@@ -192,37 +192,37 @@
    "pa": [
     "Các mục tiêu chung (trọng tâm) và các mục tiêu cụ thể về dạy học các môn, kiểm tra, thi đua",
     "Các mục tiêu chung (trọng tâm) và các mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện, phong trào",
-    "Các mục tiêu dài hạn và các mục tiêu ngắn hạn về học lực, hạnh kiểm, thi đua và khen thưởng",
-    "Các mục tiêu của nhà trường và các mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện"
+    "Các mục tiêu của nhà trường và các mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện, phong trào",
+    "Các mục tiêu của nhà trường và các mục tiêu cụ thể về dạy học các môn, kiểm tra, thi đua"
    ],
    "dung": 1,
-   "giaiThich": "Giáo viên chủ nhiệm xác định các mục tiêu cần đạt của lớp chủ nhiệm bao gồm các mục tiêu chung (trọng tâm) và các mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện, phong trào..."
+   "giaiThich": "Giáo viên chủ nhiệm xác định các mục tiêu cần đạt của lớp chủ nhiệm bao gồm các mục tiêu chung (trọng tâm) và các mục tiêu cụ thể về xây dựng tập thể, giáo dục toàn diện, phong trào. Các phương án nhiễu thay một số ý: “của nhà trường” thay cho “chung (trọng tâm)”; “dạy học các môn, kiểm tra, thi đua” thay cho “xây dựng tập thể, giáo dục toàn diện, phong trào”."
   },
   {
    "muc": "4.2.2",
    "mucDo": "Thông hiểu",
    "hoi": "Yêu cầu biểu đạt mục tiêu của kế hoạch giáo dục là gì?",
    "pa": [
-    "Khái quát, dễ hiểu, có tính định hướng, có khả năng đo lường được, vượt khả năng của lớp và có giới hạn về thời gian",
-    "Cụ thể, dễ hiểu, có tính định hướng, có khả năng đo lường được, vừa sức với lớp và không giới hạn về thời gian",
-    "Cụ thể, đầy đủ, có tính khả thi, có khả năng đo lường được, vừa sức với lớp và có giới hạn về thời gian",
+    "Cụ thể, đầy đủ, có tính khả thi, có khả năng đo lường được, vừa sức với lớp và không giới hạn về thời gian",
+    "Khái quát, dễ hiểu, có tính khả thi, có khả năng đo lường được, vượt khả năng của lớp và có giới hạn về thời gian",
+    "Khái quát, đầy đủ, có tính định hướng, có khả năng đo lường được, vượt khả năng của lớp và không giới hạn về thời gian",
     "Cụ thể, dễ hiểu, có tính định hướng, có khả năng đo lường được, vừa sức với lớp và có giới hạn về thời gian"
    ],
    "dung": 3,
-   "giaiThich": "Yêu cầu biểu đạt mục tiêu phải cụ thể, dễ hiểu, có tính định hướng, có khả năng đo lường được, vừa sức với lớp và có giới hạn về thời gian."
+   "giaiThich": "Yêu cầu biểu đạt mục tiêu phải cụ thể, dễ hiểu, có tính định hướng, có khả năng đo lường được, vừa sức với lớp và có giới hạn về thời gian. Các phương án nhiễu thay một số ý: “Khái quát” thay cho “Cụ thể”; “đầy đủ” thay cho “dễ hiểu”; “khả thi” thay cho “định hướng”; “vượt khả năng của lớp” thay cho “vừa sức với lớp”; “không” thay cho “có”."
   },
   {
    "muc": "4.2.2",
    "mucDo": "Nhận biết",
    "hoi": "Nội dung hoạt động giáo dục trong kế hoạch lớp chủ nhiệm bao gồm những nội dung nào?",
    "pa": [
-    "Tổ chức, sắp xếp cơ cấu lớp; xây dựng nề nếp, kỉ luật; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất); kiểm tra, đánh giá; giáo dục cá biệt",
-    "Tổ chức, sắp xếp cơ cấu lớp; xây dựng nề nếp, kỉ luật; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ); hoạt động trải nghiệm, tập thể; thi đua",
+    "Tổ chức, sắp xếp cơ cấu lớp; xây dựng nề nếp, kỉ luật; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ); thi đua, khen thưởng; giáo dục cá biệt",
+    "Tổ chức, sắp xếp cơ cấu lớp; kiểm tra, đánh giá; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất); thi đua, khen thưởng; giáo dục hướng nghiệp",
     "Tổ chức, sắp xếp cơ cấu lớp; xây dựng nề nếp, kỉ luật; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất); hoạt động trải nghiệm, tập thể, phối hợp; giáo dục cá biệt",
-    "Tổ chức, sắp xếp cơ cấu lớp; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất); hoạt động trải nghiệm, tập thể, phối hợp; khen thưởng, kỉ luật"
+    "Tổ chức, sắp xếp cơ cấu lớp; kiểm tra, đánh giá; giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ); hoạt động trải nghiệm, tập thể, phối hợp; giáo dục hướng nghiệp"
    ],
    "dung": 2,
-   "giaiThich": "Nội dung gồm tổ chức, sắp xếp cơ cấu lớp học, xây dựng nề nếp, kỉ luật của tập thể, nội dung giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất), hoạt động trải nghiệm, hoạt động tập thể, hoạt động phối hợp, giáo dục cá biệt..."
+   "giaiThich": "Nội dung gồm tổ chức, sắp xếp cơ cấu lớp học, xây dựng nề nếp, kỉ luật của tập thể, nội dung giáo dục toàn diện (học tập, đạo đức, lao động, thẩm mĩ, thể chất), hoạt động trải nghiệm, hoạt động tập thể, hoạt động phối hợp, giáo dục cá biệt. Các phương án nhiễu thay một số ý: “kiểm tra, đánh giá” thay cho “xây dựng nề nếp, kỉ luật”; “học tập, đạo đức, lao động, thẩm mĩ” thay cho “học tập, đạo đức, lao động, thẩm mĩ, thể chất”; “thi đua, khen thưởng” thay cho “hoạt động trải nghiệm, tập thể, phối hợp”; “giáo dục hướng nghiệp” thay cho “giáo dục cá biệt”."
   },
   {
    "muc": "4.2.2",
@@ -256,12 +256,12 @@
    "hoi": "Trong bước phân công lực lượng, giáo viên chủ nhiệm cần dự kiến những đối tượng nào thực hiện công việc?",
    "pa": [
     "Nhà giáo dục, học sinh, cha mẹ học sinh, các lực lượng giáo dục khác; chỉ rõ thời gian bắt đầu, kết thúc",
-    "Nhà giáo dục, học sinh, ban giám hiệu, chính quyền địa phương; chỉ rõ kinh phí thực hiện",
-    "Nhà giáo dục, ban cán sự lớp, cha mẹ học sinh, các lực lượng khác; chỉ rõ địa điểm thực hiện",
-    "Học sinh, cha mẹ học sinh, tổ chức đoàn thể, các lực lượng khác; chỉ rõ thời gian bắt đầu, kết thúc"
+    "Nhà giáo dục, ban cán sự lớp, chính quyền địa phương, các lực lượng giáo dục khác; chỉ rõ kinh phí thực hiện",
+    "Ban giám hiệu, học sinh, chính quyền địa phương, tổ chức đoàn thể; chỉ rõ thời gian bắt đầu, kết thúc",
+    "Ban giám hiệu, ban cán sự lớp, cha mẹ học sinh, tổ chức đoàn thể; chỉ rõ kinh phí thực hiện"
    ],
    "dung": 0,
-   "giaiThich": "Giáo viên chủ nhiệm dự kiến đối tượng thực hiện các nội dung công việc cụ thể (nhà giáo dục, học sinh, cha mẹ học sinh, các lực lượng giáo dục khác...), chỉ rõ thời gian thực hiện (thời gian bắt đầu, kết thúc)."
+   "giaiThich": "Giáo viên chủ nhiệm dự kiến đối tượng thực hiện các nội dung công việc cụ thể (nhà giáo dục, học sinh, cha mẹ học sinh, các lực lượng giáo dục khác...), chỉ rõ thời gian thực hiện (thời gian bắt đầu, kết thúc). Các phương án nhiễu thay một số ý: “Ban giám hiệu” thay cho “Nhà giáo dục”; “ban cán sự lớp” thay cho “học sinh”; “chính quyền địa phương” thay cho “cha mẹ học sinh”; “tổ chức đoàn thể” thay cho “các lực lượng giáo dục khác”; “kinh phí thực hiện” thay cho “thời gian bắt đầu, kết thúc”."
   },
   {
    "muc": "4.2.2",
