@@ -12,6 +12,11 @@ const tenCua = id => id === DE ? "Đề kiểm tra tổng hợp" : S.bo[id].ten;
 const CHU = ["A", "B", "C", "D", "E", "F"];
 const giam = matchMedia("(prefers-reduced-motion: reduce)");
 
+/* ---------------------------------------------------------- tác giả ---- */
+const TAC_GIA = { ten: "heniKEN", lop: "51ToanC", lienHe: "https://www.facebook.com/share/1Ds1UynKu1/" };
+/* Con dấu "hK": dấu triện nhỏ dùng ở đầu trang, trang tên sách và lời cuối. */
+const an = (cls = "") => el("span", { class: "an " + cls, "aria-hidden": "true" }, el("i", {}, "h"), "K");
+
 /* ---------------------------------------------------------- tiện ích ---- */
 function el(tag, attrs, ...kids) {
   const e = document.createElement(tag);
@@ -201,7 +206,8 @@ function trangChu() {
         el("div", {},
           el("div", { class: "page__ke" }, "Học phần · ôn tập trắc nghiệm"),
           el("h1", { id: "tieu-de" }, "Ôn tập ", el("em", {}, "Giáo dục học")),
-          el("p", { class: "page__sub" }, "Trắc nghiệm theo đề cương, có giải thích từng câu.")),
+          el("p", { class: "page__sub" }, "Trắc nghiệm theo đề cương, có giải thích từng câu."),
+          el("p", { class: "page__tacgia" }, an(), el("span", {}, "Biên soạn ", el("span", { class: "ten-an" }, TAC_GIA.ten), " · ", TAC_GIA.lop))),
         el("div", { class: "page__foot" },
           el("span", { class: "page__meta" }, S.thuTu.length + " bộ đề · " + S.tongCau + " câu · " + phan.length + " phần đề cương"),
           el("button", { class: "btn pri", type: "button", on: { click: () => {
@@ -322,7 +328,12 @@ function trangChu() {
         el("a", { class: "txt-link", href: "#on-tiep", on: { click: e => { e.preventDefault();
           document.getElementById("on-tiep").scrollIntoView({ behavior: cuonMuot() }); } } }, coLam ? "Ôn tiếp" : "Bắt đầu ôn"), " khi bạn sẵn sàng."),
       el("p", {}, "Trang tĩnh, ai có link cũng làm được, không cần đăng nhập. Lịch sử điểm, danh sách câu sai và bài đang làm dở chỉ lưu trên trình duyệt của máy này."),
-      el("p", {}, "Phím tắt khi làm bài trên máy tính: 1 đến 4 hoặc A đến D để chọn, Enter hoặc mũi tên phải để sang câu, mũi tên trái để quay lại (chế độ Kiểm tra).")));
+      el("p", {}, "Phím tắt khi làm bài trên máy tính: 1 đến 4 hoặc A đến D để chọn, Enter hoặc mũi tên phải để sang câu, mũi tên trái để quay lại (chế độ Kiểm tra)."),
+      el("div", { class: "an-ban" }, an("an--lon"),
+        el("div", {},
+          el("p", { class: "an-ban__ten" }, "Ấn bản của ", el("span", { class: "ten-an" }, TAC_GIA.ten), " · ", TAC_GIA.lop),
+          el("p", {}, "Biên soạn đề, giải thích và thiết kế trang. Góp ý hay báo câu sai: ",
+            el("a", { class: "txt-link", href: TAC_GIA.lienHe, target: "_blank", rel: "noopener noreferrer" }, "nhắn qua Facebook"), ".")))));
 
   show([hero, onTiep, deKT, el("section", { class: "muc-luc", "aria-labelledby": "ml-h" }, mucLucDau, chuongs), colophon]);
   document.body.classList.add("trang-chu");

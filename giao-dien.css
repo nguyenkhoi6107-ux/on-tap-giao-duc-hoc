@@ -420,3 +420,31 @@ table.ls td.so { text-align: right; white-space: nowrap; }
   .top__tong { display: none; }
   .wordmark { white-space: nowrap; font-size: var(--sc-t-base); }
 }
+
+/* ------------------------------------------------ dấu nhận diện tác giả --
+   Con dấu "hK" kiểu triện sách: viền đôi, chữ có chân nghiêng, hơi lệch như
+   đóng tay. Dùng ít và nhỏ: đầu trang, trang tên sách, lời cuối. */
+.an {
+  --an: 1.55em;
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: var(--an); height: var(--an); border-radius: 22%;
+  font-family: var(--sc-font-display); font-weight: 600; font-size: 1em; line-height: 1;
+  letter-spacing: -0.04em; font-style: normal;
+  color: var(--sc-accent);
+  border: 1.5px solid currentColor;
+  box-shadow: inset 0 0 0 2px var(--sc-canvas), inset 0 0 0 2.6px color-mix(in oklab, currentColor 55%, transparent);
+  transform: rotate(-4deg);
+  user-select: none;
+}
+.an i { font-style: italic; font-weight: 500; margin-right: -0.04em; }
+.wordmark { display: inline-flex; align-items: center; gap: var(--sc-3); }
+.wordmark .an { --an: 1.7rem; font-size: .8rem; }
+.page .an { box-shadow: inset 0 0 0 2px var(--sheet), inset 0 0 0 2.6px color-mix(in oklab, currentColor 55%, transparent); }
+.page__tacgia { display: flex; align-items: center; gap: var(--sc-3); margin: var(--sc-5) 0 0; font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+.page__tacgia .an { --an: 1.9rem; font-size: .86rem; }
+.ten-an { font-family: var(--sc-font-display); font-style: italic; font-weight: 600; color: var(--sc-ink); letter-spacing: 0; font-variant: normal; }
+.an-ban { display: flex; gap: var(--sc-5); align-items: flex-start; margin-top: var(--sc-7); padding-top: var(--sc-5); border-top: 1px solid var(--sc-hairline); }
+.an.an--lon { --an: 3.4rem; font-size: 1.5rem; border-width: 2px; box-shadow: inset 0 0 0 3px var(--sc-canvas), inset 0 0 0 3.8px color-mix(in oklab, currentColor 55%, transparent); transform: rotate(-6deg); }
+.an-ban p { margin: 0 0 var(--sc-2); }
+.an-ban__ten { font-size: var(--sc-t-base); color: var(--sc-ink); }
+@media (max-width: 480px) { .wordmark .an { --an: 1.5rem; font-size: .72rem; } }
