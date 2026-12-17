@@ -1,7 +1,7 @@
 {
  "id": "5-4-3_bo-de",
  "ten": "Hình thức và phương pháp đánh giá kết quả hoạt động trải nghiệm",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "5.4.3",
@@ -327,6 +327,58 @@
    ],
    "dung": 0,
    "giaiThich": "Phương pháp này sử dụng các công cụ như phiếu phỏng vấn, bảng hỏi tự luận ngắn, thang đo, bảng khảo sát, phiếu đánh giá theo tiêu chí. Các phương án nhiễu thay một số ý: “Phiếu ghi chép sự kiện thường nhật” thay cho “Phiếu phỏng vấn” (công cụ của phương pháp quan sát); “bảng hỏi đúng – sai” thay cho “bảng hỏi tự luận ngắn”; “nhật kí lớp” thay cho “thang đo”; “bảng kiểm” thay cho “bảng khảo sát” (công cụ của phương pháp quan sát); “hồ sơ học tập” thay cho “phiếu đánh giá theo tiêu chí”."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, ai thực hiện đánh giá thường xuyên trong Hoạt động trải nghiệm, hướng nghiệp?",
+   "pa": [
+    "Tổ trưởng tổ chuyên môn",
+    "Hiệu trưởng nhà trường",
+    "Giáo viên chủ nhiệm của lớp",
+    "Giáo viên được phân công phụ trách chủ đề"
+   ],
+   "dung": 3,
+   "giaiThich": "Công văn 5636: đánh giá thường xuyên do giáo viên được phân công phụ trách từng chủ đề thực hiện; hiệu trưởng phân công một giáo viên chủ trì ở mỗi lớp để thống nhất và tổng hợp kết quả."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, ai thống nhất và tổng hợp kết quả đánh giá Hoạt động trải nghiệm của mỗi lớp?",
+   "pa": [
+    "Giáo viên phụ trách chủ đề cuối học kì",
+    "Giáo viên chủ nhiệm do tổ chuyên môn cử",
+    "Giáo viên chủ trì do hiệu trưởng phân công",
+    "Tổ trưởng chuyên môn của khối lớp"
+   ],
+   "dung": 2,
+   "giaiThich": "Công văn 5636: hiệu trưởng phân công một giáo viên chủ trì tổ chức hoạt động ở mỗi lớp để thống nhất kết quả và tổng hợp đánh giá."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, đánh giá định kỳ Hoạt động trải nghiệm, hướng nghiệp dựa trên cơ sở nào?",
+   "pa": [
+    "Nhận xét của cha mẹ học sinh cuối học kì",
+    "Sản phẩm trải nghiệm của học sinh theo tiêu chí cụ thể",
+    "Bài kiểm tra viết trắc nghiệm theo đề chung",
+    "Số buổi tham gia hoạt động của học sinh"
+   ],
+   "dung": 1,
+   "giaiThich": "Công văn 5636: đánh giá định kỳ có nội dung phù hợp với nội dung, thời lượng chương trình đã thực hiện đến thời điểm đánh giá, xác định tiêu chí cụ thể và đánh giá dựa trên sản phẩm trải nghiệm của học sinh."
+  },
+  {
+   "muc": "5.4.3",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, nội dung đánh giá định kỳ Hoạt động trải nghiệm phải phù hợp với gì?",
+   "pa": [
+    "Đề kiểm tra chung của tổ chuyên môn",
+    "Kế hoạch giáo dục của giáo viên chủ nhiệm lớp",
+    "Nội dung, thời lượng của cả năm học theo chương trình",
+    "Nội dung, thời lượng đã thực hiện đến thời điểm đánh giá"
+   ],
+   "dung": 3,
+   "giaiThich": "Công văn 5636: nội dung đánh giá định kỳ phải phù hợp với nội dung và thời lượng chương trình đã thực hiện tính đến thời điểm đánh giá."
   }
  ]
 }

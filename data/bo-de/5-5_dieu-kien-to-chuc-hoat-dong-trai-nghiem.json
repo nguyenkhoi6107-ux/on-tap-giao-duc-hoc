@@ -1,7 +1,7 @@
 {
  "id": "5-5_dieu-kien-to-chuc-hoat-dong-trai-nghiem",
  "ten": "Điều kiện tổ chức hoạt động trải nghiệm ở trường phổ thông",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "5.5",
@@ -171,6 +171,71 @@
    ],
    "dung": 3,
    "giaiThich": "Nhà trường chủ động tổ chức, hướng dẫn học sinh tham gia các hoạt động Đoàn, Đội, Hội, hoạt động xã hội, tích cực góp phần thực hiện các nhiệm vụ phát triển kinh tế – xã hội của địa phương, qua đó thực hiện giáo dục học sinh trong thực tiễn đời sống."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Công văn 5636/BGDĐT-GDTrH hướng dẫn xây dựng kế hoạch dạy học những môn học, hoạt động nào?",
+   "pa": [
+    "Khoa học tự nhiên; Lịch sử và Địa lí; Hoạt động trải nghiệm, hướng nghiệp",
+    "Tin học và Công nghệ; Lịch sử và Địa lí; Giáo dục địa phương",
+    "Khoa học tự nhiên; Lịch sử và Địa lí; Giáo dục địa phương",
+    "Khoa học tự nhiên; Công nghệ; Hoạt động trải nghiệm, hướng nghiệp"
+   ],
+   "dung": 0,
+   "giaiThich": "Công văn 5636/BGDĐT-GDTrH (10/10/2023) hướng dẫn kế hoạch dạy học các môn Khoa học tự nhiên, Lịch sử và Địa lí, Hoạt động trải nghiệm, hướng nghiệp. \"Công nghệ\" thay cho \"Lịch sử và Địa lí\", \"Giáo dục địa phương\" thay cho \"Hoạt động trải nghiệm, hướng nghiệp\", \"Tin học và Công nghệ\" thay cho \"Khoa học tự nhiên\"."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Công văn 5636/BGDĐT-GDTrH về kế hoạch dạy học Hoạt động trải nghiệm, hướng nghiệp được ban hành năm nào?",
+   "pa": [
+    "2023",
+    "2020",
+    "2022",
+    "2018"
+   ],
+   "dung": 0,
+   "giaiThich": "Công văn 5636/BGDĐT-GDTrH ban hành ngày 10/10/2023. Năm 2020 là năm của Công văn 5512 về kế hoạch giáo dục nhà trường; 2018 là năm ban hành Chương trình GDPT (Thông tư 32/2018)."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, giáo viên tổ chức Hoạt động trải nghiệm, hướng nghiệp được phân công theo cách nào?",
+   "pa": [
+    "Phụ trách theo từng khối lớp",
+    "Phụ trách theo từng chủ đề",
+    "Phụ trách theo từng lớp",
+    "Phụ trách theo từng học kì"
+   ],
+   "dung": 1,
+   "giaiThich": "Công văn 5636 ưu tiên phân công giáo viên phụ trách theo từng chủ đề, có năng lực, chuyên môn phù hợp với nội dung chủ đề, để thuận lợi cho việc lập kế hoạch, hướng dẫn và đánh giá học sinh theo yêu cầu cần đạt của chủ đề."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, việc giao giáo viên phụ trách từng chủ đề trải nghiệm dựa trên căn cứ nào?",
+   "pa": [
+    "Nguyện vọng của giáo viên chủ nhiệm lớp",
+    "Năng lực, chuyên môn phù hợp với nội dung chủ đề",
+    "Số tiết còn thiếu so với định mức của giáo viên",
+    "Thâm niên và hạng chức danh của giáo viên"
+   ],
+   "dung": 1,
+   "giaiThich": "Công văn 5636: phân công giáo viên có năng lực, chuyên môn phù hợp với nội dung của từng chủ đề hoạt động trải nghiệm, hướng nghiệp."
+  },
+  {
+   "muc": "5.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, thời khóa biểu Hoạt động trải nghiệm, hướng nghiệp cần được xây dựng thế nào?",
+   "pa": [
+    "Dồn vào cuối học kì để tổ chức tập trung",
+    "Do giáo viên chủ nhiệm tự sắp xếp riêng",
+    "Linh hoạt, để mỗi chủ đề thực hiện trong thời gian phù hợp",
+    "Cố định hằng tuần như các môn học khác"
+   ],
+   "dung": 2,
+   "giaiThich": "Công văn 5636: thời khóa biểu cần bảo đảm linh hoạt, để mỗi chủ đề được thực hiện trong khoảng thời gian phù hợp với kế hoạch của giáo viên phụ trách chủ đề."
   }
  ]
 }
