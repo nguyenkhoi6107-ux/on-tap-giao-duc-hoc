@@ -1,7 +1,7 @@
 {
  "id": "3-2-5_dieu-kien-to-chuc-hoat-dong-giao-duc",
  "ten": "Điều kiện tổ chức hoạt động giáo dục trong nhà trường phổ thông",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "3.2.5",
@@ -50,10 +50,10 @@
     "Luật Giáo dục do Quốc hội ban hành",
     "Chương trình giáo dục phổ thông 2018",
     "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
-    "Điều lệ trường tiểu học, Điều lệ trường trung học do Bộ Giáo dục và Đào tạo ban hành"
+    "Điều lệ trường phổ thông do Bộ Giáo dục và Đào tạo ban hành"
    ],
    "dung": 3,
-   "giaiThich": "Cơ cấu tổ chức bộ máy và quản lí hoạt động giáo dục theo quy định của Điều lệ trường tiểu học, Điều lệ trường trung học do Bộ Giáo dục và Đào tạo ban hành."
+   "giaiThich": "Cơ cấu tổ chức bộ máy và quản lí hoạt động giáo dục theo Điều lệ trường phổ thông do Bộ Giáo dục và Đào tạo ban hành (hiện là Điều lệ chung kèm Thông tư 15/2026, thay Điều lệ trường tiểu học và Điều lệ trường THCS, THPT năm 2020)."
   },
   {
    "muc": "3.2.5",
@@ -184,6 +184,188 @@
    ],
    "dung": 0,
    "giaiThich": "Nhà trường chủ động tham mưu với cấp uỷ Đảng, chính quyền và phối hợp với các cá nhân, tổ chức ở địa phương để huy động đa dạng các nguồn lực tham gia hoạt động giáo dục và hỗ trợ kinh phí, cơ sở vật chất, xây dựng môi trường giáo dục lành mạnh, an toàn."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), hội đồng trường có ở loại trường nào?",
+   "pa": [
+    "Trường phổ thông công lập",
+    "Trường chuyên, trường năng khiếu",
+    "Mọi trường phổ thông",
+    "Trường phổ thông tư thục"
+   ],
+   "dung": 3,
+   "giaiThich": "Điều 8 và Điều 9 Điều lệ: hội đồng trường chỉ có ở trường phổ thông tư thục. Nghị quyết 71-NQ/TW chủ trương không tổ chức hội đồng trường ở cơ sở giáo dục công lập (trừ trường có thỏa thuận quốc tế)."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Phủ định",
+   "hoi": "Thành phần nào KHÔNG có trong cơ cấu tổ chức của trường phổ thông công lập theo Điều lệ TT 15/2026?",
+   "pa": [
+    "Hội đồng tư vấn",
+    "Tổ văn phòng",
+    "Hội đồng trường",
+    "Hội đồng thi đua, khen thưởng"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 8: cơ cấu gồm hội đồng trường (chỉ trường tư thục), hiệu trưởng, phó hiệu trưởng, hội đồng thi đua khen thưởng, hội đồng kỉ luật, hội đồng tư vấn, tổ chức Đảng, Đoàn, Đội, các tổ chuyên môn, tổ văn phòng, tổ giáo dục đặc thù (nếu có), lớp học sinh."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), nhiệm kỳ của hiệu trưởng là bao lâu?",
+   "pa": [
+    "03 năm",
+    "02 năm học",
+    "05 năm",
+    "04 năm"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 1 Điều 10: nhiệm kỳ của hiệu trưởng (và phó hiệu trưởng) trường phổ thông là 05 năm."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, hiệu trưởng trường công lập giữ chức vụ tại một trường không quá bao nhiêu nhiệm kỳ liên tiếp?",
+   "pa": [
+    "Ba nhiệm kỳ",
+    "Hai nhiệm kỳ",
+    "Bốn nhiệm kỳ",
+    "Một nhiệm kỳ"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm c khoản 1 Điều 10: hiệu trưởng tại một trường công lập không quá hai nhiệm kỳ liên tiếp (trừ trường hợp đặc biệt ở vùng khó khăn do cấp có thẩm quyền xem xét)."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, để được bổ nhiệm hiệu trưởng, người đó phải đã dạy học ít nhất bao nhiêu năm (vùng thường)?",
+   "pa": [
+    "05 năm",
+    "03 năm",
+    "07 năm",
+    "04 năm"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 1 Điều 10: đã dạy học ít nhất 05 năm (04 năm ở vùng có điều kiện kinh tế – xã hội đặc biệt khó khăn), hoặc tổng thời gian dạy học và công tác ở cơ quan quản lý giáo dục ít nhất 05 năm."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, ai là chủ tịch hội đồng thi đua, khen thưởng của nhà trường?",
+   "pa": [
+    "Chủ tịch Công đoàn",
+    "Phó hiệu trưởng",
+    "Bí thư chi bộ",
+    "Hiệu trưởng"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 11: hội đồng thi đua, khen thưởng do hiệu trưởng làm chủ tịch; thành viên gồm phó hiệu trưởng, đại diện tổ chức Đảng, đoàn thể, các tổ trưởng và đại diện giáo viên."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, số thành viên hội đồng thi đua, khen thưởng phải bảo đảm yêu cầu nào?",
+   "pa": [
+    "Là số lẻ",
+    "Ít nhất 09 người",
+    "Không quá 07 người",
+    "Là số chẵn"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 1 Điều 11: số thành viên hội đồng thi đua, khen thưởng là số lẻ."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, hội đồng thi đua, khen thưởng họp định kỳ vào những thời điểm nào?",
+   "pa": [
+    "Cuối mỗi tháng, cuối học kì I, cuối năm học",
+    "Đầu năm học, cuối học kì I, cuối năm học",
+    "Cuối mỗi tháng, giữa học kì I, cuối học kì II",
+    "Đầu năm học, giữa học kì I, cuối năm học"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 1 Điều 11: họp định kỳ đầu năm học, cuối học kì I và cuối năm học. \"Giữa học kì I\" thay cho \"cuối học kì I\", \"cuối mỗi tháng\" thay cho \"đầu năm học\"."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, hội đồng kỉ luật của nhà trường được thành lập như thế nào?",
+   "pa": [
+    "Cố định theo nhiệm kỳ hiệu trưởng",
+    "Theo từng học kì",
+    "Cố định theo năm học",
+    "Theo từng vụ việc"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 2 Điều 11: hội đồng kỉ luật được thành lập theo từng vụ việc để xét hoặc xóa kỉ luật; hội đồng tư vấn thì thành lập theo từng nhiệm vụ do hiệu trưởng quy định."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, tổ chuyên môn và tổ văn phòng có tổ phó khi tổ có từ bao nhiêu thành viên?",
+   "pa": [
+    "Từ 10 thành viên trở lên",
+    "Từ 05 thành viên trở lên",
+    "Từ 07 thành viên trở lên",
+    "Từ 09 thành viên trở lên"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 13 và Điều 14: tổ trưởng do hiệu trưởng bổ nhiệm; có tổ phó nếu tổ có từ 07 thành viên trở lên."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều lệ TT 15/2026: \"Tổ chuyên môn sinh hoạt ít nhất (1)……; tổ văn phòng sinh hoạt ít nhất (2)……\"",
+   "pa": [
+    "(1) 01 lần trong 02 tuần; (2) 01 lần trong 02 tuần",
+    "(1) 01 lần trong 02 tuần; (2) 01 lần trong 01 tháng",
+    "(1) 01 lần trong 01 tháng; (2) 01 lần trong 02 tuần",
+    "(1) 01 lần trong 01 tháng; (2) 01 lần trong 01 tháng"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 3 Điều 13: tổ chuyên môn sinh hoạt ít nhất 01 lần trong 02 tuần; khoản 3 Điều 14: tổ văn phòng sinh hoạt ít nhất 01 lần trong 01 tháng; cả hai có thể họp đột xuất."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, tổ văn phòng gồm những nhân sự nào?",
+   "pa": [
+    "Văn thư, kế toán, y tế học đường",
+    "Thiết bị, thư viện, y tế học đường",
+    "Văn thư, thư viện, tư vấn học sinh",
+    "Thiết bị, kế toán, tư vấn học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 1 Điều 14: tổ văn phòng gồm văn thư, kế toán, thủ quỹ, y tế học đường, công nghệ thông tin, giáo vụ, bảo vệ... Nhân sự thư viện, thiết bị, tư vấn học sinh thuộc tổ chuyên môn (Điều 13)."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, sĩ số tối đa của một lớp ở tiểu học và ở THCS, THPT là bao nhiêu?",
+   "pa": [
+    "Tiểu học 30; THCS, THPT 40 học sinh",
+    "Tiểu học 30; THCS, THPT 45 học sinh",
+    "Tiểu học 35; THCS, THPT 40 học sinh",
+    "Tiểu học 35; THCS, THPT 45 học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Điều 16: lớp tiểu học không quá 35 học sinh; lớp THCS, THPT không quá 45 học sinh; Chủ tịch UBND cấp tỉnh quy định cụ thể. \"30\" thay cho \"35\", \"40\" thay cho \"45\"."
+  },
+  {
+   "muc": "3.2.5",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ TT 15/2026, mỗi lớp học hòa nhập có không quá bao nhiêu học sinh khuyết tật?",
+   "pa": [
+    "03 học sinh",
+    "05 học sinh",
+    "02 học sinh",
+    "01 học sinh"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 16: mỗi lớp học hòa nhập không quá 02 học sinh khuyết tật (trường hợp đặc biệt do hiệu trưởng quyết định)."
   }
  ]
 }

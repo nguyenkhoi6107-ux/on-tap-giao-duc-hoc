@@ -1,7 +1,7 @@
 {
  "id": "3-1-1_bo-de",
  "ten": "Khái niệm, bản chất của hoạt động giáo dục",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "3.1.1",
@@ -58,7 +58,7 @@
   {
    "muc": "3.1.1",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường tiểu học và Điều lệ trường trung học (2020), hoạt động giáo dục trong nhà trường thực hiện theo kế hoạch nào?",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), hoạt động giáo dục trong nhà trường thực hiện theo kế hoạch nào?",
    "pa": [
     "Kế hoạch giáo dục của tổ chuyên môn",
     "Kế hoạch giáo dục của nhà trường",
@@ -66,20 +66,20 @@
     "Kế hoạch giáo dục của Bộ Giáo dục và Đào tạo"
    ],
    "dung": 1,
-   "giaiThich": "Hoạt động giáo dục trong nhà trường thực hiện theo kế hoạch giáo dục của nhà trường; chương trình do Bộ Giáo dục và Đào tạo ban hành chỉ là căn cứ nội dung."
+   "giaiThich": "Điều 19 Điều lệ: hoạt động giáo dục được thực hiện theo kế hoạch giáo dục của nhà trường; nhà trường chủ động xây dựng kế hoạch này (khoản 2 Điều 17). Chương trình do Bộ Giáo dục và Đào tạo ban hành là căn cứ nội dung, không phải kế hoạch."
   },
   {
    "muc": "3.1.1",
    "mucDo": "Nhận biết",
-   "hoi": "Theo các điều lệ trường (2020), hoạt động giáo dục được tổ chức ở đâu?",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), hoạt động giáo dục được tổ chức ở đâu?",
    "pa": [
-    "Trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường",
-    "Trong và ngoài giờ lên lớp, chỉ trong khuôn viên nhà trường",
-    "Trong giờ lên lớp, trong và ngoài khuôn viên nhà trường",
-    "Trong giờ lên lớp, chỉ trong khuôn viên nhà trường"
+    "Trong lớp học và phòng học bộ môn",
+    "Chỉ trong khuôn viên nhà trường",
+    "Trong hoặc ngoài khuôn viên nhà trường",
+    "Chỉ trong các giờ lên lớp chính khóa"
    ],
-   "dung": 0,
-   "giaiThich": "Các điều lệ trường (2020) quy định hoạt động giáo dục được tổ chức trong và ngoài giờ lên lớp, trong và ngoài khuôn viên nhà trường. Các phương án nhiễu thay một số ý: “Trong giờ lên lớp” thay cho “Trong và ngoài giờ lên lớp”; “chỉ trong khuôn viên nhà trường” thay cho “trong và ngoài khuôn viên nhà trường”."
+   "dung": 2,
+   "giaiThich": "Điều 19 Điều lệ: hoạt động giáo dục được thực hiện theo kế hoạch giáo dục của nhà trường, trong hoặc ngoài khuôn viên nhà trường. Điều lệ mới không còn tách \"trong và ngoài giờ lên lớp\" như hai Điều lệ năm 2020."
   },
   {
    "muc": "3.1.1",
@@ -92,7 +92,7 @@
     "Chương trình các môn học và chương trình giáo dục địa phương"
    ],
    "dung": 2,
-   "giaiThich": "Điều lệ trường quy định hoạt động giáo dục nhằm thực hiện chương trình các môn học, hoạt động giáo dục trong chương trình giáo dục phổ thông do Bộ Giáo dục và Đào tạo ban hành."
+   "giaiThich": "Điều 19 Điều lệ trường phổ thông (TT 15/2026): hoạt động giáo dục nhằm thực hiện các môn học, hoạt động giáo dục trong chương trình giáo dục phổ thông do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành."
   },
   {
    "muc": "3.1.1",
@@ -405,6 +405,71 @@
    ],
    "dung": 0,
    "giaiThich": "Theo bản chất, hiểu biết phải được chuyển hoá thành tình cảm, niềm tin, năng lực vận dụng thực tiễn; nhà giáo dục phải tổ chức hoạt động và giao tiếp để học sinh chuyển hoá chuẩn mực thành ý thức, thái độ, hành vi."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), những hình thức nào thuộc hoạt động giáo dục?",
+   "pa": [
+    "Thi đua khen thưởng, dự án học tập, sinh hoạt chuyên môn",
+    "Thi đua khen thưởng, hội thi học sinh giỏi, câu lạc bộ",
+    "Thực hành, dự án học tập, câu lạc bộ",
+    "Thực hành, hội thi học sinh giỏi, sinh hoạt chuyên môn"
+   ],
+   "dung": 2,
+   "giaiThich": "Điều 19 liệt kê các hình thức: học lí thuyết, bài tập, thực hành, thí nghiệm, dự án học tập, tham quan, trải nghiệm, tự nghiên cứu, đọc sách, sinh hoạt tập thể, câu lạc bộ, phục vụ cộng đồng. \"Thi đua khen thưởng\" thay cho \"thực hành\", \"hội thi học sinh giỏi\" thay cho \"dự án học tập\", \"sinh hoạt chuyên môn\" (hoạt động của tổ chuyên môn) thay cho \"câu lạc bộ\"."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), trong hoạt động giáo dục học sinh có thể làm việc theo những cách nào?",
+   "pa": [
+    "Độc lập, theo nhóm hoặc cả lớp",
+    "Độc lập, theo cặp hoặc cả lớp",
+    "Theo cặp, theo nhóm hoặc theo khối",
+    "Độc lập, theo nhóm hoặc theo khối"
+   ],
+   "dung": 0,
+   "giaiThich": "Điều 19: học sinh làm việc độc lập, theo nhóm hoặc cả lớp. \"Theo cặp\" thay cho \"độc lập\", \"theo khối\" thay cho \"cả lớp\"."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), học sinh trường dạy 2 buổi/ngày được vui chơi, hoạt động ngoài trời bao lâu?",
+   "pa": [
+    "02 giờ mỗi ngày",
+    "01 giờ mỗi tuần",
+    "01 giờ mỗi ngày",
+    "30 phút mỗi ngày"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 3 Điều 17: trường dạy học 2 buổi/ngày bố trí để học sinh được vui chơi, tham gia hoạt động ngoài trời 01 giờ/ngày."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), chuyển đổi số và ứng dụng trí tuệ nhân tạo trong nhà trường phải theo hướng nào?",
+   "pa": [
+    "An toàn, hiệu quả, có kiểm soát",
+    "Linh hoạt, hiệu quả, có kiểm soát",
+    "An toàn, hiệu quả, có chọn lọc",
+    "Linh hoạt, sáng tạo, có chọn lọc"
+   ],
+   "dung": 0,
+   "giaiThich": "Khoản 5 Điều 17: chuyển đổi số, ứng dụng trí tuệ nhân tạo theo hướng an toàn, hiệu quả, có kiểm soát. \"Linh hoạt\" thay cho \"an toàn\", \"có chọn lọc\" thay cho \"có kiểm soát\"."
+  },
+  {
+   "muc": "3.1.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), học sinh khuyết tật học hòa nhập được áp dụng loại kế hoạch giáo dục nào?",
+   "pa": [
+    "Kế hoạch giáo dục của trường chuyên biệt",
+    "Kế hoạch giáo dục linh hoạt",
+    "Kế hoạch giáo dục chung của lớp",
+    "Kế hoạch giáo dục rút gọn"
+   ],
+   "dung": 1,
+   "giaiThich": "Khoản 4 Điều 17: học sinh khuyết tật học hòa nhập được áp dụng kế hoạch giáo dục linh hoạt (cùng với hồ sơ giáo dục học sinh khuyết tật mà nhà trường lưu theo Điều 21)."
   }
  ]
 }
