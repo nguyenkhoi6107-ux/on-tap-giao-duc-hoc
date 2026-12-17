@@ -32,15 +32,15 @@
   {
    "muc": "4.2.6",
    "mucDo": "Nhận biết",
-   "hoi": "Giáo viên chủ nhiệm phối hợp với các lực lượng giáo dục trong nhà trường gồm những lực lượng nào được tài liệu nêu?",
+   "hoi": "Theo tài liệu, phối hợp các lực lượng giáo dục trong nhà trường gồm những hướng nào?",
    "pa": [
-    "Tổ chức Đoàn, Đội và ban đại diện cha mẹ học sinh",
-    "Các giáo viên bộ môn và chính quyền địa phương",
-    "Tổ chức Đoàn, Đội và các giáo viên bộ môn",
-    "Tổ chức Đoàn, Đội và các tổ chức xã hội tại địa phương"
+    "Tổ chức Đoàn, Đội; chính quyền địa phương; các tổ chức xã hội tại địa phương",
+    "Ban đại diện cha mẹ HS; các GV bộ môn; các tổ chức xã hội tại địa phương",
+    "Tổ chức Đoàn, Đội; các GV bộ môn; các lực lượng giáo dục khác trong trường",
+    "Ban đại diện cha mẹ HS; chính quyền địa phương; các lực lượng giáo dục khác trong trường"
    ],
    "dung": 2,
-   "giaiThich": "Phối hợp với các lực lượng giáo dục trong nhà trường gồm phối hợp với tổ chức Đoàn, Đội và phối hợp với các giáo viên bộ môn."
+   "giaiThich": "Mục 1) Phối hợp các lực lượng giáo dục trong nhà trường gồm: phối hợp với tổ chức Đoàn, Đội; với các GV bộ môn; với các lực lượng giáo dục khác trong trường. \"Ban đại diện cha mẹ HS\" thuộc mục 2) phối hợp ngoài nhà trường; \"chính quyền địa phương\", \"các tổ chức xã hội tại địa phương\" thuộc nhóm lực lượng xã hội ngoài nhà trường."
   },
   {
    "muc": "4.2.6",
@@ -249,6 +249,344 @@
    ],
    "dung": 3,
    "giaiThich": "Nguyên văn: tổ chức các hoạt động học tập, vui chơi, rèn luyện nhằm hình thành, phát triển toàn diện nhân cách HS; phối hợp tổ chức các hoạt động văn hóa, văn nghệ, lễ hội truyền thống, giáo dục lịch sử. \"Phát triển phẩm chất, năng lực cho HS\" thay cho \"hình thành, phát triển toàn diện nhân cách HS\"; \"giáo dục đạo đức\" thay cho \"giáo dục lịch sử\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, phối hợp các lực lượng giáo dục ngoài nhà trường gồm những hướng nào?",
+   "pa": [
+    "Gia đình HS; tổ chức Đoàn, Đội; bộ phận giám thị",
+    "Chính quyền địa phương; ban đại diện cha mẹ HS; bộ phận giám thị",
+    "Chính quyền địa phương; tổ chức Đoàn, Đội; các lực lượng xã hội",
+    "Gia đình HS; ban đại diện cha mẹ HS; các lực lượng xã hội"
+   ],
+   "dung": 3,
+   "giaiThich": "Mục 2) Phối hợp các lực lượng giáo dục ngoài nhà trường gồm: phối hợp với gia đình HS, với ban đại diện cha mẹ HS, với các lực lượng xã hội. \"Tổ chức Đoàn, Đội\" và \"bộ phận giám thị\" là lực lượng trong nhà trường; \"chính quyền địa phương\" không được tài liệu nêu thành một hướng riêng."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong phối hợp với các lực lượng giáo dục khác trong trường, tài liệu xác định GVCN là người như thế nào?",
+   "pa": [
+    "Người thay mặt hiệu trưởng điều hành mọi hoạt động của lớp",
+    "Hạt nhân tập hợp các GV bộ môn theo chỉ đạo của hiệu trưởng",
+    "Người đại diện hiệu trưởng làm việc với cha mẹ HS của lớp",
+    "Người thừa lệnh hiệu trưởng quản lí, giáo dục HS một lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu: GVCN là người thừa lệnh hiệu trưởng quản lí, giáo dục HS một lớp. \"Hạt nhân tập hợp các GV bộ môn\" là vai trò khi phối hợp với GV bộ môn (không gắn với chỉ đạo của hiệu trưởng); hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"GVCN cần nắm vững (1)……, căn cứ trên kế hoạch đó để xây dựng (2)……\"",
+   "pa": [
+    "(1) kế hoạch giáo dục chung của nhà trường; (2) kế hoạch hoạt động của ban đại diện cha mẹ HS",
+    "(1) kế hoạch giáo dục chung của nhà trường; (2) kế hoạch giáo dục toàn diện cho HS lớp chủ nhiệm",
+    "(1) kế hoạch công tác của tổ chức Đoàn, Đội; (2) kế hoạch giáo dục toàn diện cho HS lớp chủ nhiệm",
+    "(1) kế hoạch công tác của tổ chức Đoàn, Đội; (2) kế hoạch hoạt động của ban đại diện cha mẹ HS"
+   ],
+   "dung": 1,
+   "giaiThich": "Nguyên văn: GVCN cần nắm vững kế hoạch giáo dục chung của nhà trường, căn cứ trên kế hoạch đó để xây dựng kế hoạch giáo dục toàn diện cho HS lớp chủ nhiệm. \"Kế hoạch công tác của Đoàn, Đội\" là việc GVCN giúp Đoàn, Đội xây dựng; \"kế hoạch hoạt động của ban đại diện\" là kế hoạch phối hợp với cha mẹ HS."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN thường xuyên báo cáo những gì với ban giám hiệu trường?",
+   "pa": [
+    "Tình hình lớp, kết quả thi đua, ý kiến của cha mẹ HS",
+    "Kế hoạch của lớp, kết quả giáo dục, ý kiến của cha mẹ HS",
+    "Tình hình lớp, kết quả giáo dục, nguyện vọng của HS",
+    "Kế hoạch của lớp, kết quả thi đua, nguyện vọng của HS"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu: GVCN thường xuyên báo cáo tình hình lớp, kết quả giáo dục, nguyện vọng của HS với ban giám hiệu trường. \"Kế hoạch của lớp\" thay cho \"tình hình lớp\"; \"kết quả thi đua\" thay cho \"kết quả giáo dục\"; \"ý kiến của cha mẹ HS\" thay cho \"nguyện vọng của HS\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, đối với biện pháp giáo dục HS, GVCN làm gì với ban giám hiệu trường?",
+   "pa": [
+    "Đề xuất, xin phê duyệt",
+    "Đề xuất, xin ý kiến",
+    "Báo cáo, xin ý kiến",
+    "Báo cáo, xin phê duyệt"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu: GVCN đề xuất, xin ý kiến về biện pháp giáo dục HS. \"Báo cáo\" thay cho \"đề xuất\" (báo cáo dùng cho tình hình lớp, kết quả giáo dục, nguyện vọng HS); \"xin phê duyệt\" thay cho \"xin ý kiến\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Trong công tác quản lí và giáo dục HS, GVCN phối hợp với các lực lượng khác trong trường, đặc biệt là bộ phận nào?",
+   "pa": [
+    "Bảo vệ",
+    "Thư viện",
+    "Y tế",
+    "Giám thị"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu: GVCN phối hợp với các lực lượng khác như bảo vệ, thư viện, y tế, đặc biệt là bộ phận giám thị trong công tác quản lí và giáo dục HS. Bảo vệ, thư viện, y tế đều được nhắc nhưng không phải bộ phận được nhấn mạnh."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"Thực tiễn đã chứng minh rằng hiệu quả giáo dục HS trong lớp phụ thuộc một phần quan trọng vào (1)…… của (2)……\"",
+   "pa": [
+    "(1) hoạt động và phẩm chất; (2) tập thể sư phạm",
+    "(1) hoạt động và phẩm chất; (2) tập thể học sinh",
+    "(1) trình độ và năng lực; (2) tập thể sư phạm",
+    "(1) trình độ và năng lực; (2) tập thể học sinh"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: GVCN và các GV bộ môn hợp thành tập thể sư phạm; thực tiễn đã chứng minh hiệu quả giáo dục HS trong lớp phụ thuộc một phần quan trọng vào hoạt động và phẩm chất của tập thể này. \"Trình độ và năng lực\" thay cho \"hoạt động và phẩm chất\"; \"tập thể học sinh\" thay cho \"tập thể sư phạm\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo tài liệu, việc GVCN cùng các GV bộ môn thống nhất yêu cầu giáo dục đối với HS tạo ra điều gì?",
+   "pa": [
+    "Sự thống nhất hết sức cần thiết giữa gia đình và nhà trường",
+    "Sức mạnh tổng hợp để thực hiện mục đích giáo dục",
+    "Sự đồng bộ trong kiểm tra, đánh giá kết quả học tập",
+    "Tập thể sư phạm có tác động chủ đạo đến HS"
+   ],
+   "dung": 1,
+   "giaiThich": "Nguyên văn: GVCN cùng các GV bộ môn thống nhất yêu cầu giáo dục đối với HS nhằm định hướng cho các tác động sư phạm của tất cả GV, tạo ra sức mạnh tổng hợp để thực hiện mục đích giáo dục. \"Sự thống nhất giữa gia đình và nhà trường\" là mục đích phối hợp với gia đình; \"tập thể sư phạm có tác động chủ đạo\" là cái mà GVCN và GV bộ môn hợp thành, không phải kết quả của việc thống nhất yêu cầu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "GVCN trao đổi với GV các bộ môn, bàn bạc các biện pháp cần thiết nhằm mục đích gì?",
+   "pa": [
+    "Nâng cao kết quả thi đua của tập thể lớp",
+    "Nâng cao chất lượng học tập của cá nhân và tập thể HS",
+    "Hỗ trợ HS có khó khăn trong học tập bộ môn",
+    "Thống nhất tiêu chí đánh giá, xếp loại HS"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu: trao đổi với GV các bộ môn, bàn bạc các biện pháp cần thiết để nâng cao chất lượng học tập của cá nhân và tập thể HS. \"HS có khó khăn trong học tập bộ môn\" là đối tượng GVCN cùng GV bộ môn liên kết với gia đình; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, khi phối hợp với GV bộ môn, GVCN không quên tranh thủ sự hỗ trợ của GV bộ môn với hoạt động nào?",
+   "pa": [
+    "Các hoạt động của chi đoàn",
+    "Các hoạt động văn nghệ, thể thao của lớp",
+    "Các hoạt động học tập của lớp",
+    "Các hoạt động trải nghiệm của lớp"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu: GVCN không quên tranh thủ sự hỗ trợ của GV bộ môn với các hoạt động học tập của lớp. Các hoạt động khác không được nêu trong ý này."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN gây mâu thuẫn giữa hoạt động của lớp và hoạt động của chi đoàn sẽ cản trở điều gì?",
+   "pa": [
+    "Tính độc lập, tính tự quản của tổ chức Đoàn, Đội",
+    "Hiệu quả bồi dưỡng cán bộ nòng cốt của Đoàn, Đội",
+    "Sự phát triển toàn diện của tập thể HS",
+    "Sự thống nhất của tập thể sư phạm trong lớp"
+   ],
+   "dung": 2,
+   "giaiThich": "Nguyên văn: tuyệt đối không được xem nhẹ, áp đặt, gây mâu thuẫn giữa hoạt động của lớp và hoạt động của chi đoàn, cản trở sự phát triển toàn diện của tập thể HS. \"Tính độc lập, tính tự quản\" là điều GVCN phải tôn trọng; \"bồi dưỡng cán bộ nòng cốt\" là việc GVCN giúp Đoàn, Đội; \"tập thể sư phạm\" thuộc phần GV bộ môn."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "GVCN cần xác định rõ mục đích phối hợp với gia đình HS là nhằm đạt đến điều gì?",
+   "pa": [
+    "Sự thống nhất hết sức cần thiết giữa gia đình và nhà trường",
+    "Sự hỗ trợ hết sức cần thiết của gia đình cho nhà trường",
+    "Sự thống nhất các lực lượng giáo dục, xã hội hóa giáo dục",
+    "Sự liên tục trong giáo dục HS ở mọi nơi, mọi lúc"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: mục đích phối hợp là nhằm đạt đến sự thống nhất hết sức cần thiết giữa gia đình và nhà trường. \"Thống nhất các lực lượng giáo dục, xã hội hóa giáo dục\" là thực chất phối hợp với lực lượng xã hội; \"liên tục, mọi nơi, mọi lúc\" là lí do chung cần phối hợp các lực lượng; \"sự hỗ trợ\" thay cho \"sự thống nhất\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Phối hợp với gia đình giúp cha mẹ HS nắm được những gì của nhà trường?",
+   "pa": [
+    "Mục đích giáo dục, yêu cầu, cơ sở vật chất, kế hoạch giáo dục của trường và lớp học",
+    "Mục đích giáo dục, yêu cầu, chương trình, kế hoạch giáo dục của trường và lớp học",
+    "Nội quy nhà trường, yêu cầu, chương trình, kế hoạch giáo dục của trường và lớp học",
+    "Nội quy nhà trường, yêu cầu, cơ sở vật chất, kế hoạch giáo dục của trường và lớp học"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu: giúp cha mẹ nắm được mục đích giáo dục của nhà trường, yêu cầu, chương trình, kế hoạch giáo dục của trường và lớp học. \"Nội quy nhà trường\" thay cho \"mục đích giáo dục\"; \"cơ sở vật chất\" thay cho \"chương trình\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"GVCN cùng với cha mẹ thống nhất (1)…… cho việc học tập, rèn luyện của HS; bàn bạc, thống nhất (2)…… giáo dục HS.\"",
+   "pa": [
+    "(1) các mục tiêu và yêu cầu cụ thể; (2) kế hoạch, thời gian, địa điểm",
+    "(1) các tiêu chí đánh giá cụ thể; (2) nội dung, biện pháp, hình thức",
+    "(1) các tiêu chí đánh giá cụ thể; (2) kế hoạch, thời gian, địa điểm",
+    "(1) các mục tiêu và yêu cầu cụ thể; (2) nội dung, biện pháp, hình thức"
+   ],
+   "dung": 3,
+   "giaiThich": "Nguyên văn: cùng với cha mẹ thống nhất các mục tiêu và yêu cầu cụ thể cho việc học tập, rèn luyện của HS; GVCN bàn bạc, thống nhất nội dung, biện pháp, hình thức giáo dục HS. \"Các tiêu chí đánh giá cụ thể\" thay cho \"các mục tiêu và yêu cầu cụ thể\"; \"kế hoạch, thời gian, địa điểm\" thay cho \"nội dung, biện pháp, hình thức\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN thông báo cho gia đình kết quả học tập, rèn luyện, tu dưỡng của HS với tần suất nào?",
+   "pa": [
+    "Cuối mỗi học kì và cả năm học",
+    "Hằng tuần qua sổ liên lạc",
+    "Khi HS có vi phạm hoặc tiến bộ",
+    "Định kì hoặc thường xuyên"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu: GVCN định kì hoặc thường xuyên thông báo cho gia đình HS kết quả học tập, rèn luyện, tu dưỡng của con em họ. \"Cuối mỗi học kì và cả năm học\" là thời điểm đánh giá rèn luyện ở mục 4.2.7; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN tư vấn, bồi dưỡng cho cha mẹ HS những gì?",
+   "pa": [
+    "Kiến thức về tâm lí học, giáo dục học; phương pháp giáo dục gia đình",
+    "Kiến thức về tâm lí học, pháp luật; kĩ năng nuôi dạy con cái",
+    "Kiến thức về y học, giáo dục học; kĩ năng nuôi dạy con cái",
+    "Kiến thức về y học, pháp luật; phương pháp giáo dục gia đình"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: GVCN tư vấn cho các bậc cha mẹ kiến thức về tâm lí học, giáo dục học, bồi dưỡng phương pháp giáo dục gia đình cho cha mẹ HS. \"Y học\" thay cho \"tâm lí học\"; \"pháp luật\" thay cho \"giáo dục học\"; \"kĩ năng nuôi dạy con cái\" thay cho \"phương pháp giáo dục gia đình\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN đề nghị sự hỗ trợ của cha mẹ HS cho những việc nào?",
+   "pa": [
+    "Các hoạt động của HS hoặc bảo vệ an ninh trật tự của địa phương",
+    "Các hoạt động của HS hoặc chăm lo xây dựng cơ sở vật chất của lớp và trường",
+    "Việc quản lý HS hoặc chăm lo xây dựng cơ sở vật chất của lớp và trường",
+    "Việc quản lý HS hoặc bảo vệ an ninh trật tự của địa phương"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu: đề nghị sự hỗ trợ của cha mẹ HS cho các hoạt động của HS hoặc trong việc chăm lo xây dựng cơ sở vật chất của lớp và trường nhằm phục vụ cho việc giáo dục HS được thuận lợi, hiệu quả. \"Quản lý HS\" và \"bảo vệ an ninh trật tự của địa phương\" là nội dung phối hợp với các lực lượng xã hội."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN có thể phối hợp với gia đình bằng những cách nào?",
+   "pa": [
+    "Họp cha mẹ HS định kì hoặc đột xuất; qua sổ chủ nhiệm; thông qua tổ chức Đoàn, Đội",
+    "Họp cha mẹ HS đầu năm và cuối năm; qua sổ liên lạc; thông qua tổ chức Đoàn, Đội",
+    "Họp cha mẹ HS đầu năm và cuối năm; qua sổ chủ nhiệm; thăm gia đình HS hoặc mời cha mẹ HS đến trường",
+    "Họp cha mẹ HS định kì hoặc đột xuất; qua sổ liên lạc; thăm gia đình HS hoặc mời cha mẹ HS đến trường"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu: GVCN có thể phối hợp với gia đình bằng cách tổ chức họp cha mẹ HS định kì hoặc đột xuất, thông qua sổ liên lạc, ban đại diện cha mẹ HS, thăm gia đình HS hoặc mời cha mẹ HS đến trường để trao đổi trực tiếp và bàn biện pháp giáo dục HS. \"Đầu năm và cuối năm\" thay cho \"định kì hoặc đột xuất\"; \"sổ chủ nhiệm\" (hồ sơ của GVCN) thay cho \"sổ liên lạc\"; \"tổ chức Đoàn, Đội\" là lực lượng trong trường."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Ngoài các cách gặp trực tiếp, tài liệu nêu GVCN có thể trao đổi với gia đình HS qua những phương tiện nào?",
+   "pa": [
+    "Thư từ, bảng tin, email",
+    "Loa phát thanh, điện thoại, email",
+    "Thư từ, điện thoại, email",
+    "Loa phát thanh, bảng tin, email"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu: GVCN có thể trao đổi qua thư từ, điện thoại, email… \"Loa phát thanh\" thay cho \"thư từ\"; \"bảng tin\" thay cho \"điện thoại\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, ban đại diện cha mẹ học sinh là tổ chức của ai?",
+   "pa": [
+    "Các bậc làm cha, làm mẹ có con cùng học một khối lớp",
+    "Các bậc làm cha, làm mẹ có con cùng học một lớp, một trường",
+    "Đại diện cha mẹ HS và GV chủ nhiệm của lớp",
+    "Các bậc cha mẹ HS do hiệu trưởng chỉ định"
+   ],
+   "dung": 1,
+   "giaiThich": "Tài liệu nêu: ban đại diện cha mẹ HS là một tổ chức của các bậc làm cha, làm mẹ có con cùng học một lớp, một trường. GVCN không phải thành viên; \"một khối lớp\" và \"do hiệu trưởng chỉ định\" không có trong tài liệu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống: \"Ban đại diện cha mẹ HS tập hợp nhau lại nhằm bàn bạc việc thực hiện những nhiệm vụ do (1)…… đề ra; giúp nhà trường, GV chủ nhiệm giải quyết những khó khăn trong (2)……\"",
+   "pa": [
+    "(1) GV chủ nhiệm, ban giám hiệu; (2) quá trình tổ chức các hoạt động giáo dục HS",
+    "(1) GV chủ nhiệm, ban giám hiệu; (2) việc xây dựng cơ sở vật chất của trường",
+    "(1) tổ chức Đoàn, Đội, ban giám hiệu; (2) quá trình tổ chức các hoạt động giáo dục HS",
+    "(1) tổ chức Đoàn, Đội, ban giám hiệu; (2) việc xây dựng cơ sở vật chất của trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Nguyên văn: tập hợp nhau lại nhằm bàn bạc việc thực hiện những nhiệm vụ do GV chủ nhiệm, ban giám hiệu đề ra; giúp nhà trường, GV chủ nhiệm giải quyết những khó khăn trong quá trình tổ chức các hoạt động giáo dục HS. \"Tổ chức Đoàn, Đội\" thay cho \"GV chủ nhiệm\"; \"xây dựng cơ sở vật chất\" là việc GVCN đề nghị cha mẹ hỗ trợ, không phải ý này."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, hội cha mẹ HS có quyền họp hành, bàn bạc với nhà trường và GV chủ nhiệm về vấn đề gì?",
+   "pa": [
+    "Xây dựng kế hoạch giáo dục toàn diện của lớp chủ nhiệm",
+    "Khen thưởng, kỉ luật HS trong lớp, trong trường",
+    "Nội dung, chương trình giáo dục của nhà trường",
+    "Kiểm tra, đánh giá tình hình học tập, rèn luyện, tu dưỡng của HS"
+   ],
+   "dung": 3,
+   "giaiThich": "Tài liệu nêu: họ có quyền được họp hành, bàn bạc với nhà trường và GV chủ nhiệm về vấn đề kiểm tra, đánh giá tình hình học tập, rèn luyện, tu dưỡng của HS. \"Kế hoạch giáo dục toàn diện của lớp\" do GVCN xây dựng; hai phương án còn lại không có trong tài liệu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Ngoài tiếng nói của cha mẹ HS, hội cha mẹ HS còn đại diện cho tiếng nói của ai để nêu kiến nghị với nhà trường?",
+   "pa": [
+    "Học sinh trong lớp, trường",
+    "Chính quyền địa phương",
+    "Quần chúng",
+    "Các tổ chức xã hội"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu: hội cha mẹ HS đại diện cho tiếng nói của các cha mẹ HS trong lớp, trường… cũng như đại diện cho tiếng nói của quần chúng nêu lên các kiến nghị với nhà trường. Các phương án khác không có trong tài liệu."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Muốn thành lập ban đại diện cha mẹ HS tốt, GVCN cần làm gì để đề nghị người tham gia?",
+   "pa": [
+    "Tìm hiểu kỹ hồ sơ HS; tham khảo ý kiến của các GV trong trường; của cha mẹ HS",
+    "Tìm hiểu kỹ hồ sơ HS; tham khảo ý kiến của ban giám hiệu; của HS trong lớp",
+    "Thăm gia đình HS; tham khảo ý kiến của các GV trong trường; của HS trong lớp",
+    "Thăm gia đình HS; tham khảo ý kiến của ban giám hiệu; của cha mẹ HS"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: GVCN cần phải tìm hiểu kỹ hồ sơ HS, tham khảo ý kiến của các GV trong trường, của cha mẹ HS để đề nghị người vào ban đại diện. \"Thăm gia đình HS\" là cách phối hợp với gia đình; \"ban giám hiệu\" thay cho \"các GV trong trường\"; \"HS trong lớp\" thay cho \"cha mẹ HS\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN đề nghị những người như thế nào tham gia vào ban đại diện cha mẹ HS?",
+   "pa": [
+    "Hiểu biết, có trình độ văn hoá, có uy tín trong xã hội, tinh thần trách nhiệm cao và lòng nhiệt tình",
+    "Hiểu biết, có điều kiện kinh tế, có khả năng tổ chức, tinh thần trách nhiệm cao và lòng nhiệt tình",
+    "Hiểu biết, có trình độ văn hoá, có khả năng tổ chức, tinh thần trách nhiệm cao và lòng nhiệt tình",
+    "Hiểu biết, có điều kiện kinh tế, có uy tín trong xã hội, tinh thần trách nhiệm cao và lòng nhiệt tình"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu nêu: đề nghị những người hiểu biết, có trình độ văn hoá, có khả năng tổ chức, tinh thần trách nhiệm cao và có lòng nhiệt tình. \"Điều kiện kinh tế\" thay cho \"trình độ văn hoá\"; \"uy tín trong xã hội\" thay cho \"khả năng tổ chức\"."
+  },
+  {
+   "muc": "4.2.6",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo tài liệu, GVCN thường xuyên trao đổi, bàn bạc với ban đại diện cha mẹ HS về điều gì?",
+   "pa": [
+    "Kế hoạch triển khai hoạt động phối hợp giữa hội với GV chủ nhiệm",
+    "Kế hoạch xây dựng cơ sở vật chất của lớp và trường",
+    "Danh sách HS cần hỗ trợ về học tập, rèn luyện",
+    "Kế hoạch giáo dục chung của nhà trường"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: GVCN thường xuyên trao đổi, bàn bạc với ban đại diện kế hoạch triển khai hoạt động phối hợp giữa hội với GV chủ nhiệm để thực hiện những chức năng, nhiệm vụ của hội cha mẹ HS. \"Kế hoạch giáo dục chung của nhà trường\" là điều GVCN phải nắm vững; hai phương án còn lại không có trong tài liệu."
   }
  ]
 }
