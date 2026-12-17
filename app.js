@@ -6,7 +6,9 @@ const S = { deCuong: [], bo: {}, thuTu: [], quiz: null, sc: null, obs: [], dongH
 const KEY = id => "otgdh.lichsu." + id;
 const KEY_DO = "otgdh.danglam";
 const DE = "__de__";          /* id của đề kiểm tra tổng hợp (câu lấy từ nhiều bộ) */
-const SO_CAU_DE = 40;
+/* Cơ cấu đề tổng hợp: số câu mỗi phần (50 câu = 20% · 24% · 24% · 16% · 16%). Đổi cơ cấu thì sửa ở đây. */
+const CO_CAU_DE = { P1: 10, P2: 12, P3: 12, P4: 8, P5: 8 };
+const SO_CAU_DE = Object.values(CO_CAU_DE).reduce((a, b) => a + b, 0);
 const hashCua = id => id === DE ? "#de" : "#bo=" + encodeURIComponent(id);
 const tenCua = id => id === DE ? "Đề kiểm tra tổng hợp" : S.bo[id].ten;
 const CHU = ["A", "B", "C", "D", "E", "F"];
@@ -127,9 +129,8 @@ function docDangDo() {
 }
 const boDangDo = () => { try { localStorage.removeItem(KEY_DO); } catch {} };
 
-/* Bốc đề tổng hợp: gom mọi câu theo phần, trộn từng phần, rồi lần lượt rút mỗi phần một câu
-   (thứ tự phần cũng trộn mỗi vòng) cho tới khi đủ số câu. Phần nào hết câu thì các phần còn lại bù.
-   Nhờ vậy đề trải đều 5 phần (40 câu ≈ 8 câu/phần) mà câu cụ thể vẫn ngẫu nhiên hoàn toàn. */
+/* Bốc đề tổng hợp: gom mọi câu theo phần, trộn từng phần rồi rút đúng số câu ghi trong CO_CAU_DE.
+   Phần nào thiếu câu trong kho thì rút ngẫu nhiên câu còn lại của các phần khác để bù cho đủ. */
 function nganCauTheoPhan() {
   const nhom = new Map();
   for (const id of S.thuTu) S.bo[id].cau.forEach((q, i) => {
@@ -139,11 +140,13 @@ function nganCauTheoPhan() {
   });
   return nhom;
 }
-function bocDe(n = SO_CAU_DE) {
-  const ngan = [...nganCauTheoPhan().values()].map(tron), de = [];
-  while (de.length < n && ngan.some(a => a.length))
-    for (const a of tron(ngan)) { if (de.length >= n) break; if (a.length) de.push(a.pop()); }
-  return de;
+function bocDe() {
+  const de = [], du = [];
+  for (const [p, cau] of nganCauTheoPhan()) {
+    const a = tron(cau), n = CO_CAU_DE[p] || 0;
+    de.push(...a.slice(0, n)); du.push(...a.slice(n));
+  }
+  return de.concat(tron(du).slice(0, SO_CAU_DE - de.length));
 }
 function taoDe() {
   const de = bocDe();
@@ -260,7 +263,7 @@ function trangChu() {
       el("div", { class: "tao-de__chu" },
         el("div", { class: "page__ke" }, "Thi thử"),
         el("h2", { id: "td-h" }, "Đề kiểm tra tổng hợp"),
-        el("p", {}, soDe + " câu bốc ngẫu nhiên trải đều cả 5 phần, làm như đề chính thức: có đồng hồ, làm hết rồi nộp mới chấm. Mỗi lần bấm là một đề mới."),
+        el("p", {}, soDe + " câu bốc ngẫu nhiên theo cơ cấu của cả 5 phần, làm như đề chính thức: có đồng hồ, làm hết rồi nộp mới chấm. Mỗi lần bấm là một đề mới."),
         S.tongCau < SO_CAU_DE ? el("p", { class: "tao-de__luu" }, "Kho hiện mới có " + S.tongCau + " câu nên đề tạm gồm " + S.tongCau + " câu; khi thêm bộ đề, đề sẽ tự lên đủ " + SO_CAU_DE + " câu.") : null),
       el("div", { class: "btns" },
         el("button", { class: "btn pri", type: "button", on: { click: taoDe } }, "Tạo đề " + soDe + " câu"),
@@ -423,7 +426,7 @@ function trangDe() {
   const phanDs = S.deCuong.filter(m => m.cap === 0);
   const bang = el("ul", { class: "de-phan" }, phanDs.map(m => {
     const k = (nhom.get(m.ma) || []).length;
-    return el("li", { class: k ? "" : "trong" }, el("span", {}, m.ten), el("span", {}, k ? k + " câu trong kho" : "chưa có câu"));
+    return el("li", { class: k ? "" : "trong" }, el("span", {}, m.ten), el("span", {}, k ? (CO_CAU_DE[m.ma] || 0) + " câu · " + Math.round((CO_CAU_DE[m.ma] || 0) / SO_CAU_DE * 100) + "%" : "chưa có câu"));
   }));
   const dangDo = dd && dd.id === DE ? el("div", { class: "dang-do" },
     el("p", {}, "Đề đang làm dở: đã chọn " + dd.ds.filter(x => x.c !== null).length + "/" + dd.ds.length + " câu · đã làm " + mmss(dd.ms) + "."),
@@ -434,8 +437,8 @@ function trangDe() {
   show(el("div", { class: "khung" },
     el("a", { class: "back", href: "#" }, "← Trang chủ"),
     el("div", { class: "to-giay" }, el("h1", { class: "bo__ten" }, "Đề kiểm tra tổng hợp"),
-      el("p", { class: "sub" }, soDe + " câu · bốc ngẫu nhiên từ toàn bộ kho, trải đều các phần"),
-      el("p", { class: "huong-dan" }, "Mỗi lần bấm Tạo đề là một đề mới: câu được rút xen kẽ từng phần nên phần nào cũng có mặt, còn câu cụ thể, thứ tự câu và thứ tự phương án đều trộn ngẫu nhiên. Làm như Kiểm tra: có đồng hồ, làm hết rồi nộp mới chấm điểm."),
+      el("p", { class: "sub" }, soDe + " câu · bốc ngẫu nhiên từ toàn bộ kho, theo cơ cấu từng phần"),
+      el("p", { class: "huong-dan" }, "Mỗi lần bấm Tạo đề là một đề mới: số câu mỗi phần luôn đúng như bảng dưới đây, còn câu cụ thể, thứ tự câu và thứ tự phương án đều trộn ngẫu nhiên. Làm như Kiểm tra: có đồng hồ, làm hết rồi nộp mới chấm điểm."),
       S.tongCau < SO_CAU_DE ? el("p", { class: "tao-de__luu" }, "Kho hiện mới có " + S.tongCau + " câu nên đề tạm gồm " + S.tongCau + " câu.") : null,
       bang, dangDo,
       el("div", { class: "btns" },
