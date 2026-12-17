@@ -972,37 +972,11 @@
    "pa": [
     "Giảng dạy, tư vấn và hỗ trợ",
     "Nghiên cứu, giáo dục và hỗ trợ",
-    "Nghiên cứu, tư vấn và nêu gương",
-    "Giảng dạy, giáo dục và nêu gương"
+    "Giảng dạy, giáo dục và nêu gương",
+    "Nghiên cứu, tư vấn và nêu gương"
    ],
-   "dung": 3,
+   "dung": 2,
    "giaiThich": "Khoản 1 Điều 7: hoạt động nghề nghiệp có tính chuyên nghiệp, đổi mới, sáng tạo, giúp người học phát triển toàn diện phẩm chất, năng lực thông qua giảng dạy, giáo dục và nêu gương cho người học. Các phương án nhiễu thay một số ý: “Nghiên cứu” thay cho “Giảng dạy”; “tư vấn” thay cho “giáo dục”; “hỗ trợ” thay cho “nêu gương”."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Nhà giáo 2025, nội dung hoạt động nghề nghiệp của nhà giáo gồm bao nhiêu nhóm?",
-   "pa": [
-    "Bốn nhóm",
-    "Ba nhóm",
-    "Năm nhóm",
-    "Sáu nhóm"
-   ],
-   "dung": 2,
-   "giaiThich": "Khoản 2 Điều 7 gồm năm nhóm: chuẩn bị và tổ chức giảng dạy, giáo dục, đánh giá; học tập, bồi dưỡng; nghiên cứu khoa học; phục vụ cộng đồng; hoạt động chuyên môn khác."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Thông hiểu",
-   "hoi": "Theo Luật Nhà giáo 2025, những nội dung hoạt động nghề nghiệp nào được thực hiện theo năm học hoặc khóa học?",
-   "pa": [
-    "Nghiên cứu khoa học và phục vụ cộng đồng",
-    "Học tập, bồi dưỡng và nghiên cứu khoa học",
-    "Giảng dạy, giáo dục, đánh giá và học tập, bồi dưỡng",
-    "Giảng dạy, giáo dục và hoạt động chuyên môn khác"
-   ],
-   "dung": 2,
-   "giaiThich": "Khoản 3 Điều 7: hoạt động tại điểm a (chuẩn bị, tổ chức giảng dạy, giáo dục, đánh giá) và điểm b (học tập, bồi dưỡng) khoản 2 được thực hiện theo năm học hoặc khóa học."
   },
   {
    "muc": "1.1.3",
@@ -1019,68 +993,16 @@
   },
   {
    "muc": "1.1.3",
-   "mucDo": "Phủ định",
-   "hoi": "Việc nào KHÔNG thuộc những việc nhà giáo không được làm tại khoản 2 Điều 11 Luật Nhà giáo 2025?",
-   "pa": [
-    "Từ chối giảng dạy trái chuyên môn đào tạo",
-    "Gian lận kết quả tuyển sinh, đánh giá người học",
-    "Ép buộc người học nộp tiền ngoài quy định",
-    "Phân biệt đối xử giữa những người học"
-   ],
-   "dung": 0,
-   "giaiThich": "Khoản 2 Điều 11 cấm: phân biệt đối xử người học; gian lận, làm sai lệch kết quả tuyển sinh, đánh giá; ép học thêm; ép nộp tiền, hiện vật ngoài quy định; lợi dụng chức danh để vi phạm pháp luật. Không có quy định cấm \"từ chối dạy trái chuyên môn\"."
-  },
-  {
-   "muc": "1.1.3",
    "mucDo": "Nhận biết",
    "hoi": "Theo Luật Nhà giáo 2025, tổ chức, cá nhân không được đăng tải thông tin quy kết trách nhiệm nhà giáo khi nào?",
    "pa": [
-    "Khi chưa có sự đồng ý của nhà giáo liên quan",
     "Khi chưa có kết luận của cơ quan có thẩm quyền",
+    "Khi chưa có sự đồng ý của nhà giáo liên quan",
     "Khi chưa có ý kiến của hiệu trưởng nhà trường",
     "Khi chưa có kết luận của hội đồng kỷ luật"
    ],
-   "dung": 1,
-   "giaiThich": "Điểm b khoản 3 Điều 11: không được đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng III tổ chức tư vấn tâm lý, hướng nghiệp, khởi nghiệp cho ai?",
-   "pa": [
-    "Học sinh và cha mẹ học sinh của lớp được phân công",
-    "Học sinh của lớp được phân công chủ nhiệm",
-    "Học sinh toàn trường và cộng đồng địa phương",
-    "Học sinh và đồng nghiệp trong tổ chuyên môn"
-   ],
    "dung": 0,
-   "giaiThich": "Điểm d khoản 1 Điều 5 Thông tư 30/2026: tổ chức các hoạt động tư vấn tâm lý, hướng nghiệp, khởi nghiệp cho học sinh và cha mẹ học sinh của lớp được phân công."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Thông hiểu",
-   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, giáo viên THPT hạng II phải thực hiện những nhiệm vụ nào?",
-   "pa": [
-    "Chỉ các nhiệm vụ riêng được quy định cho hạng II",
-    "Nhiệm vụ của hạng I và các nhiệm vụ riêng của hạng II",
-    "Nhiệm vụ do tổ trưởng chuyên môn giao cho hạng II",
-    "Nhiệm vụ của hạng III và các nhiệm vụ riêng của hạng II"
-   ],
-   "dung": 3,
-   "giaiThich": "Khoản 2 Điều 5: giáo viên THPT hạng II thực hiện nhiệm vụ của khoản 1 (hạng III) và các nhiệm vụ riêng của hạng II. Hạng I thì thực hiện nhiệm vụ của hạng II cộng thêm nhiệm vụ riêng."
-  },
-  {
-   "muc": "1.1.3",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Thông tư 30/2026/TT-BGDĐT, hiệu trưởng được giao giáo viên làm nhiệm vụ của hạng cao hơn khi nào?",
-   "pa": [
-    "Giáo viên đủ thời gian giữ hạng",
-    "Giáo viên có chứng chỉ hạng cao hơn",
-    "Giáo viên có khả năng thực hiện",
-    "Tổ chuyên môn có văn bản đề nghị"
-   ],
-   "dung": 2,
-   "giaiThich": "Khoản 1 Điều 18 Thông tư 30/2026: hiệu trưởng có thể phân công giáo viên thực hiện nhiệm vụ của hạng cao hơn nếu giáo viên có khả năng thực hiện."
+   "giaiThich": "Điểm b khoản 3 Điều 11: không được đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền."
   }
  ]
 }

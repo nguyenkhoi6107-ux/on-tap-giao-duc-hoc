@@ -190,12 +190,12 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo Điều lệ TT 15/2026, giáo viên chủ nhiệm được dự bồi dưỡng về nội dung gì?",
    "pa": [
+    "Công tác chủ nhiệm",
     "Quản lý nhà trường",
     "Kiểm định chất lượng",
-    "Công tác Đội",
-    "Công tác chủ nhiệm"
+    "Công tác Đội"
    ],
-   "dung": 3,
+   "dung": 0,
    "giaiThich": "Điểm b khoản 3 Điều 26: được dự các lớp bồi dưỡng, hội nghị chuyên đề về công tác chủ nhiệm."
   },
   {
@@ -203,12 +203,12 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo Điều lệ TT 15/2026, giáo viên chủ nhiệm được hưởng chế độ nào về giờ dạy?",
    "pa": [
-    "Được giảm định mức tiết dạy",
     "Được quy đổi thành tiết dạy thêm",
     "Được miễn dự giờ đồng nghiệp",
-    "Được miễn sinh hoạt chuyên môn"
+    "Được miễn sinh hoạt chuyên môn",
+    "Được giảm định mức tiết dạy"
    ],
-   "dung": 0,
+   "dung": 3,
    "giaiThich": "Điểm b khoản 3 Điều 26: giáo viên chủ nhiệm được giảm định mức tiết dạy theo quy định."
   },
   {
@@ -216,12 +216,12 @@
    "mucDo": "Nhận biết",
    "hoi": "Điền vào chỗ trống theo Điều lệ TT 15/2026: \"Lớp trưởng, lớp phó do (1)…… bầu vào (2)……\"",
    "pa": [
-    "(1) học sinh trong lớp; (2) cuối năm học trước",
     "(1) học sinh trong lớp; (2) đầu năm học",
+    "(1) học sinh trong lớp; (2) cuối năm học trước",
     "(1) giáo viên chủ nhiệm; (2) đầu năm học",
     "(1) giáo viên chủ nhiệm; (2) cuối năm học trước"
    ],
-   "dung": 1,
+   "dung": 0,
    "giaiThich": "Điều 16: lớp trưởng, lớp phó do học sinh bầu vào đầu năm học (học sinh ứng cử hoặc giáo viên chủ nhiệm giới thiệu). Giáo viên chủ nhiệm chỉ giới thiệu, không bầu."
   }
  ]

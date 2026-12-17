@@ -35,25 +35,12 @@
    "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, kế hoạch tổ chức Hoạt động trải nghiệm, hướng nghiệp được xây dựng theo đơn vị nào?",
    "pa": [
     "Theo từng mạch nội dung",
+    "Theo từng chủ đề",
     "Theo từng tuần học",
-    "Theo từng tiết học",
-    "Theo từng chủ đề"
-   ],
-   "dung": 3,
-   "giaiThich": "Công văn 5636: kế hoạch tổ chức thực hiện hoạt động trải nghiệm, hướng nghiệp được xây dựng theo từng chủ đề."
-  },
-  {
-   "muc": "5.6.5",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, mỗi chủ đề trải nghiệm gồm bao nhiêu nội dung hoạt động?",
-   "pa": [
-    "Hai nội dung hoạt động",
-    "Ba nội dung hoạt động",
-    "Năm nội dung hoạt động",
-    "Bốn nội dung hoạt động"
+    "Theo từng tiết học"
    ],
    "dung": 1,
-   "giaiThich": "Mỗi chủ đề gồm ba nội dung: tìm hiểu nội dung, phương pháp, hình thức trải nghiệm; thực hành trải nghiệm; thảo luận, báo cáo, đánh giá kết quả."
+   "giaiThich": "Công văn 5636: kế hoạch tổ chức thực hiện hoạt động trải nghiệm, hướng nghiệp được xây dựng theo từng chủ đề."
   },
   {
    "muc": "5.6.5",
@@ -67,45 +54,6 @@
    ],
    "dung": 3,
    "giaiThich": "Ba nội dung: tìm hiểu nội dung, phương pháp, hình thức trải nghiệm → thực hành trải nghiệm → thảo luận, báo cáo, đánh giá kết quả. \"Khởi động\" thay cho \"tìm hiểu\", \"khám phá kiến thức\" thay cho \"thực hành trải nghiệm\", \"tổng kết, vận dụng, mở rộng\" thay cho \"thảo luận, báo cáo, đánh giá\"."
-  },
-  {
-   "muc": "5.6.5",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, nội dung \"thực hành trải nghiệm\" được tổ chức ở đâu?",
-   "pa": [
-    "Trong hoặc ngoài lớp, trong hoặc ngoài nhà trường",
-    "Trong lớp học, dùng sách giáo khoa và học liệu",
-    "Trong hoặc ngoài lớp, trong khuôn viên nhà trường",
-    "Ngoài nhà trường, tại cơ sở sản xuất, làng nghề"
-   ],
-   "dung": 0,
-   "giaiThich": "Thực hành trải nghiệm có thể tổ chức trong hoặc ngoài lớp, trong hoặc ngoài nhà trường, theo cá nhân hoặc nhóm. Nội dung tìm hiểu thường tổ chức trong lớp; thảo luận, báo cáo tổ chức trong lớp hoặc ngoài lớp nhưng trong khuôn viên trường."
-  },
-  {
-   "muc": "5.6.5",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, nội dung \"thảo luận, báo cáo, đánh giá kết quả\" được tổ chức ở đâu?",
-   "pa": [
-    "Chỉ trong lớp, giữa các nhóm nhỏ của lớp",
-    "Ngoài nhà trường, cùng cha mẹ học sinh",
-    "Trong lớp hoặc ngoài lớp, trong khuôn viên nhà trường",
-    "Trong hoặc ngoài lớp, trong hoặc ngoài nhà trường"
-   ],
-   "dung": 2,
-   "giaiThich": "Thảo luận, báo cáo, đánh giá tổ chức trong lớp (chia sẻ giữa các nhóm) hoặc ngoài lớp (chia sẻ với lớp khác) trong khuôn viên nhà trường; học sinh trình bày sản phẩm và tự đánh giá."
-  },
-  {
-   "muc": "5.6.5",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Công văn 5636/BGDĐT-GDTrH, sản phẩm cần đạt của nội dung \"tìm hiểu\" trong chủ đề trải nghiệm là gì?",
-   "pa": [
-    "Học sinh trình bày được sản phẩm và tự đánh giá kết quả",
-    "Học sinh xác định được nội dung, hình thức, phương pháp và chuẩn bị",
-    "Học sinh hoàn thành phiếu học tập và bài kiểm tra ngắn",
-    "Học sinh điều chỉnh hiểu biết, kĩ năng, thái độ và vận dụng thực tế"
-   ],
-   "dung": 1,
-   "giaiThich": "Nội dung tìm hiểu: học sinh xác định được nội dung, hình thức, phương pháp trải nghiệm và việc chuẩn bị. \"Điều chỉnh hiểu biết, kĩ năng, thái độ\" là sản phẩm của thực hành trải nghiệm; \"trình bày sản phẩm, tự đánh giá\" là của thảo luận, báo cáo, đánh giá."
   }
  ]
 }

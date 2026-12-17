@@ -411,65 +411,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), những hình thức nào thuộc hoạt động giáo dục?",
    "pa": [
+    "Thực hành, dự án học tập, câu lạc bộ",
     "Thi đua khen thưởng, dự án học tập, sinh hoạt chuyên môn",
     "Thi đua khen thưởng, hội thi học sinh giỏi, câu lạc bộ",
-    "Thực hành, dự án học tập, câu lạc bộ",
     "Thực hành, hội thi học sinh giỏi, sinh hoạt chuyên môn"
    ],
-   "dung": 2,
-   "giaiThich": "Điều 19 liệt kê các hình thức: học lí thuyết, bài tập, thực hành, thí nghiệm, dự án học tập, tham quan, trải nghiệm, tự nghiên cứu, đọc sách, sinh hoạt tập thể, câu lạc bộ, phục vụ cộng đồng. \"Thi đua khen thưởng\" thay cho \"thực hành\", \"hội thi học sinh giỏi\" thay cho \"dự án học tập\", \"sinh hoạt chuyên môn\" (hoạt động của tổ chuyên môn) thay cho \"câu lạc bộ\"."
-  },
-  {
-   "muc": "3.1.1",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), trong hoạt động giáo dục học sinh có thể làm việc theo những cách nào?",
-   "pa": [
-    "Độc lập, theo nhóm hoặc cả lớp",
-    "Độc lập, theo cặp hoặc cả lớp",
-    "Theo cặp, theo nhóm hoặc theo khối",
-    "Độc lập, theo nhóm hoặc theo khối"
-   ],
    "dung": 0,
-   "giaiThich": "Điều 19: học sinh làm việc độc lập, theo nhóm hoặc cả lớp. \"Theo cặp\" thay cho \"độc lập\", \"theo khối\" thay cho \"cả lớp\"."
-  },
-  {
-   "muc": "3.1.1",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), học sinh trường dạy 2 buổi/ngày được vui chơi, hoạt động ngoài trời bao lâu?",
-   "pa": [
-    "02 giờ mỗi ngày",
-    "01 giờ mỗi tuần",
-    "01 giờ mỗi ngày",
-    "30 phút mỗi ngày"
-   ],
-   "dung": 2,
-   "giaiThich": "Khoản 3 Điều 17: trường dạy học 2 buổi/ngày bố trí để học sinh được vui chơi, tham gia hoạt động ngoài trời 01 giờ/ngày."
+   "giaiThich": "Điều 19 liệt kê các hình thức: học lí thuyết, bài tập, thực hành, thí nghiệm, dự án học tập, tham quan, trải nghiệm, tự nghiên cứu, đọc sách, sinh hoạt tập thể, câu lạc bộ, phục vụ cộng đồng. \"Thi đua khen thưởng\" thay cho \"thực hành\", \"hội thi học sinh giỏi\" thay cho \"dự án học tập\", \"sinh hoạt chuyên môn\" (hoạt động của tổ chuyên môn) thay cho \"câu lạc bộ\"."
   },
   {
    "muc": "3.1.1",
    "mucDo": "Nhận biết",
    "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), chuyển đổi số và ứng dụng trí tuệ nhân tạo trong nhà trường phải theo hướng nào?",
    "pa": [
-    "An toàn, hiệu quả, có kiểm soát",
     "Linh hoạt, hiệu quả, có kiểm soát",
     "An toàn, hiệu quả, có chọn lọc",
+    "An toàn, hiệu quả, có kiểm soát",
     "Linh hoạt, sáng tạo, có chọn lọc"
    ],
-   "dung": 0,
+   "dung": 2,
    "giaiThich": "Khoản 5 Điều 17: chuyển đổi số, ứng dụng trí tuệ nhân tạo theo hướng an toàn, hiệu quả, có kiểm soát. \"Linh hoạt\" thay cho \"an toàn\", \"có chọn lọc\" thay cho \"có kiểm soát\"."
-  },
-  {
-   "muc": "3.1.1",
-   "mucDo": "Nhận biết",
-   "hoi": "Theo Điều lệ trường phổ thông (TT 15/2026), học sinh khuyết tật học hòa nhập được áp dụng loại kế hoạch giáo dục nào?",
-   "pa": [
-    "Kế hoạch giáo dục của trường chuyên biệt",
-    "Kế hoạch giáo dục linh hoạt",
-    "Kế hoạch giáo dục chung của lớp",
-    "Kế hoạch giáo dục rút gọn"
-   ],
-   "dung": 1,
-   "giaiThich": "Khoản 4 Điều 17: học sinh khuyết tật học hòa nhập được áp dụng kế hoạch giáo dục linh hoạt (cùng với hồ sơ giáo dục học sinh khuyết tật mà nhà trường lưu theo Điều 21)."
   }
  ]
 }
