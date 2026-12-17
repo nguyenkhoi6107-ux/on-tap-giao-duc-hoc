@@ -21,26 +21,26 @@
    "mucDo": "Nhận biết",
    "hoi": "Quy chế đánh giá, xếp loại học sinh tiểu học được quy định theo văn bản nào?",
    "pa": [
-    "Thông tư số 27/2021/TT-BGDĐT",
-    "Thông tư số 22/2022/TT-BGDĐT",
+    "Thông tư số 27/2020/TT-BGDĐT",
+    "Thông tư số 22/2021/TT-BGDĐT",
     "Thông tư số 20/2018/TT-BGDĐT",
-    "Thông tư số 27/2020/TT-BGDĐT"
+    "Thông tư số 27/2021/TT-BGDĐT"
    ],
    "dung": 0,
-   "giaiThich": "Học sinh tiểu học theo Thông tư số 27/2021/TT-BGDĐT; học sinh trung học theo Thông tư số 22/2022/TT-BGDĐT; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
+   "giaiThich": "Học sinh tiểu học được đánh giá, xếp loại theo Thông tư số 27/2020/TT-BGDĐT. \"27/2021\" là số in sai trong sách (trang 105), đúng là 27/2020. Thông tư 22/2021/TT-BGDĐT dành cho học sinh trung học; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
   },
   {
    "muc": "3.2.4",
    "mucDo": "Nhận biết",
    "hoi": "Quy chế đánh giá, xếp loại học sinh trung học được quy định theo văn bản nào?",
    "pa": [
-    "Thông tư số 27/2021/TT-BGDĐT",
+    "Thông tư số 27/2020/TT-BGDĐT",
     "Thông tư số 20/2018/TT-BGDĐT",
-    "Thông tư số 22/2022/TT-BGDĐT",
-    "Thông tư số 22/2021/TT-BGDĐT"
+    "Thông tư số 22/2021/TT-BGDĐT",
+    "Thông tư số 22/2022/TT-BGDĐT"
    ],
    "dung": 2,
-   "giaiThich": "Học sinh trung học theo Thông tư số 22/2022/TT-BGDĐT."
+   "giaiThich": "Học sinh trung học được đánh giá, xếp loại theo Thông tư số 22/2021/TT-BGDĐT. \"22/2022\" là số in sai trong sách (trang 105), đúng là 22/2021. Thông tư 27/2020/TT-BGDĐT dành cho học sinh tiểu học; Thông tư 20/2018/TT-BGDĐT là Chuẩn nghề nghiệp giáo viên."
   },
   {
    "muc": "3.2.4",
