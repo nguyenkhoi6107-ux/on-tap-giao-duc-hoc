@@ -6,15 +6,236 @@
   {
    "muc": "4.2.7",
    "mucDo": "Nhận biết",
-   "hoi": "Theo điều 20 Thông tư 27/2020/TT-BGDĐT, giáo viên chủ nhiệm đối với học sinh cần thực hiện công việc nào?",
+   "hoi": "Theo Điều 20 Thông tư 22/2021/TT-BGDĐT, GVCN đánh giá kết quả rèn luyện của học sinh vào thời điểm nào?",
    "pa": [
-    "Đánh giá kết quả rèn luyện trên giấy",
-    "Đánh giá kết quả rèn luyện từng học kỳ và cả năm học",
-    "Đánh giá kết quả rèn luyện theo quyết định của tổ bộ môn",
-    "Đánh giá kết quả rèn luyện mỗi ngày"
+    "Đánh giá kết quả rèn luyện từng tháng và cả năm học",
+    "Đánh giá kết quả rèn luyện từng học kì và cả năm học",
+    "Đánh giá kết quả rèn luyện giữa kì và cuối kì",
+    "Đánh giá kết quả rèn luyện từng học kì theo đề nghị của GV môn học"
    ],
    "dung": 1,
-   "giaiThich": "Theo đề ôn, giáo viên chủ nhiệm đánh giá kết quả rèn luyện theo từng học kỳ và cả năm học."
+   "giaiThich": "Điểm c, Điều 20 Thông tư 22/2021/TT-BGDĐT (đánh giá HS THCS và THPT): GVCN đánh giá kết quả rèn luyện từng học kì và cả năm học của HS. \"Từng tháng\", \"giữa kì và cuối kì\" sai thời điểm; GVCN tự đánh giá rèn luyện chứ không theo đề nghị của GV môn học. Lưu ý: Điều 20 thuộc Thông tư 22/2021, không phải Thông tư 27/2020 (Thông tư 27/2020 là Điều 16, cấp tiểu học)."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Trách nhiệm của GV chủ nhiệm lớp trong đánh giá kết quả giáo dục học sinh được quy định trong văn bản nào?",
+   "pa": [
+    "Quy chế đánh giá HS các cấp học phổ thông",
+    "Điều lệ trường phổ thông các cấp học",
+    "Chuẩn nghề nghiệp giáo viên cơ sở giáo dục phổ thông",
+    "Chương trình giáo dục phổ thông tổng thể"
+   ],
+   "dung": 0,
+   "giaiThich": "Tài liệu nêu: đánh giá kết quả giáo dục toàn diện HS là một trong những nội dung quan trọng của GVCN lớp, đã được quy định trong Quy chế đánh giá HS các cấp học phổ thông, trong đó xác định trách nhiệm của GVCN. Điều lệ trường quy định nhiệm vụ chung của GVCN (mục 4.1.2); Chuẩn nghề nghiệp thuộc mục 1.2.2; Chương trình GDPT không phải nguồn tài liệu nêu."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Trách nhiệm của GVCN trong đánh giá học sinh tiểu học được quy định tại đâu?",
+   "pa": [
+    "Điều 20, Thông tư 27/2020/TT-BGDĐT",
+    "Điều 16, Thông tư 27/2020/TT-BGDĐT",
+    "Điều 16, Thông tư 22/2021/TT-BGDĐT",
+    "Điều 20, Thông tư 22/2021/TT-BGDĐT"
+   ],
+   "dung": 1,
+   "giaiThich": "Điều 16, Thông tư 27/2020/TT-BGDĐT là văn bản về đánh giá HS tiểu học. Điều 20, Thông tư 22/2021/TT-BGDĐT là văn bản về đánh giá HS THCS và THPT. Hai phương án còn lại ghép sai số điều với số thông tư."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Thông tư 22/2021/TT-BGDĐT quy định về đánh giá học sinh ở cấp học nào?",
+   "pa": [
+    "Tiểu học và trung học cơ sở",
+    "Tiểu học, trung học cơ sở và trung học phổ thông",
+    "Trung học cơ sở và trung học phổ thông",
+    "Trung học phổ thông"
+   ],
+   "dung": 2,
+   "giaiThich": "Tài liệu ghi: Điều 20, Thông tư 22/2021/TT-BGDĐT về đánh giá HS THCS và THPT. Đánh giá HS tiểu học thuộc Thông tư 27/2020/TT-BGDĐT."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều 16 Thông tư 27/2020: \"GVCN chịu trách nhiệm (1)…… kết quả giáo dục học sinh trong lớp; hoàn thành (2)…… theo quy định.\"",
+   "pa": [
+    "(1) đánh giá, tổng hợp; (2) Học bạ học sinh",
+    "(1) xác nhận, sửa chữa; (2) hồ sơ đánh giá học sinh",
+    "(1) xác nhận, sửa chữa; (2) Học bạ học sinh",
+    "(1) đánh giá, tổng hợp; (2) hồ sơ đánh giá học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm a, Điều 16 Thông tư 27/2020 (tiểu học): chịu trách nhiệm đánh giá, tổng hợp kết quả giáo dục HS trong lớp; hoàn thành hồ sơ đánh giá HS theo quy định. \"Xác nhận, sửa chữa\" lấy từ điểm b Điều 20 Thông tư 22/2021 (xác nhận việc sửa chữa điểm); \"Học bạ học sinh\" là hồ sơ ghi kết quả ở Điều 20 Thông tư 22/2021."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Quy định GVCN \"nghiệm thu, bàn giao kết quả giáo dục học sinh cho lớp học sau\" thuộc văn bản nào?",
+   "pa": [
+    "Điều 16, Thông tư 27/2020/TT-BGDĐT",
+    "Điều 20, Thông tư 27/2020/TT-BGDĐT",
+    "Điều 16, Thông tư 22/2021/TT-BGDĐT",
+    "Điều 20, Thông tư 22/2021/TT-BGDĐT"
+   ],
+   "dung": 0,
+   "giaiThich": "Nghiệm thu, bàn giao kết quả giáo dục HS cho lớp học sau nằm ở điểm a, Điều 16 Thông tư 27/2020/TT-BGDĐT (tiểu học). Điều 20 Thông tư 22/2021 (THCS, THPT) không có ý này. Hai phương án còn lại ghép sai số điều với số thông tư."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều 16 Thông tư 27/2020: \"Thông báo riêng cho cha mẹ học sinh về kết quả đánh giá (1)……, rèn luyện và đánh giá (2)…… của mỗi học sinh.\"",
+   "pa": [
+    "(1) quá trình học tập; (2) phẩm chất, năng lực",
+    "(1) quá trình học tập; (2) kết quả giáo dục",
+    "(1) định kì học tập; (2) kết quả giáo dục",
+    "(1) định kì học tập; (2) phẩm chất, năng lực"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm b, Điều 16 Thông tư 27/2020: thông báo riêng cho cha mẹ HS về kết quả đánh giá quá trình học tập, rèn luyện và đánh giá kết quả giáo dục của mỗi HS. \"Định kì học tập\" thay cho \"quá trình học tập\"; \"phẩm chất, năng lực\" thay cho \"kết quả giáo dục\"."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 16 Thông tư 27/2020, GVCN hướng dẫn học sinh tiểu học làm gì trong đánh giá?",
+   "pa": [
+    "Tự nhận xét trong quá trình rèn luyện và học tập",
+    "Tự nhận xét và tham gia bình bầu khen thưởng",
+    "Tự nhận xét và tham gia nhận xét bạn, nhóm bạn",
+    "Tự đánh giá kết quả học tập, rèn luyện của bản thân"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm c, Điều 16 Thông tư 27/2020: hướng dẫn HS tự nhận xét và tham gia nhận xét bạn, nhóm bạn. \"Tự nhận xét trong quá trình rèn luyện và học tập\" là cách ghi ở điểm d Điều 20 Thông tư 22/2021 (THCS, THPT); \"bình bầu khen thưởng\" là nhiệm vụ trong Điều lệ trường (mục 4.1.2); \"tự đánh giá kết quả của bản thân\" không phải câu chữ của Thông tư."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều 16 Thông tư 27/2020: \"Tuyên truyền cho cha mẹ HS về (1)……; phối hợp và hướng dẫn cha mẹ HS (2)……\"",
+   "pa": [
+    "(1) nội dung và cách thức đánh giá; (2) tham gia vào quá trình đánh giá",
+    "(1) nội dung và cách thức đánh giá; (2) giám sát kết quả đánh giá",
+    "(1) quá trình, kết quả rèn luyện; (2) tham gia vào quá trình đánh giá",
+    "(1) quá trình, kết quả rèn luyện; (2) giám sát kết quả đánh giá"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm c, Điều 16 Thông tư 27/2020: tuyên truyền cho cha mẹ HS về nội dung và cách thức đánh giá theo Quy định; phối hợp và hướng dẫn cha mẹ HS tham gia vào quá trình đánh giá. \"Quá trình, kết quả rèn luyện\" là nội dung thông báo riêng cho cha mẹ HS ở điểm e Điều 20 Thông tư 22/2021; \"giám sát kết quả đánh giá\" thay cho \"tham gia vào quá trình đánh giá\"."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Quy định GVCN \"thông báo riêng cho cha mẹ học sinh về quá trình, kết quả rèn luyện và học tập của học sinh\" thuộc văn bản nào?",
+   "pa": [
+    "Điều 16, Thông tư 27/2020/TT-BGDĐT",
+    "Điều 20, Thông tư 27/2020/TT-BGDĐT",
+    "Điều 16, Thông tư 22/2021/TT-BGDĐT",
+    "Điều 20, Thông tư 22/2021/TT-BGDĐT"
+   ],
+   "dung": 3,
+   "giaiThich": "Đây là điểm e, Điều 20 Thông tư 22/2021/TT-BGDĐT (THCS, THPT). Điều 16 Thông tư 27/2020 (tiểu học) cũng có thông báo riêng cho cha mẹ HS nhưng nội dung là \"kết quả đánh giá quá trình học tập, rèn luyện và đánh giá kết quả giáo dục\". Hai phương án còn lại ghép sai số điều với số thông tư."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 20 Thông tư 22/2021, GVCN giúp ai quản lí việc đánh giá học sinh của lớp học?",
+   "pa": [
+    "Phó Hiệu trưởng",
+    "Hiệu trưởng",
+    "Tổ trưởng chuyên môn",
+    "Hội đồng trường"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm a, Điều 20 Thông tư 22/2021: giúp Hiệu trưởng quản lí việc đánh giá HS của lớp học theo quy định của Thông tư. Các phương án khác không có trong quy định."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều 20 Thông tư 22/2021: \"Xác nhận việc sửa chữa (1)……, sửa chữa mức đánh giá của (2)……\"",
+   "pa": [
+    "(1) điểm; (2) tổ chuyên môn",
+    "(1) học bạ; (2) giáo viên môn học",
+    "(1) điểm; (2) giáo viên môn học",
+    "(1) học bạ; (2) tổ chuyên môn"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm b, Điều 20 Thông tư 22/2021: xác nhận việc sửa chữa điểm, sửa chữa mức đánh giá của giáo viên môn học. \"Học bạ\" thay cho \"điểm\"; \"tổ chuyên môn\" thay cho \"giáo viên môn học\"."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 20 Thông tư 22/2021, GVCN tổng hợp kết quả rèn luyện và học tập của học sinh từng học kì, cả năm học vào hồ sơ nào?",
+   "pa": [
+    "Sổ theo dõi và đánh giá học sinh (theo lớp học), Sổ gọi tên và ghi điểm",
+    "Sổ chủ nhiệm, Học bạ học sinh",
+    "Sổ chủ nhiệm, Sổ gọi tên và ghi điểm",
+    "Sổ theo dõi và đánh giá học sinh (theo lớp học), Học bạ học sinh"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm b, Điều 20 Thông tư 22/2021: tổng hợp kết quả rèn luyện và học tập của HS từng học kì, cả năm học trong Sổ theo dõi và đánh giá HS (theo lớp học), Học bạ HS. \"Sổ chủ nhiệm\" là hồ sơ của GVCN theo Điều lệ trường (mục 4.1.2); \"Sổ gọi tên và ghi điểm\" không có trong quy định này."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 20 Thông tư 22/2021, GVCN lập danh sách học sinh thuộc những diện nào?",
+   "pa": [
+    "Được lên lớp; đánh giá lại các môn học, rèn luyện trong kì nghỉ hè; không được lên lớp; được khen thưởng",
+    "Được lên lớp; đánh giá lại các môn học, rèn luyện trong kì nghỉ hè; không được lên lớp; bị kỉ luật",
+    "Được lên lớp; thi lại các môn học trong kì nghỉ hè; không được lên lớp; được khen thưởng",
+    "Được lên lớp; thi lại các môn học trong kì nghỉ hè; không được lên lớp; bị kỉ luật"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm c, Điều 20 Thông tư 22/2021: lập danh sách HS được lên lớp, đánh giá lại các môn học, rèn luyện trong kì nghỉ hè, không được lên lớp, được khen thưởng. \"Thi lại các môn học\" thay cho \"đánh giá lại các môn học, rèn luyện\"; \"bị kỉ luật\" thay cho \"được khen thưởng\"."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều 20 Thông tư 22/2021, GVCN ghi kết quả của mỗi HS: \"…được công nhận (1)…… hoặc không được công nhận; (2)……\"",
+   "pa": [
+    "(1) hoàn thành chương trình THCS, THPT; (2) kỉ luật",
+    "(1) hoàn thành chương trình THCS, THPT; (2) khen thưởng",
+    "(1) tốt nghiệp THCS, THPT; (2) khen thưởng",
+    "(1) tốt nghiệp THCS, THPT; (2) kỉ luật"
+   ],
+   "dung": 1,
+   "giaiThich": "Điểm d, Điều 20 Thông tư 22/2021: ghi hoặc nhập kết quả được lên lớp hoặc không được lên lớp; được công nhận hoàn thành chương trình THCS, chương trình THPT hoặc không được công nhận; khen thưởng. \"Tốt nghiệp\" thay cho \"hoàn thành chương trình\"; \"kỉ luật\" thay cho \"khen thưởng\"."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 20 Thông tư 22/2021, GVCN hướng dẫn học sinh tự nhận xét khi nào?",
+   "pa": [
+    "Vào cuối mỗi học kì và cả năm học",
+    "Khi tham gia nhận xét bạn, nhóm bạn",
+    "Trong quá trình rèn luyện và học tập",
+    "Trong các buổi sinh hoạt lớp hằng tuần"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm d, Điều 20 Thông tư 22/2021: hướng dẫn HS tự nhận xét trong quá trình rèn luyện và học tập. \"Tham gia nhận xét bạn, nhóm bạn\" là cách ghi ở Điều 16 Thông tư 27/2020 (tiểu học); \"cuối mỗi học kì và cả năm học\" là thời điểm GVCN đánh giá rèn luyện; \"sinh hoạt lớp hằng tuần\" không có trong quy định."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Điều 20 Thông tư 22/2021, GVCN phối hợp với những lực lượng nào để giáo dục học sinh?",
+   "pa": [
+    "Giáo viên môn học, Hội Liên hiệp Phụ nữ, Đoàn Thanh niên, Hội đồng trường",
+    "Tổ chuyên môn, Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên, Hội đồng trường",
+    "Tổ chuyên môn, Hội Liên hiệp Phụ nữ, Đoàn Thanh niên, Ban Đại diện cha mẹ HS lớp",
+    "Giáo viên môn học, Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên, Ban Đại diện cha mẹ HS lớp"
+   ],
+   "dung": 3,
+   "giaiThich": "Điểm d, Điều 20 Thông tư 22/2021: phối hợp với giáo viên môn học, Đội Thiếu niên Tiền phong Hồ Chí Minh, Đoàn Thanh niên Cộng sản Hồ Chí Minh, Ban Đại diện cha mẹ HS lớp và các cơ quan, tổ chức, cá nhân có liên quan. \"Tổ chuyên môn\" thay cho \"giáo viên môn học\"; \"Hội Liên hiệp Phụ nữ\" thay cho \"Đội Thiếu niên Tiền phong\"; \"Hội đồng trường\" thay cho \"Ban Đại diện cha mẹ HS lớp\"."
+  },
+  {
+   "muc": "4.2.7",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Điều 20 Thông tư 22/2021: \"Phối hợp với… các cơ quan, tổ chức, cá nhân có liên quan để (1)…… và tiếp nhận (2)…… về quá trình rèn luyện và học tập của HS.\"",
+   "pa": [
+    "(1) giáo dục học sinh; (2) thông tin phản hồi",
+    "(1) giáo dục học sinh; (2) ý kiến đề xuất",
+    "(1) đánh giá học sinh; (2) thông tin phản hồi",
+    "(1) đánh giá học sinh; (2) ý kiến đề xuất"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm d, Điều 20 Thông tư 22/2021: phối hợp… để giáo dục HS và tiếp nhận thông tin phản hồi về quá trình rèn luyện và học tập của HS. \"Đánh giá học sinh\" thay cho \"giáo dục học sinh\"; \"ý kiến đề xuất\" thay cho \"thông tin phản hồi\"."
   }
  ]
 }
