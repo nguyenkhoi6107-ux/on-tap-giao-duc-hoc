@@ -1,7 +1,7 @@
 {
  "id": "2-3-1_muc-dich-gd-binh-dien-xa-hoi",
  "ten": "Mục đích giáo dục (1): khái niệm, ý nghĩa, mục đích trên bình diện xã hội",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "2.3.1",
@@ -643,15 +643,15 @@
   {
    "muc": "2.3.1",
    "mucDo": "Nhận biết",
-   "hoi": "Theo Luật Giáo dục 2019, điều kiện và độ tuổi vào học lớp mười là gì?",
+   "hoi": "Theo Luật Giáo dục (sửa đổi, bổ sung năm 2025), điều kiện và độ tuổi vào lớp mười là gì?",
    "pa": [
-    "Hoàn thành chương trình THCS; 15 tuổi",
-    "Có bằng tốt nghiệp THCS; 16 tuổi",
     "Có bằng tốt nghiệp THCS; 15 tuổi",
-    "Hoàn thành chương trình THCS; 14 tuổi"
+    "Có bằng tốt nghiệp THCS; 16 tuổi",
+    "Hoàn thành chương trình THCS hoặc tương đương; 16 tuổi",
+    "Hoàn thành chương trình THCS hoặc tương đương; 15 tuổi"
    ],
-   "dung": 2,
-   "giaiThich": "Luật Giáo dục 2019: học sinh vào lớp mười phải có bằng tốt nghiệp THCS; tuổi vào lớp mười là 15 tuổi. “Hoàn thành chương trình” là điều kiện vào lớp sáu (hoàn thành chương trình tiểu học)."
+   "dung": 3,
+   "giaiThich": "Điểm c khoản 1 Điều 28 được Luật 123/2025/QH15 sửa: học sinh vào lớp mười phải hoàn thành chương trình THCS hoặc tương đương, tuổi vào lớp mười là 15 tuổi. \"Có bằng tốt nghiệp THCS\" là quy định cũ của Luật Giáo dục 2019; \"16 tuổi\" thay cho \"15 tuổi\"."
   },
   {
    "muc": "2.3.1",
@@ -860,6 +860,396 @@
    ],
    "dung": 2,
    "giaiThich": "Tài liệu: mục đích giáo dục là mô hình nhân cách của cá nhân người được giáo dục đáp ứng yêu cầu của xã hội trong một giai đoạn lịch sử cụ thể."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục (sửa đổi, bổ sung năm 2025), giáo dục bắt buộc gồm những cấp học nào?",
+   "pa": [
+    "Chỉ giáo dục tiểu học",
+    "Mầm non 5 tuổi và tiểu học",
+    "Tiểu học, THCS và THPT",
+    "Tiểu học và trung học cơ sở"
+   ],
+   "dung": 3,
+   "giaiThich": "Khoản 1 Điều 14 được Luật 123/2025/QH15 sửa: giáo dục tiểu học và giáo dục trung học cơ sở là giáo dục bắt buộc. Luật Giáo dục 2019 trước đây chỉ quy định giáo dục tiểu học là bắt buộc."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục (sửa đổi, bổ sung năm 2025), Nhà nước phổ cập giáo dục mầm non cho trẻ em độ tuổi nào?",
+   "pa": [
+    "Từ 03 tuổi đến 05 tuổi",
+    "Trẻ em 05 tuổi",
+    "Từ 03 tuổi đến 06 tuổi",
+    "Từ 04 tuổi đến 06 tuổi"
+   ],
+   "dung": 2,
+   "giaiThich": "Khoản 1 Điều 14 (sửa đổi): Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ em từ 03 tuổi đến 06 tuổi. \"Từ 3 đến 5 tuổi\" là mốc mục tiêu đến năm 2030 của Nghị quyết 71-NQ/TW; \"trẻ em 05 tuổi\" là quy định cũ."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Luật 123/2025/QH15 sửa đổi, bổ sung Luật Giáo dục có hiệu lực chung từ ngày nào?",
+   "pa": [
+    "01/01/2026",
+    "10/5/2026",
+    "01/7/2026",
+    "07/9/2026"
+   ],
+   "dung": 0,
+   "giaiThich": "Luật 123/2025/QH15 (thông qua 10/12/2025) có hiệu lực từ 01/01/2026, trừ một số nội dung từ 01/7/2026. 10/5/2026 là ngày Điều lệ trường (TT 15/2026) có hiệu lực; 07/9/2026 là ngày Khung cơ cấu hệ thống giáo dục quốc dân mới có hiệu lực."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục (sửa đổi, bổ sung năm 2025), giáo dục nghề nghiệp gồm những trình độ nào?",
+   "pa": [
+    "Dạy nghề, trung học chuyên nghiệp, trung cấp, cao đẳng",
+    "Sơ cấp, trung học chuyên nghiệp, trung cấp, đại học",
+    "Sơ cấp, trung học nghề, trung cấp, cao đẳng",
+    "Dạy nghề, trung học nghề, trung cấp, đại học"
+   ],
+   "dung": 2,
+   "giaiThich": "Điểm c khoản 2 Điều 6 (sửa đổi): giáo dục nghề nghiệp gồm sơ cấp, trung học nghề, trung cấp, cao đẳng và các chương trình đào tạo nghề khác. \"Dạy nghề\" thay cho \"sơ cấp\", \"trung học chuyên nghiệp\" thay cho \"trung học nghề\", \"đại học\" thay cho \"cao đẳng\" (đại học thuộc giáo dục đại học)."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Luật Giáo dục (sửa đổi, bổ sung năm 2025), giáo dục đại học gồm những gì?",
+   "pa": [
+    "Đại học và sau đại học",
+    "Cao đẳng và đại học",
+    "Cao đẳng, đại học và sau đại học",
+    "Đại học và đào tạo nghề trình độ cao"
+   ],
+   "dung": 0,
+   "giaiThich": "Điểm d khoản 2 Điều 6 (sửa đổi): giáo dục đại học gồm đại học và sau đại học. Cao đẳng thuộc giáo dục nghề nghiệp."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Khung cơ cấu hệ thống giáo dục quốc dân hiện hành được quy định tại văn bản nào?",
+   "pa": [
+    "Quyết định 39/2026/QĐ-TTg",
+    "Luật 123/2025/QH15",
+    "Quyết định 1981/QĐ-TTg",
+    "Quyết định 38/2026/QĐ-TTg"
+   ],
+   "dung": 3,
+   "giaiThich": "Quyết định 38/2026/QĐ-TTg ngày 23/7/2026 quy định Khung cơ cấu hệ thống giáo dục quốc dân, thay Quyết định 1981/QĐ-TTg năm 2016. Quyết định 39/2026/QĐ-TTg cùng ngày quy định Khung trình độ quốc gia Việt Nam."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Quyết định 38/2026/QĐ-TTg về Khung cơ cấu hệ thống giáo dục quốc dân có hiệu lực từ ngày nào?",
+   "pa": [
+    "01/9/2026",
+    "23/7/2026",
+    "01/01/2027",
+    "07/9/2026"
+   ],
+   "dung": 3,
+   "giaiThich": "Quyết định có hiệu lực từ 07/9/2026; 23/7/2026 là ngày ký. 01/01/2027 là mốc chuyển tiếp: chương trình cũ tiếp tục áp dụng cho các khóa tuyển sinh trước ngày này."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, Khung cơ cấu hệ thống giáo dục quốc dân gồm những hình thức giáo dục nào?",
+   "pa": [
+    "Giáo dục chính quy và giáo dục nghề nghiệp",
+    "Giáo dục phổ thông và giáo dục thường xuyên",
+    "Giáo dục chính quy và giáo dục thường xuyên",
+    "Giáo dục phổ thông và giáo dục nghề nghiệp"
+   ],
+   "dung": 2,
+   "giaiThich": "Khung cơ cấu gồm giáo dục chính quy và giáo dục thường xuyên, thực hiện ở các cấp học và trình độ đào tạo. \"Giáo dục phổ thông\" thay cho \"giáo dục chính quy\", \"giáo dục nghề nghiệp\" thay cho \"giáo dục thường xuyên\"; hai cụm này là cấp học, ngành học chứ không phải hình thức."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, chương trình trong hệ thống giáo dục quốc dân được phân thành bao nhiêu cấp độ?",
+   "pa": [
+    "8 cấp độ, từ 1 đến 8",
+    "9 cấp độ, từ 0 đến 8",
+    "8 cấp độ, từ 0 đến 7",
+    "9 cấp độ, từ 1 đến 9"
+   ],
+   "dung": 1,
+   "giaiThich": "Quyết định chia thành 9 cấp độ đánh số từ 0 đến 8: mầm non, tiểu học, THCS, THPT/trung học nghề, trung cấp, cao đẳng, đại học, thạc sĩ, tiến sĩ."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, trung học nghề được xếp cùng cấp độ với cấp học nào?",
+   "pa": [
+    "Trung học phổ thông",
+    "Trung học cơ sở",
+    "Trình độ trung cấp",
+    "Trình độ sơ cấp"
+   ],
+   "dung": 0,
+   "giaiThich": "Trong 9 cấp độ, THPT và trung học nghề cùng một cấp độ (thời gian học tiêu chuẩn đều 3 năm); trung cấp là cấp độ kế tiếp."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, thời gian học tập tiêu chuẩn của trình độ cao đẳng là bao lâu?",
+   "pa": [
+    "Từ 3 đến 4 năm",
+    "Từ 2 đến 3 năm",
+    "Từ 1 đến 2 năm",
+    "Đúng 3 năm"
+   ],
+   "dung": 1,
+   "giaiThich": "Thời gian học tập tiêu chuẩn: trung cấp 1–2 năm; cao đẳng 2–3 năm; đại học 3–4 năm; THPT, trung học nghề 3 năm."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, thời gian học tập tiêu chuẩn của trình độ đại học là bao lâu?",
+   "pa": [
+    "Từ 3 đến 5 năm",
+    "Từ 2 đến 3 năm",
+    "Từ 4 đến 5 năm",
+    "Từ 3 đến 4 năm"
+   ],
+   "dung": 3,
+   "giaiThich": "Khung mới quy định đại học 3–4 năm. \"3–5 năm\" là quy định của Khung cũ (Quyết định 1981/QĐ-TTg); \"2–3 năm\" là của cao đẳng."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, thời gian học tập tiêu chuẩn của trình độ trung cấp là bao lâu?",
+   "pa": [
+    "Từ 2 đến 3 năm",
+    "Đúng 3 năm",
+    "Từ 1 đến 2 năm",
+    "Đúng 1 năm"
+   ],
+   "dung": 2,
+   "giaiThich": "Trung cấp 1–2 năm; cao đẳng 2–3 năm; THPT và trung học nghề 3 năm."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, thời gian giáo dục mầm non tính từ khi nào đến khi nào?",
+   "pa": [
+    "Từ 3 tháng tuổi đến 6 tuổi",
+    "Từ 3 tuổi đến 5 tuổi",
+    "Từ 3 tuổi đến 6 tuổi",
+    "Từ 3 tháng tuổi đến 5 tuổi"
+   ],
+   "dung": 0,
+   "giaiThich": "Khung quy định giáo dục mầm non từ 3 tháng tuổi đến 6 tuổi. \"3 tuổi\" thay cho \"3 tháng tuổi\" (3 tuổi là mốc bắt đầu phổ cập mầm non), \"5 tuổi\" thay cho \"6 tuổi\"."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, chương trình tích hợp được xếp vào cấp độ nào?",
+   "pa": [
+    "Cấp độ của cấp học, trình độ thấp nhất",
+    "Cấp độ của cấp học đầu vào",
+    "Cấp độ do cơ sở giáo dục lựa chọn",
+    "Cấp độ của cấp học, trình độ cao nhất"
+   ],
+   "dung": 3,
+   "giaiThich": "Chương trình tích hợp được xếp vào cấp độ tương ứng với cấp học, trình độ đào tạo cao nhất mà chương trình đó tích hợp."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Quyết định 38/2026/QĐ-TTg, Khung cơ cấu hệ thống giáo dục quốc dân là cơ sở tham chiếu trực tiếp với gì?",
+   "pa": [
+    "Chuẩn nghề nghiệp nhà giáo",
+    "Chương trình giáo dục phổ thông 2018",
+    "Khung trình độ quốc gia Việt Nam",
+    "Quy chế văn bằng, chứng chỉ"
+   ],
+   "dung": 2,
+   "giaiThich": "Quyết định nhấn mạnh vai trò tham chiếu trực tiếp với Khung trình độ quốc gia Việt Nam và tương thích với phân loại giáo dục chuẩn quốc tế, giúp công nhận kết quả học tập."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nghị quyết 71-NQ/TW về đột phá phát triển giáo dục và đào tạo được ban hành ngày nào?",
+   "pa": [
+    "22/8/2025",
+    "16/6/2025",
+    "10/12/2025",
+    "04/11/2013"
+   ],
+   "dung": 0,
+   "giaiThich": "Nghị quyết 71-NQ/TW ban hành ngày 22/8/2025. 04/11/2013 là ngày của Nghị quyết 29-NQ/TW (đổi mới căn bản, toàn diện); 10/12/2025 là ngày thông qua Luật 123/2025; 16/6/2025 là ngày thông qua Luật Nhà giáo."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nghị quyết 71-NQ/TW nêu bao nhiêu quan điểm chỉ đạo?",
+   "pa": [
+    "Tám quan điểm",
+    "Sáu quan điểm",
+    "Năm quan điểm",
+    "Bốn quan điểm"
+   ],
+   "dung": 1,
+   "giaiThich": "Nghị quyết có 6 quan điểm chỉ đạo và 8 nhóm nhiệm vụ, giải pháp."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nghị quyết 71-NQ/TW đề ra bao nhiêu nhóm nhiệm vụ, giải pháp?",
+   "pa": [
+    "Tám nhóm",
+    "Mười nhóm",
+    "Bảy nhóm",
+    "Sáu nhóm"
+   ],
+   "dung": 0,
+   "giaiThich": "Nghị quyết có 8 nhóm nhiệm vụ, giải pháp (5 nhóm chung và 3 nhóm cho giáo dục phổ thông và mầm non, giáo dục nghề nghiệp, giáo dục đại học); 6 là số quan điểm chỉ đạo."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Thông hiểu",
+   "hoi": "Điền vào chỗ trống theo Nghị quyết 71-NQ/TW: \"Giáo dục mầm non, phổ thông là (1)……; giáo dục nghề nghiệp là (2)……; giáo dục đại học là (3)……\"",
+   "pa": [
+    "(1) nền tảng; (2) đột phá; (3) động lực",
+    "(1) nền tảng; (2) then chốt; (3) nòng cốt",
+    "(1) ưu tiên; (2) then chốt; (3) động lực",
+    "(1) ưu tiên; (2) đột phá; (3) nòng cốt"
+   ],
+   "dung": 1,
+   "giaiThich": "Quan điểm thứ tư của Nghị quyết 71: mầm non và phổ thông là nền tảng, giáo dục nghề nghiệp là then chốt, giáo dục đại học là nòng cốt. \"Ưu tiên\" thay cho \"nền tảng\", \"đột phá\" thay cho \"then chốt\", \"động lực\" thay cho \"nòng cốt\"."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, giáo dục công lập giữ vị trí gì trong hệ thống giáo dục?",
+   "pa": [
+    "Nền tảng",
+    "Then chốt",
+    "Nòng cốt",
+    "Trụ cột"
+   ],
+   "dung": 3,
+   "giaiThich": "Quan điểm thứ sáu: giáo dục công lập là trụ cột, giáo dục ngoài công lập là thành phần quan trọng. \"Nền tảng\", \"then chốt\", \"nòng cốt\" là vai trò của mầm non, phổ thông, giáo dục nghề nghiệp và giáo dục đại học."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Điền vào chỗ trống theo Nghị quyết 71-NQ/TW: \"(1)…… là trung tâm; (2)…… là nhân tố quyết định chất lượng giáo dục\"",
+   "pa": [
+    "(1) Người học; (2) nhà trường",
+    "(1) Gia đình; (2) nhà trường",
+    "(1) Người học; (2) nhà giáo",
+    "(1) Gia đình; (2) nhà giáo"
+   ],
+   "dung": 2,
+   "giaiThich": "Quan điểm thứ ba: người học là trung tâm, nhà giáo giữ vai trò quyết định chất lượng giáo dục; gia đình, nhà trường, xã hội phối hợp chặt chẽ."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, đến năm 2030 phổ cập giáo dục mầm non cho trẻ em độ tuổi nào?",
+   "pa": [
+    "Từ 4 đến 5 tuổi",
+    "Từ 3 đến 6 tuổi",
+    "Từ 3 đến 5 tuổi",
+    "Trẻ em 5 tuổi"
+   ],
+   "dung": 2,
+   "giaiThich": "Mục tiêu đến 2030: phổ cập giáo dục mầm non cho trẻ 3–5 tuổi và giáo dục bắt buộc hết THCS. \"Từ 03 đến 06 tuổi\" là phạm vi phổ cập ghi trong Luật Giáo dục sửa đổi 2025."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, đến năm 2030 tỉ lệ trường phổ thông đạt chuẩn quốc gia tối thiểu là bao nhiêu?",
+   "pa": [
+    "70%",
+    "80%",
+    "90%",
+    "85%"
+   ],
+   "dung": 1,
+   "giaiThich": "Mục tiêu 2030: ít nhất 80% trường phổ thông đạt chuẩn quốc gia. 85% là tỉ lệ người trong độ tuổi hoàn thành THPT và tương đương."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, đến năm 2030 tỉ lệ người trong độ tuổi hoàn thành THPT và tương đương tối thiểu là bao nhiêu?",
+   "pa": [
+    "85%",
+    "80%",
+    "60%",
+    "90%"
+   ],
+   "dung": 0,
+   "giaiThich": "Mục tiêu 2030: ít nhất 85% người trong độ tuổi hoàn thành THPT và tương đương, không địa phương nào dưới 60%. 80% là tỉ lệ trường phổ thông đạt chuẩn quốc gia."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, mục tiêu phổ cập nào được đặt ra đến năm 2035?",
+   "pa": [
+    "Giáo dục bắt buộc đến hết THPT",
+    "Hoàn thành phổ cập trung học cơ sở",
+    "Phổ cập giáo dục mầm non từ 3 đến 5 tuổi",
+    "Hoàn thành phổ cập THPT và tương đương"
+   ],
+   "dung": 3,
+   "giaiThich": "Đến 2035: hoàn thành phổ cập trung học phổ thông và tương đương. Phổ cập mầm non 3–5 tuổi và giáo dục bắt buộc hết THCS là mục tiêu đến 2030."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, tầm nhìn đến năm 2045, hệ thống giáo dục quốc dân Việt Nam đứng trong nhóm nào?",
+   "pa": [
+    "20 quốc gia hàng đầu thế giới",
+    "20 quốc gia hàng đầu châu Á",
+    "10 quốc gia hàng đầu thế giới",
+    "30 quốc gia hàng đầu thế giới"
+   ],
+   "dung": 0,
+   "giaiThich": "Tầm nhìn 2045: hệ thống giáo dục quốc dân hiện đại, công bằng, chất lượng, đứng trong nhóm 20 quốc gia hàng đầu thế giới."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, chi ngân sách cho giáo dục và đào tạo tối thiểu chiếm bao nhiêu tổng chi ngân sách nhà nước?",
+   "pa": [
+    "3%",
+    "15%",
+    "20%",
+    "5%"
+   ],
+   "dung": 2,
+   "giaiThich": "Nhiệm vụ thứ hai: chi cho giáo dục đạt tối thiểu 20% tổng chi ngân sách nhà nước, trong đó chi đầu tư tối thiểu 5% và chi cho giáo dục đại học tối thiểu 3%."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Nghị quyết 71-NQ/TW chủ trương bổ sung cấp học nào trong giáo dục nghề nghiệp?",
+   "pa": [
+    "Cao đẳng nghề, tương đương đại học",
+    "Sơ cấp nghề, tương đương THCS",
+    "Trung cấp nghề, tương đương THPT",
+    "Trung học nghề, tương đương THPT"
+   ],
+   "dung": 3,
+   "giaiThich": "Nhiệm vụ thứ sáu: cải cách, hiện đại hóa giáo dục nghề nghiệp, bổ sung cấp trung học nghề tương đương THPT; Luật Giáo dục sửa đổi 2025 và Quyết định 38/2026 đã đưa trung học nghề vào hệ thống."
+  },
+  {
+   "muc": "2.3.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, đến năm 2030 phấn đấu cung cấp miễn phí gì cho toàn bộ học sinh?",
+   "pa": [
+    "Thiết bị học tập số",
+    "Sách giáo khoa",
+    "Đồng phục học sinh",
+    "Bữa ăn bán trú"
+   ],
+   "dung": 1,
+   "giaiThich": "Nhiệm vụ thứ năm: phấn đấu đến năm 2030 cung cấp miễn phí sách giáo khoa cho toàn bộ học sinh."
   }
  ]
 }

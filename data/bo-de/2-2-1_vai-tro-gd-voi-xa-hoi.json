@@ -1,7 +1,7 @@
 {
  "id": "2-2-1_vai-tro-gd-voi-xa-hoi",
  "ten": "Vai trò của giáo dục đối với sự phát triển xã hội",
- "ngay": "2026-12-07",
+ "ngay": "2026-12-11",
  "cau": [
   {
    "muc": "2.2.1",
@@ -470,6 +470,32 @@
    ],
    "dung": 0,
    "giaiThich": "Đề 1, câu 27. Tài liệu: chức năng văn hóa – xã hội hướng vào nâng cao dân trí, đào tạo nhân lực, phát hiện và bồi dưỡng nhân tài. Xóa mù chữ là nâng cao dân trí, nên thuộc chức năng văn hóa – xã hội."
+  },
+  {
+   "muc": "2.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, giáo dục và đào tạo cùng với lĩnh vực nào là quốc sách hàng đầu?",
+   "pa": [
+    "Chuyển đổi số quốc gia",
+    "Văn hóa và nghệ thuật",
+    "Y tế và chăm sóc sức khỏe",
+    "Khoa học và công nghệ"
+   ],
+   "dung": 3,
+   "giaiThich": "Quan điểm thứ nhất: Đảng và Nhà nước luôn coi giáo dục và đào tạo cùng với khoa học và công nghệ là quốc sách hàng đầu."
+  },
+  {
+   "muc": "2.2.1",
+   "mucDo": "Nhận biết",
+   "hoi": "Theo Nghị quyết 71-NQ/TW, chủ thể nào giữ vai trò chủ đạo, bảo đảm đủ trường, lớp, giáo viên?",
+   "pa": [
+    "Chính quyền địa phương",
+    "Toàn xã hội",
+    "Ngành giáo dục",
+    "Nhà nước"
+   ],
+   "dung": 3,
+   "giaiThich": "Quan điểm thứ nhất: Nhà nước giữ vai trò chủ đạo, bảo đảm đủ trường, lớp, giáo viên; toàn xã hội cùng đóng góp và giám sát."
   }
  ]
 }
