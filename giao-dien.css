@@ -465,3 +465,6 @@ table.ls td.so { text-align: right; white-space: nowrap; }
 .on-chuong .btns { margin-top: var(--sc-3); }
 .ke-tiep--chuong { background: var(--accent-soft); border-radius: var(--sc-r-md); padding: var(--sc-4); border-top: 0; }
 .moc-muc { margin: 0 0 var(--sc-3); font-size: var(--sc-t-sm); font-weight: 600; color: var(--sc-accent); }
+
+.xem-lai { margin: 0 0 var(--sc-2); font-size: var(--sc-t-sm); color: var(--sc-ink-soft); }
+.nut-chu { background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-decoration: underline; min-height: 32px; }

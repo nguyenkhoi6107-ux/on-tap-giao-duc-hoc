@@ -339,7 +339,7 @@ function trangChu() {
         el("a", { class: "txt-link", href: "#on-tiep", on: { click: e => { e.preventDefault();
           document.getElementById("on-tiep").scrollIntoView({ behavior: cuonMuot() }); } } }, coLam ? "Ôn tiếp" : "Bắt đầu ôn"), " khi bạn sẵn sàng."),
       el("p", {}, "Trang tĩnh, ai có link cũng làm được, không cần đăng nhập. Lịch sử điểm, danh sách câu sai và bài đang làm dở chỉ lưu trên trình duyệt của máy này."),
-      el("p", {}, "Phím tắt khi làm bài trên máy tính: 1 đến 4 hoặc A đến D để chọn, Enter hoặc mũi tên phải để sang câu, mũi tên trái để quay lại (chế độ Kiểm tra)."),
+      el("p", {}, "Phím tắt khi làm bài trên máy tính: 1 đến 4 hoặc A đến D để chọn, Enter hoặc mũi tên phải để sang câu, mũi tên trái để quay lại câu trước."),
       el("div", { class: "an-ban" }, an("an--lon"),
         el("div", {},
           el("p", { class: "an-ban__ten" }, "Ấn bản của ", el("span", { class: "ten-an" }, TAC_GIA.ten), " · ", TAC_GIA.lop),
@@ -574,7 +574,10 @@ function chonPA(j) {
 }
 function sang(d) {
   const Z = S.quiz, n = Z.ds.length, luyen = Z.cheDo === "luyen";
-  if (luyen) { if (d < 0 || Z.ds[Z.k].chon === null) return; if (Z.k === n - 1) return ketThuc(); Z.k++; }
+  if (luyen) {
+    if (d < 0) { if (Z.k === 0) return; Z.k--; }          /* quay lại xem câu đã làm (đáp án đã khoá) */
+    else { if (Z.ds[Z.k].chon === null) return; if (Z.k === n - 1) return ketThuc(); Z.k++; }
+  }
   else { const k = Z.k + d; if (k < 0 || k >= n) return; Z.k = k; }
   Z.xacNhan = false; luuDangDo(); veCau(true);
 }
@@ -597,7 +600,11 @@ function veCau(moi) {
   const cuoi = Z.k === n - 1;
   let thanh, luoi = null, nhac = null;
   if (luyen) {
+    const dau = Z.ds.findIndex(x => x.chon === null);       /* câu chưa làm đầu tiên */
+    if (daChon && dau !== -1 && Z.k < dau) nhac = el("p", { class: "xem-lai" }, "Đang xem lại câu đã làm. ",
+      el("button", { class: "txt-link nut-chu", type: "button", on: { click: () => { Z.k = dau; luuDangDo(); veCau(true); } } }, "Về câu đang làm (" + (dau + 1) + ") →"));
     thanh = el("div", { class: "btns" },
+      el("button", { class: "btn", type: "button", "data-k": "truoc", disabled: Z.k === 0, on: { click: () => sang(-1) } }, "← Câu trước"),
       el("button", { class: "btn pri", type: "button", "data-k": "tiep", disabled: !daChon, on: { click: () => sang(1) } }, cuoi ? "Xem kết quả" : "Câu tiếp →"),
       laChuong(Z.id) && !cuoi && soLam ? el("button", { class: "btn ghost", type: "button", "data-k": "cham", on: { click: () => ketThuc(true) } }, "Dừng và chấm " + soLam + " câu") : null);
   } else {
@@ -631,7 +638,7 @@ function veCau(moi) {
       el("h1", { class: "qtext", id: "cau-hoi" }, it.q.hoi),
       el("div", { role: "group", "aria-labelledby": "cau-hoi" }, opts), gt, luoi,
       el("p", { class: "phim" }, "Phím tắt: ", el("kbd", {}, "1"), "–", el("kbd", {}, "4"), " hoặc ", el("kbd", {}, "A"), "–", el("kbd", {}, "D"), " để chọn, ",
-        el("kbd", {}, "Enter"), " hoặc ", el("kbd", {}, "→"), luyen ? " sang câu tiếp." : " câu sau, ", luyen ? null : [el("kbd", {}, "←"), " câu trước."]),
+        el("kbd", {}, "Enter"), " hoặc ", el("kbd", {}, "→"), luyen ? " sang câu tiếp, " : " câu sau, ", el("kbd", {}, "←"), luyen ? " xem lại câu trước." : " câu trước."),
       el("div", { class: "thanh" }, nhac, thanh))), moi);
 }
 
@@ -750,7 +757,7 @@ document.addEventListener("keydown", e => {
   else if (/^[a-fA-F]$/.test(k)) j = k.toUpperCase().charCodeAt(0) - 65;
   if (j >= 0) { if (j < Z.ds[Z.k].pa.length) { e.preventDefault(); chonPA(j); } return; }
   if (k === "ArrowRight" || (k === "Enter" && tag !== "BUTTON" && tag !== "A" && tag !== "SUMMARY")) { e.preventDefault(); sang(1); }
-  else if (k === "ArrowLeft" && Z.cheDo === "kiemtra") { e.preventDefault(); sang(-1); }
+  else if (k === "ArrowLeft") { e.preventDefault(); sang(-1); }
 });
 
 /* ---------------------------------------------------------- điều hướng -- */
