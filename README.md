@@ -3,6 +3,7 @@
 Web làm trắc nghiệm ôn tập môn Giáo dục học. Đây là trang tĩnh chạy trên GitHub Pages, ai có link cũng làm được, không cần đăng nhập.
 
 - **Luyện tập:** chọn xong mỗi câu là thấy ngay đáp án và giải thích.
+- **Ôn tập chương:** cuối mỗi phần trong mục lục (và ở màn kết quả khi vừa xong phần cuối của chương) có nút ôn lại toàn bộ câu của chương, đi lần lượt từng mục; máy nhớ chỗ đang ôn riêng cho từng chương, có thể chỉ ôn các câu đang sai.
 - **Kiểm tra:** làm hết rồi nộp, sau đó chấm điểm và xem lại đáp án.
 - Thứ tự câu và phương án được trộn mỗi lần làm.
 - Lịch sử điểm, danh sách câu sai và bài đang làm dở được lưu trên trình duyệt của từng người.

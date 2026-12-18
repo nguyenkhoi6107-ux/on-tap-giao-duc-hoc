@@ -456,3 +456,12 @@ table.ls td.so { text-align: right; white-space: nowrap; }
 .ke-tiep .btn { margin-top: var(--sc-3); }
 .ke-tiep--het { color: var(--sc-ink-soft); font-size: var(--sc-t-sm); }
 @media (max-width: 700px) { .ke-tiep .btn { width: 100%; } }
+
+/* ---- ôn tập chương ---- */
+.on-chuong { margin-top: var(--sc-5); padding: var(--sc-4); border-radius: var(--sc-r-md); background: var(--accent-soft); }
+.on-chuong--gon { margin-top: var(--sc-5); }
+.on-chuong__ten { margin: 0; font-family: var(--sc-font-display); font-weight: 600; font-size: var(--sc-t-lg); color: var(--sc-accent); }
+.on-chuong__dong { margin: var(--sc-1) 0 0; font-size: var(--sc-t-sm); color: var(--sc-ink); }
+.on-chuong .btns { margin-top: var(--sc-3); }
+.ke-tiep--chuong { background: var(--accent-soft); border-radius: var(--sc-r-md); padding: var(--sc-4); border-top: 0; }
+.moc-muc { margin: 0 0 var(--sc-3); font-size: var(--sc-t-sm); font-weight: 600; color: var(--sc-accent); }

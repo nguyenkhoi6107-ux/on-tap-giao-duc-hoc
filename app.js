@@ -9,8 +9,14 @@ const DE = "__de__";          /* id của đề kiểm tra tổng hợp (câu l�
 /* Cơ cấu đề tổng hợp: số câu mỗi phần (50 câu = 20% · 24% · 24% · 16% · 16%). Đổi cơ cấu thì sửa ở đây. */
 const CO_CAU_DE = { P1: 10, P2: 12, P3: 12, P4: 8, P5: 8 };
 const SO_CAU_DE = Object.values(CO_CAU_DE).reduce((a, b) => a + b, 0);
-const hashCua = id => id === DE ? "#de" : "#bo=" + encodeURIComponent(id);
-const tenCua = id => id === DE ? "Đề kiểm tra tổng hợp" : S.bo[id].ten;
+const CH = "__ch__";          /* tiền tố id của lượt ôn tập chương: __ch__P1 … */
+const laChuong = id => typeof id === "string" && id.startsWith(CH);
+const phanCuaId = id => id.slice(CH.length);
+const nhieuBo = id => id === DE || laChuong(id);   /* câu lấy từ nhiều bộ, mỗi câu mang q.bo */
+const hashCua = id => id === DE ? "#de" : laChuong(id) ? "#chuong=" + encodeURIComponent(phanCuaId(id)) : "#bo=" + encodeURIComponent(id);
+const tenPhanMa = ma => { const m = S.deCuong.find(x => x.ma === ma); return m ? m.ten : ma; };
+const soPhanMa = ma => ((tenPhanMa(ma).match(/^Phần\s+(\d+)/) || [])[1] || ma.replace(/^P/, ""));
+const tenCua = id => id === DE ? "Đề kiểm tra tổng hợp" : laChuong(id) ? "Ôn tập chương " + soPhanMa(phanCuaId(id)) : S.bo[id].ten;
 const CHU = ["A", "B", "C", "D", "E", "F"];
 const giam = matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -113,21 +119,22 @@ function trangThaiCau(id) {
 }
 
 /* Bài làm dở: lưu chỉ số câu và thứ tự phương án, đọc lại theo dữ liệu hiện có. */
+const khoaDo = id => laChuong(id) ? KEY_DO + "." + id : KEY_DO;
 function luuDangDo() {
   const Z = S.quiz; if (!Z) return;
-  ghi(KEY_DO, { id: Z.id, cheDo: Z.cheDo, k: Z.k, ms: thoiGian(Z), t: Date.now(),
+  ghi(khoaDo(Z.id), { id: Z.id, cheDo: Z.cheDo, k: Z.k, ms: thoiGian(Z), t: Date.now(),
     ds: Z.ds.map(x => ({ i: x.q.i, b: x.q.bo, o: x.pa.map(p => p.j), c: x.chon })) });
 }
-function docDangDo() {
-  const d = doc(KEY_DO, null);
-  if (!d || (d.id !== DE && !S.bo[d.id]) || !Array.isArray(d.ds) || !d.ds.length) return null;
+function docDangDo(id) {
+  const d = doc(khoaDo(id), null);
+  if (!d || (!nhieuBo(d.id) && !S.bo[d.id]) || !Array.isArray(d.ds) || !d.ds.length) return null;
   for (const x of d.ds) {
     const bo = S.bo[x.b || d.id], q = bo && bo.cau[x.i];
     if (!q || !Array.isArray(x.o) || x.o.length !== q.pa.length || x.o.some(j => q.pa[j] == null)) return null;
   }
   return d;
 }
-const boDangDo = () => { try { localStorage.removeItem(KEY_DO); } catch {} };
+const boDangDo = id => { try { localStorage.removeItem(khoaDo(id)); } catch {} };
 
 /* Bốc đề tổng hợp: gom mọi câu theo phần, trộn từng phần rồi rút đúng số câu ghi trong CO_CAU_DE.
    Phần nào thiếu câu trong kho thì rút ngẫu nhiên câu còn lại của các phần khác để bù cho đủ. */
@@ -156,7 +163,7 @@ function taoDe() {
 }
 /* Câu sai của một lần làm, đọc lại theo dữ liệu hiện có. */
 function cauSai(id, r) {
-  if (id === DE) return (r.sai || []).filter(x => x && S.bo[x.b] && S.bo[x.b].cau[x.i]).map(x => ({ ...S.bo[x.b].cau[x.i], i: x.i, bo: x.b }));
+  if (nhieuBo(id)) return (r.sai || []).filter(x => x && S.bo[x.b] && S.bo[x.b].cau[x.i]).map(x => ({ ...S.bo[x.b].cau[x.i], i: x.i, bo: x.b }));
   const b = S.bo[id]; return (r.sai || []).filter(i => b.cau[i]).map(i => ({ ...b.cau[i], i }));
 }
 
@@ -311,7 +318,8 @@ function trangChu() {
             return el("a", { class: "bo-link", href: "#bo=" + encodeURIComponent(b.id) + "&muc=" + encodeURIComponent(c.ma) },
               el("span", {}, b.ten), el("span", {}, n + " câu"));
           })) : null);
-      }));
+      }),
+      tong ? khoiOnChuong(m.ma, true) : null);
     return el("section", { class: "chuong", "data-so": soPhan, "data-ten": tenPhan, "aria-label": m.ten },
       el("div", { class: "chuong__in" },
         el("div", { class: "chuong__so", "aria-hidden": "true" }, el("small", {}, "Phần"), soPhan),
@@ -403,7 +411,7 @@ function trangBo(id, muc) {
         el("th", { scope: "col", class: "so" }, "Đúng"), el("th", { scope: "col", class: "so" }, "Điểm"), coGio ? el("th", { scope: "col", class: "so" }, "Thời gian") : null)),
       el("tbody", {}, ls.slice(-8).reverse().map(r => el("tr", {},
         el("td", {}, ngayGio(r.t)),
-        el("td", {}, r.de ? "Trong đề tổng hợp" : r.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập"),
+        el("td", {}, r.nguon === "chuong" ? "Trong ôn chương" : r.de ? "Trong đề tổng hợp" : r.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập"),
         el("td", { class: "so" }, r.dung + "/" + r.tong),
         el("td", { class: "so" }, diem10(r.dung, r.tong)),
         coGio ? el("td", { class: "so" }, r.ms ? mmss(r.ms) : "") : null))))
@@ -417,6 +425,75 @@ function trangBo(id, muc) {
       el("p", { class: "huong-dan" }, "Luyện tập: chọn xong là thấy đáp án và giải thích ngay. Kiểm tra: làm hết rồi nộp mới chấm điểm, có đồng hồ tính giờ. Thứ tự câu và phương án được trộn mỗi lần làm."),
       dangDo, scope, btns),
     lsCard));
+}
+
+/* ========================================================= ÔN TẬP CHƯƠNG == */
+/* Mọi câu của một phần, theo thứ tự mục trong đề cương; câu trong từng mục được trộn. */
+function cauChuong(ma, chiSai) {
+  const thuTuMuc = new Map(S.deCuong.map((m, k) => [m.ma, k]));
+  const nhom = new Map();
+  for (const id of S.thuTu) {
+    const tt = chiSai ? trangThaiCau(id) : null;
+    S.bo[id].cau.forEach((q, i) => {
+      if (S.phanCua[q.muc] !== ma || (chiSai && tt[i] !== false)) return;
+      if (!nhom.has(q.muc)) nhom.set(q.muc, []);
+      nhom.get(q.muc).push({ ...q, i, bo: id });
+    });
+  }
+  return [...nhom.keys()].sort((a, b) => (thuTuMuc.get(a) ?? 1e9) - (thuTuMuc.get(b) ?? 1e9)).flatMap(mu => tron(nhom.get(mu)));
+}
+const soCauChuong = ma => { let n = 0; for (const id of S.thuTu) for (const q of S.bo[id].cau) if (S.phanCua[q.muc] === ma) n++; return n; };
+function onChuong(ma, chiSai) {
+  const ds = cauChuong(ma, chiSai);
+  if (ds.length) batDau(CH + ma, ds, "luyen", true);
+}
+/* Khối "Ôn tập chương" đặt ở cuối mỗi phần trong mục lục (gon = true) và trên trang ôn chương. */
+function khoiOnChuong(ma, gon) {
+  const id = CH + ma, dd = docDangDo(id), n = soCauChuong(ma);
+  const ls = lichSu(id), cuoi = ls[ls.length - 1];
+  let dong;
+  if (dd) dong = "Đang ôn dở: câu " + (dd.k + 1) + "/" + dd.ds.length + ", đã làm " + dd.ds.filter(x => x.c !== null).length + " câu.";
+  else if (cuoi) dong = "Lần ôn gần nhất " + ngayGio(cuoi.t) + ": đúng " + cuoi.dung + "/" + cuoi.tong + " câu (" + diem10(cuoi.dung, cuoi.tong) + " điểm).";
+  else dong = n + " câu của cả chương, đi lần lượt từng mục để ôn lại một mạch.";
+  return el("div", { class: "on-chuong" + (gon ? " on-chuong--gon" : "") },
+    gon ? el("p", { class: "on-chuong__ten" }, "Ôn tập chương " + soPhanMa(ma)) : null,
+    el("p", { class: "on-chuong__dong" }, dong),
+    el("div", { class: "btns" },
+      dd ? el("button", { class: "btn pri", type: "button", on: { click: () => tiepTuc(dd) } }, "Ôn tiếp từ câu " + (dd.k + 1)) : null,
+      gon ? el("a", { class: dd ? "btn" : "btn pri", href: hashCua(id) }, dd ? "Mở trang ôn chương" : "Ôn tập chương " + soPhanMa(ma))
+        : el("button", { class: dd ? "btn" : "btn pri", type: "button", on: { click: () => {
+            if (dd && !confirm("Bắt đầu lại từ đầu chương? Chỗ đang ôn dở sẽ bị bỏ.")) return;
+            onChuong(ma, false); } } }, dd ? "Ôn lại từ đầu" : "Bắt đầu ôn cả chương")));
+}
+function trangChuong(ma) {
+  if (!S.deCuong.some(m => m.ma === ma && m.cap === 0)) return trangChu();
+  const id = CH + ma, ls = lichSu(id);
+  const tt = {}; for (const b of S.thuTu) tt[b] = trangThaiCau(b);
+  const mucs = S.deCuong.filter(m => m.cap > 0 && S.phanCua[m.ma] === ma);
+  let tong = 0, dung = 0, sai = 0;
+  const dong = mucs.map(m => {
+    let n = 0, d = 0, s = 0;
+    for (const b of S.thuTu) S.bo[b].cau.forEach((q, i) => { if (q.muc !== m.ma) return; n++; if (tt[b][i] === true) d++; else if (tt[b][i] === false) s++; });
+    tong += n; dung += d; sai += s;
+    return n ? el("li", { class: m.trongTam ? "" : "trong" }, el("span", {}, m.ma + " " + m.ten), el("span", {}, (d + s ? d + "/" + n + " đúng" : n + " câu"))) : null;
+  });
+  const soSai = cauChuong(ma, true).length;
+  show(el("div", { class: "khung" },
+    el("a", { class: "back", href: "#" }, "← Trang chủ"),
+    el("div", { class: "to-giay" },
+      el("p", { class: "sub" }, "Ôn tập chương"),
+      el("h1", { class: "bo__ten" }, tenPhanMa(ma)),
+      el("p", { class: "huong-dan" }, "Làm trắc nghiệm toàn bộ " + tong + " câu của chương, đi lần lượt từng mục như đọc lại giáo trình; câu trong mỗi mục và phương án được trộn. Chọn xong là thấy đáp án và giải thích. Có thể dừng bất cứ lúc nào: máy nhớ chỗ đang ôn, lần sau làm tiếp. Chỉ muốn nghỉ thì bấm Thoát bài; muốn kết thúc lượt và xem điểm ngay thì bấm \"Dừng và chấm\"."),
+      thanhDaLam(dung, sai, tong, true),
+      el("ul", { class: "de-phan" }, dong),
+      khoiOnChuong(ma, false),
+      soSai ? el("div", { class: "btns" }, el("button", { class: "btn warn", type: "button", on: { click: () => onChuong(ma, true) } }, "Chỉ ôn " + soSai + " câu đang sai của chương")) : null),
+    el("div", { class: "to-giay" }, el("h2", { style: { "font-size": "var(--sc-t-lg)" } }, "Các lượt ôn chương trên máy này"),
+      ls.length ? el("table", { class: "ls" },
+        el("thead", {}, el("tr", {}, el("th", { scope: "col" }, "Lúc"), el("th", { scope: "col", class: "so" }, "Đúng"), el("th", { scope: "col", class: "so" }, "Điểm"))),
+        el("tbody", {}, ls.slice(-10).reverse().map(r => el("tr", {},
+          el("td", {}, ngayGio(r.t)), el("td", { class: "so" }, r.dung + "/" + r.tong), el("td", { class: "so" }, diem10(r.dung, r.tong))))))
+        : el("p", { class: "empty" }, "Chưa có lượt ôn chương nào."))));
 }
 
 /* ====================================================== TRANG ĐỀ TỔNG HỢP == */
@@ -473,9 +550,10 @@ document.addEventListener("visibilitychange", () => {
 });
 window.addEventListener("pagehide", luuDangDo);
 
-function batDau(id, ds, cheDo) {
+function batDau(id, ds, cheDo, giuThuTu) {
   if (!ds.length) return;
-  S.quiz = { id, cheDo, k: 0, ms: 0, t0: 0, xacNhan: false, ds: tron(ds).map(q => ({
+  if (location.hash !== hashCua(id) && nhieuBo(id)) history.pushState(null, "", hashCua(id));
+  S.quiz = { id, cheDo, k: 0, ms: 0, t0: 0, xacNhan: false, ds: (giuThuTu ? ds : tron(ds)).map(q => ({
     q, pa: tron(q.pa.map((t, j) => ({ t, j, dung: j === q.dung }))), chon: null })) };
   luuDangDo(); chayDongHo(); veCau(true);
 }
@@ -520,7 +598,8 @@ function veCau(moi) {
   let thanh, luoi = null, nhac = null;
   if (luyen) {
     thanh = el("div", { class: "btns" },
-      el("button", { class: "btn pri", type: "button", "data-k": "tiep", disabled: !daChon, on: { click: () => sang(1) } }, cuoi ? "Xem kết quả" : "Câu tiếp →"));
+      el("button", { class: "btn pri", type: "button", "data-k": "tiep", disabled: !daChon, on: { click: () => sang(1) } }, cuoi ? "Xem kết quả" : "Câu tiếp →"),
+      laChuong(Z.id) && !cuoi && soLam ? el("button", { class: "btn ghost", type: "button", "data-k": "cham", on: { click: () => ketThuc(true) } }, "Dừng và chấm " + soLam + " câu") : null);
   } else {
     const conLai = n - soLam;
     if (Z.xacNhan && conLai) nhac = el("p", { class: "nhac", role: "alert" }, "Còn " + conLai + " câu chưa làm. Bấm Nộp bài lần nữa để nộp.");
@@ -541,13 +620,14 @@ function veCau(moi) {
     el("a", { class: "back", href: "#", on: { click: e => { e.preventDefault(); thoat(); } } }, "← Thoát bài"),
     el("div", { class: "to-giay" },
       el("div", { class: "qhead" },
-        el("span", {}, (Z.id === DE && !luyen ? "Đề tổng hợp" : luyen ? "Luyện tập" : "Kiểm tra") + " · Câu " + (Z.k + 1) + "/" + n),
+        el("span", {}, (laChuong(Z.id) ? "Ôn chương " + soPhanMa(phanCuaId(Z.id)) : Z.id === DE && !luyen ? "Đề tổng hợp" : luyen ? "Luyện tập" : "Kiểm tra") + " · Câu " + (Z.k + 1) + "/" + n),
         el("span", {}, Z.cheDo === "kiemtra" ? [el("span", { class: "dongho", id: "dongho", "aria-label": "Thời gian đã làm" }, mmss(thoiGian(Z))), " · "] : null, "Mục " + it.q.muc)),
       luyen ? (() => {
         const xong = Z.ds.filter(x => x.chon !== null), d = xong.filter(x => x.pa[x.chon].dung).length;
         return thanhDaLam(d, xong.length - d, n, true);
       })() : el("div", { class: "bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(n), "aria-valuenow": String(soLam) },
         el("i", { style: { transform: "scaleX(" + tienDo.toFixed(4) + ")" } })),
+      laChuong(Z.id) && (Z.k === 0 || Z.ds[Z.k - 1].q.muc !== it.q.muc) ? el("p", { class: "moc-muc" }, "Mục " + it.q.muc + " · " + tenMuc(it.q.muc)) : null,
       el("h1", { class: "qtext", id: "cau-hoi" }, it.q.hoi),
       el("div", { role: "group", "aria-labelledby": "cau-hoi" }, opts), gt, luoi,
       el("p", { class: "phim" }, "Phím tắt: ", el("kbd", {}, "1"), "–", el("kbd", {}, "4"), " hoặc ", el("kbd", {}, "A"), "–", el("kbd", {}, "D"), " để chọn, ",
@@ -584,33 +664,38 @@ function lamPhan(x, cheDo) {
   batDau(x.id, ds, cheDo);
 }
 
-function thoat() { const id = S.quiz.id; luuDangDo(); dungDongHo(); S.quiz = null; location.hash = hashCua(id); id === DE ? trangDe() : trangBo(id); }
+function thoat() { const id = S.quiz.id; luuDangDo(); dungDongHo(); S.quiz = null; location.hash = hashCua(id); id === DE ? trangDe() : laChuong(id) ? trangChuong(phanCuaId(id)) : trangBo(id); }
 
-function ketThuc() {
+function ketThuc(chiDaLam) {
+  if (chiDaLam) {   /* ôn chương: chấm phần đã làm, phần còn lại để lượt sau */
+    const Z0 = S.quiz, lam = Z0.ds.filter(x => x.chon !== null);
+    if (!lam.length) return;
+    Z0.ds = lam;
+  }
   const Z = S.quiz, n = Z.ds.length;
   const ms = thoiGian(Z); dungDongHo();
   const sai = Z.ds.filter(x => x.chon === null || !x.pa[x.chon].dung);
   const dung = n - sai.length;
   const t = Date.now();
-  if (Z.id === DE) {
-    /* Đề tổng hợp: một bản ghi tóm tắt cho trang đề, và mỗi bộ nguồn một bản ghi (de: true)
+  if (nhieuBo(Z.id)) {
+    /* Đề tổng hợp / ôn chương: một bản ghi tóm tắt cho trang đề, và mỗi bộ nguồn một bản ghi (de: true)
        để thanh tiến độ và đường chấm mục lục cập nhật theo các câu vừa làm. */
     const ref = x => ({ b: x.q.bo, i: x.q.i });
     const ban = { t, cheDo: Z.cheDo, dung, tong: n, sai: sai.map(ref) };
     if (Z.cheDo === "kiemtra") ban.ms = ms;
-    luuLichSu(DE, ban);
+    luuLichSu(Z.id, ban);
     const theoBo = {};
     for (const x of Z.ds) (theoBo[x.q.bo] = theoBo[x.q.bo] || []).push(x);
     for (const [b, xs] of Object.entries(theoBo)) {
       const s = xs.filter(x => sai.includes(x));
-      luuLichSu(b, { t, cheDo: Z.cheDo, de: true, dung: xs.length - s.length, tong: xs.length, sai: s.map(x => x.q.i), cau: xs.map(x => x.q.i) });
+      luuLichSu(b, { t, cheDo: Z.cheDo, de: true, nguon: laChuong(Z.id) ? "chuong" : "de", dung: xs.length - s.length, tong: xs.length, sai: s.map(x => x.q.i), cau: xs.map(x => x.q.i) });
     }
   } else {
     const ban = { t, cheDo: Z.cheDo, dung, tong: n, sai: sai.map(x => x.q.i), cau: Z.ds.map(x => x.q.i) };
     if (Z.cheDo === "kiemtra") ban.ms = ms;
     luuLichSu(Z.id, ban);
   }
-  boDangDo();
+  boDangDo(Z.id);
   S.quiz = null;
   let chiSai = false;
   const ds = el("div", {});
@@ -624,27 +709,33 @@ function ketThuc() {
       el("div", { class: "gt" }, x.q.giaiThich));
   }));
   veDs();
-  const ke = Z.id === DE ? null : phanKeTiep(Z.id, new Set(Z.ds.map(x => x.q.muc)));
+  const ke = nhieuBo(Z.id) ? null : phanKeTiep(Z.id, new Set(Z.ds.map(x => x.q.muc)));
   const keBo = ke && S.bo[ke.id];
+  const phanVua = nhieuBo(Z.id) ? null : S.phanCua[Z.ds[Z.ds.length - 1].q.muc];
+  const goiYChuong = phanVua && (!ke || S.phanCua[ke.muc] !== phanVua) ? el("div", { class: "ke-tiep ke-tiep--chuong" },
+    el("p", { class: "ke-tiep__nhan" }, "Hết chương " + soPhanMa(phanVua)),
+    el("p", { class: "ke-tiep__ten" }, "Ôn tập lại cả chương trước khi sang chương mới"),
+    el("p", { class: "sub" }, soCauChuong(phanVua) + " câu, đi lần lượt từng mục để nắm chắc và tránh quên."),
+    el("a", { class: "btn pri", href: hashCua(CH + phanVua) }, "Ôn tập chương " + soPhanMa(phanVua))) : null;
   const keTiep = ke ? el("div", { class: "ke-tiep" },
     el("p", { class: "ke-tiep__nhan" }, "Phần kế tiếp"),
     el("p", { class: "ke-tiep__ten" }, "Mục " + ke.muc + " " + tenMuc(ke.muc)),
     el("p", { class: "sub" }, (keBo.ten.trim() !== tenMuc(ke.muc).trim() ? keBo.ten + " · " : "") + keBo.cau.filter(q => ke.mot || q.muc === ke.muc).length + " câu · " + (Z.cheDo === "kiemtra" ? "Kiểm tra" : "Luyện tập")),
     el("button", { class: "btn pri", type: "button", on: { click: () => lamPhan(ke, Z.cheDo) } }, "Tiếp tục →"))
-    : Z.id === DE ? null : el("p", { class: "ke-tiep ke-tiep--het" }, "Đây là phần cuối của đề cương. ", el("a", { href: "#" }, "Về trang chủ"));
+    : nhieuBo(Z.id) ? null : el("p", { class: "ke-tiep ke-tiep--het" }, "Đây là phần cuối của đề cương. ", el("a", { href: "#" }, "Về trang chủ"));
   show(el("div", { class: "khung" },
-    el("a", { class: "back", href: hashCua(Z.id) }, Z.id === DE ? "← Về trang đề" : "← Về bộ đề"),
+    el("a", { class: "back", href: hashCua(Z.id) }, Z.id === DE ? "← Về trang đề" : laChuong(Z.id) ? "← Về ôn chương" : "← Về bộ đề"),
     el("div", { class: "to-giay" },
-      el("p", { class: "sub" }, Z.id === DE && Z.cheDo === "kiemtra" ? "Kết quả đề kiểm tra tổng hợp" : Z.cheDo === "kiemtra" ? "Kết quả kiểm tra" : "Kết quả luyện tập"),
+      el("p", { class: "sub" }, laChuong(Z.id) ? "Kết quả ôn tập chương " + soPhanMa(phanCuaId(Z.id)) + (chiDaLam ? " (phần đã làm)" : "") : Z.id === DE && Z.cheDo === "kiemtra" ? "Kết quả đề kiểm tra tổng hợp" : Z.cheDo === "kiemtra" ? "Kết quả kiểm tra" : "Kết quả luyện tập"),
       el("div", { class: "diem" }, diem10(dung, n)),
       el("div", {}, "Đúng " + dung + "/" + n + " câu" + (Z.cheDo === "kiemtra" ? " · thời gian " + mmss(ms) : "")),
       el("div", { class: "btns" },
         Z.id === DE ? el("button", { class: "btn pri", type: "button", on: { click: taoDe } }, "Tạo đề mới") : null,
-        el("button", { class: Z.id === DE || ke ? "btn" : "btn pri", type: "button", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo) } }, Z.id === DE ? "Làm lại đề này" : "Làm lại"),
+        el("button", { class: Z.id === DE || ke || goiYChuong ? "btn" : "btn pri", type: "button", on: { click: () => batDau(Z.id, Z.ds.map(x => x.q), Z.cheDo, laChuong(Z.id)) } }, Z.id === DE ? "Làm lại đề này" : "Làm lại"),
         sai.length ? el("button", { class: "btn warn", type: "button", on: { click: () => batDau(Z.id, sai.map(x => x.q), "luyen") } }, "Luyện " + sai.length + " câu sai") : null,
         sai.length ? el("button", { class: "btn", type: "button", "aria-pressed": "false", on: { click: e => { chiSai = !chiSai;
           e.currentTarget.textContent = chiSai ? "Xem tất cả câu" : "Chỉ xem câu sai"; e.currentTarget.setAttribute("aria-pressed", String(chiSai)); veDs(); } } }, "Chỉ xem câu sai") : null),
-      keTiep),
+      goiYChuong, keTiep, laChuong(Z.id) ? el("div", { class: "btns" }, el("a", { class: "btn", href: hashCua(Z.id) }, "Về trang ôn chương")) : null),
     el("div", { class: "to-giay" }, el("h2", { style: { "font-size": "var(--sc-t-lg)" } }, "Xem lại đáp án"), ds)));
 }
 
@@ -667,7 +758,7 @@ function route() {
   const p = new URLSearchParams(location.hash.slice(1));
   if (S.quiz) { luuDangDo(); dungDongHo(); }
   S.quiz = null;
-  if (p.get("bo")) trangBo(p.get("bo"), p.get("muc")); else if (p.has("de")) trangDe(); else trangChu();
+  if (p.get("bo")) trangBo(p.get("bo"), p.get("muc")); else if (p.get("chuong")) trangChuong(p.get("chuong")); else if (p.has("de")) trangDe(); else trangChu();
 }
 document.getElementById("home").addEventListener("click", e => { e.preventDefault(); if (location.hash) location.hash = ""; route(); });
 window.addEventListener("hashchange", route);
