@@ -435,19 +435,6 @@
   {
    "muc": "1.2.1",
    "mucDo": "Nhận biết",
-   "hoi": "Trong tình cảm trong sáng và cao thượng của giáo viên, tình cảm nào được nêu \"nói chung\"?",
-   "pa": [
-    "Tình yêu con người",
-    "Tình yêu nghề nghiệp",
-    "Tình yêu thương học sinh",
-    "Tình yêu quê hương"
-   ],
-   "dung": 0,
-   "giaiThich": "Tài liệu nêu: tình yêu con người nói chung, tình yêu nghề nghiệp và tình yêu thương học sinh nói riêng. Như vậy chỉ \"Tình yêu con người\" được nêu \"nói chung\"; \"Tình yêu nghề nghiệp\" và \"Tình yêu thương học sinh\" cùng thuộc vế \"nói riêng\"; \"Tình yêu quê hương\" không có trong ý này."
-  },
-  {
-   "muc": "1.2.1",
-   "mucDo": "Nhận biết",
    "hoi": "Phẩm chất nào được liệt kê trong các phẩm chất nhân cách đặc thù khác của giáo viên?",
    "pa": [
     "Gương mẫu, công bằng, tận tuỵ, kỉ luật, sáng tạo",
